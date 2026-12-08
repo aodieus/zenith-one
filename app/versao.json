@@ -1,6 +1,6 @@
 {
- "versao": "1.4.52",
+ "versao": "1.4.53",
  "ficheiro": "index.html",
- "sha256": "98978281ebae27419d8cec9f5a2fbd2c078123be29c72501f9c8b0f260b38e3f",
- "novidades": "Automação: «Hoje (automático)» no Início, trabalho perto de ti, briefing do dia, avisos IPMA, feriados e pontes, renda mediana de Setúbal, próximo subsídio, aviso do gasóleo, resumo de domingo, lembrete que aprende, ficha do Puff, notícias filtradas, backup cifrado e vigia de preço (GitHub privado)."
+ "sha256": "0ed104aa7595dc681434e8cf2cd039761b200a73872a4c3eac0eff40cab72b8a",
+ "novidades": "Separador Mundo (dinheiro, combustíveis, trabalho com candidaturas, procura de casa com os teus critérios, notícias), leitor de notícias sem pedir desbloqueio ao voltar, Início com «Agora» e «O teu dia», Perfil com capa e menu na foto, porquê das medalhas, Definições por temas, janela para ordenar separadores, toques que levam ao sítio certo."
 }
