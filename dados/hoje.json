@@ -1,50 +1,50 @@
 {
  "v": 1,
- "at": "2026-12-08T02:09:10.794Z",
+ "at": "2026-12-08T02:10:10.997Z",
  "fontes": {
   "combustiveis": {
    "ok": true,
-   "ms": 1218
+   "ms": 975
   },
   "previsao": {
    "ok": true,
-   "ms": 689
+   "ms": 654
   },
   "mercados": {
    "ok": true,
-   "ms": 830
+   "ms": 339
   },
   "cambios": {
    "ok": true,
-   "ms": 434
+   "ms": 119
   },
   "euribor": {
    "ok": true,
-   "ms": 14360
+   "ms": 19102
   },
   "inflacao": {
    "ok": true,
-   "ms": 4551
+   "ms": 740
   },
   "dormidas": {
    "ok": true,
-   "ms": 199
+   "ms": 135
   },
   "rss:portugal": {
    "ok": true,
-   "ms": 890
+   "ms": 305
   },
   "rss:economia": {
    "ok": true,
-   "ms": 1057
+   "ms": 504
   },
   "rss:mundo": {
    "ok": true,
-   "ms": 169
+   "ms": 102
   },
   "rss:hotelaria": {
    "ok": true,
-   "ms": 619
+   "ms": 564
   }
  },
  "combustiveis": {
@@ -138,26 +138,26 @@
   {
    "s": "BZ=F",
    "n": "Brent",
-   "v": 89.53,
-   "d": -0.4,
+   "v": 89.56,
+   "d": -0.37,
    "moeda": "USD",
-   "at": "2026-12-08T01:59:02.000Z"
+   "at": "2026-12-08T01:59:48.000Z"
   },
   {
    "s": "GC=F",
    "n": "Ouro",
-   "v": 3808.1,
-   "d": 0.62,
+   "v": 3809.1,
+   "d": 0.64,
    "moeda": "USD",
-   "at": "2026-12-08T01:59:09.000Z"
+   "at": "2026-12-08T02:00:08.000Z"
   },
   {
    "s": "BTC-EUR",
    "n": "Bitcoin",
-   "v": 43395.4,
-   "d": 1.19,
+   "v": 43455.94,
+   "d": 1.33,
    "moeda": "EUR",
-   "at": "2026-12-08T02:09:05.000Z"
+   "at": "2026-12-08T02:10:08.000Z"
   }
  ],
  "cambios": [
@@ -207,7 +207,7 @@
   }
  ],
  "inflacao": {
-  "v": 103.67,
+  "v": 3.4,
   "at": "2026-11",
   "src": "prc_hicp_minr"
  },
