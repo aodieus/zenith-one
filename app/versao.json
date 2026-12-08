@@ -1,16 +1,48 @@
 {
- "versao": "1.4.67",
+ "versao": "1.4.68",
  "ficheiro": "index.html",
- "sha256": "8fddbbda24dc9dce04a36a41b3a209e70217b15f1b4b5d098260b327531a1077",
- "novidades": "Registo rápido já não desaparece depois de guardar.",
+ "sha256": "44fee72235ca5cfd7d26f19a1e549f9338777f4bc97b62cd8d513aede532e2b6",
+ "novidades": "Atualização ao voltar à app e sincronizar sem recarregar.",
  "itens": [
   {
-   "ic": "⚡",
-   "t": "Registo rápido fica no sítio",
-   "d": "Depois de guardar no Início, o campo continua lá para o próximo registo."
+   "ic": "⬆️",
+   "t": "Atualização também ao voltar à app",
+   "d": "Procura versão nova quando voltas à app (não só quando a abres de novo) e de 30 em 30 min com ela aberta."
+  },
+  {
+   "ic": "🔄",
+   "t": "Sincronizar sem recarregar",
+   "d": "A página já não recarrega; o que foi apagado num aparelho já não volta do outro."
+  },
+  {
+   "ic": "🧭",
+   "t": "Modo simples com 10",
+   "d": "Junta a Saúde financeira e o Backup (continua desligado por defeito)."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.68",
+   "data": "08/12/2026",
+   "t": "Atualização ao voltar à app e sincronizar sem recarregar.",
+   "itens": [
+    {
+     "ic": "⬆️",
+     "t": "Atualização também ao voltar à app",
+     "d": "Procura versão nova quando voltas à app (não só quando a abres de novo) e de 30 em 30 min com ela aberta."
+    },
+    {
+     "ic": "🔄",
+     "t": "Sincronizar sem recarregar",
+     "d": "A página já não recarrega; o que foi apagado num aparelho já não volta do outro."
+    },
+    {
+     "ic": "🧭",
+     "t": "Modo simples com 10",
+     "d": "Junta a Saúde financeira e o Backup (continua desligado por defeito)."
+    }
+   ]
+  },
   {
    "v": "1.4.67",
    "data": "08/12/2026",

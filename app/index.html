@@ -5,7 +5,7 @@
 <script>
 /* Zenith One — arranque com atualização automática (v1.4.49). Se houver uma versão mais nova guardada no telemóvel, entra nela; se falhar, volta à versão instalada. */
 (function(){try{
- var BV='1.4.67';
+ var BV='1.4.68';
  if(window.__zuInner){return;}
  window.__zuBase=BV;
  var ls=window.localStorage;if(!ls||!window.indexedDB)return;
@@ -471,7 +471,7 @@ footer{text-align:center;color:var(--muted);font-size:11px;line-height:1.4;paddi
 </section>
 <section class="tab" id="credito"></section>
 </main>
-<footer>Dados só neste dispositivo. Faz backups regularmente.<br>© 2026 Diego Pires Silva · Zenith One · v1.4.67<br><em>A vida muda. Atualiza.</em></footer>
+<footer>Dados só neste dispositivo. Faz backups regularmente.<br>© 2026 Diego Pires Silva · Zenith One · v1.4.68<br><em>A vida muda. Atualiza.</em></footer>
 
 <script>
 try{if(localStorage.getItem("sp_theme")==="dark")document.documentElement.dataset.theme="dark";}catch(e){}const LK='sistema_pessoal_lang';let LANG='pt';try{LANG=localStorage.getItem(LK)==='en'?'en':'pt';}catch(e){}
@@ -3928,7 +3928,7 @@ document.addEventListener('click',e=>{const p=e.target.closest&&e.target.closest
 
 // ================= 4) Voltar ao mesmo sítio =================
 const PK='sp_pos57';let POS={};try{POS=JSON.parse(localStorage.getItem(PK)||'{}')||{};}catch(e){POS={};}
-const MEMV='1.4.67';if(POS.v!==MEMV)POS={v:MEMV};POS.y=POS.y||{};POS.g=POS.g||{};POS.t=POS.t||{};POS.gt=POS.gt||{};
+const MEMV='1.4.68';if(POS.v!==MEMV)POS={v:MEMV};POS.y=POS.y||{};POS.g=POS.g||{};POS.t=POS.t||{};POS.gt=POS.gt||{};
 const fresh=t=>{let m=35;try{const q=localStorage.getItem('sp_memmin');if(q!==null)m=+q;}catch(e){}return m<0||(m>0&&!!t&&Date.now()-t<m*60000);};
 const savePos=()=>{try{localStorage.setItem(PK,JSON.stringify(POS));}catch(e){}};
 const grpOf=n=>{const g=GROUPS.find(g=>g[2].some(t=>t[0]===n));return g?g[0]:null;};
@@ -5671,7 +5671,7 @@ emprestimos:['Empréstimos','Loans',[
 ['O meu dia em blocos 🕘','No topo da Rotina: Hoje/Amanhã numa linha do tempo com a Agenda (📅), as tarefas com hora (✅) e as rotinas (🔁). Os espaços livres aparecem a tracejado com uma sugestão — a tarefa sem hora mais prioritária da Matriz — e o botão «Encaixar» dá-lhe essa hora. Horário do dia e duração por defeito em Definições → Início.','Day in blocks 🕘','Timeline with free gaps.'],
 ['App web e sincronização 🔄','A mesma app no computador: https://aodieus.github.io/zenith-one/app/ (o código é o mesmo do telemóvel; os teus dados nunca ficam lá). Na primeira vez, a app web pede o repositório privado, a chave (token) e a palavra-passe do backup — as mesmas do telemóvel — e traz os teus dados. Em Definições → Automação e GitHub → «Sincronizar entre aparelhos»: liga em cada aparelho; com «sozinha» sincroniza ao abrir e ao sair; «🔄 Sincronizar agora» faz já. Como junta: o ficheiro cifrado sync/zenith.json.enc no teu repositório privado guarda a última versão; cada aparelho junta registo a registo — se o mesmo movimento/tarefa foi mudado nos dois, ganha a alteração mais recente; o que foi para a Lixeira num aparelho sai também do outro; hábitos juntam os dias feitos dos dois. Se a palavra-passe for diferente, avisa e não mexe em nada. Depois de trazer alterações, a app recarrega sozinha.','Web app and sync 🔄','Same app on your computer, encrypted sync.'],
 ['Widget no ecrã inicial 📱','Em Definições → Automação e GitHub → «Widget no ecrã inicial»: liga «Publicar um resumo para o widget» e carrega «Atualizar o widget agora». A app cria um Gist secreto no teu GitHub. Para isso precisa de uma chave só para o widget: github.com/settings/tokens → Tokens (classic) → Generate new token (classic) → marca só «gist» → Generate; copia e cola em «Chave só para o widget». Esta chave só mexe em Gists, não nos teus repositórios com: tarefas por fazer hoje, feitas, próxima tarefa, hábitos x/y, nome e nível do mascote e humor de hoje; «Pode gastar» só se ligares. Atualiza ao abrir, ao sair e de 15 em 15 minutos com a app aberta. No KWGT (Android), num texto: $wg("<link>", json, ".tarefas")$ — o link aparece nas Definições com 📋 Copiar. Atalhos: o toque no widget pode abrir a app web numa página com #tab=… (ex.: …/app/#tab=financas, #tab=rotina, #tab=habitos).','Home widget 📱','KWGT via secret Gist.'],
-['Modo simples e ajuda 🧭','Em Definições → Aspeto e mascote → «Modo simples e ajuda». Modo simples: as barras de separadores mostram só 8 — Início, Rotina, Perfil, Hábitos, Movimentos, Orçamentos, Relatórios e Definições; os outros ficam escondidos (não apagados) e voltam ao desligar. «i» em 2 níveis: o manual abre com as 3 primeiras secções (o essencial) e o botão «📖 Ver o manual completo (+N)» mostra o resto. Primeiros passos: cartão no Início com 8 passos (nome e foto, conta, 1.º movimento, hábito, limite ou orçamento, backup cifrado, mascote, abrir um «i»), cada um com «Ir ›» para o sítio certo; risca sozinho o que já fizeste e desaparece quando está tudo feito. «Esconder este cartão» tira-o; volta a ligar nas Definições.','Simple mode & help 🧭','8 tabs, 2-level help, first steps.'],
+['Modo simples e ajuda 🧭','Em Definições → Aspeto e mascote → «Modo simples e ajuda». Modo simples (desligado por defeito): as barras de separadores mostram só 10 — Início, Rotina, Perfil, Hábitos, Movimentos, Orçamentos, Relatórios, Saúde financeira, Definições e Backup; os outros ficam escondidos (não apagados) e voltam ao desligar. «i» em 2 níveis: o manual abre com as 3 primeiras secções (o essencial) e o botão «📖 Ver o manual completo (+N)» mostra o resto. Primeiros passos: cartão no Início com 8 passos (nome e foto, conta, 1.º movimento, hábito, limite ou orçamento, backup cifrado, mascote, abrir um «i»), cada um com «Ir ›» para o sítio certo; risca sozinho o que já fizeste e desaparece quando está tudo feito. «Esconder este cartão» tira-o; volta a ligar nas Definições.','Simple mode & help 🧭','8 tabs, 2-level help, first steps.'],
 ['Organizar separadores ⇅','Em Definições → Separadores → «⇅ Organizar separadores» → Abrir. Tens duas formas: «⇅ Ordenar e esconder à mão» (arrastas pela pega ⠿ ou usas ↑ ↓ dentro de cada grupo; 👁 esconde ou mostra — esconder não apaga nada) e «💡 Organização proposta», que mostra a ordem que proponho para Dia, Eu, Dinheiro e Análise, a razão e a ordem que tens agora. «✓ Aplicar a proposta» pede confirmação; «↺ Repor a ordem anterior» volta ao que tinhas. Os botões dentro de Análise (Resumo, Gastos, Previsão, Fluxo, Saldo, Património, Crédito) seguem esta mesma ordem.','Organise tabs ⇅','By hand or apply my proposal.'],
 ['Frequência das atualizações ⬆️','Definições → Automação e GitHub → Atualizações automáticas → «Procurar versão nova»: sempre que abro, de 1 em 1 hora, 3 em 3, 6 em 6 (padrão), 12 em 12 ou uma vez por dia. «Procurar agora» continua a procurar na hora.','Update frequency ⬆️','Choose how often.'],
 ['Pessoas: filtro, arquivo e instituições','Em cima do cartão: «Com saldo» (por defeito: só quem te deve ou a quem deves), «Todas» e «🏦 Instituições» (bancos, empresas e Estado, ex.: Montepio — ficam à parte das pessoas). Na ficha: «Arquivar» esconde a pessoa (fica em «📦 Arquivadas» no fim do cartão; não apaga nada e volta sozinha se houver dívida nova) e «É uma instituição» muda-a de grupo.','People: filter, archive, institutions','With balance / All / Institutions. Archive hides a person; nothing is deleted.'],
@@ -7243,7 +7243,7 @@ window.ord92.open=open;window.ord92.close=close;
 
 // ---------- v1.4.26: sino, empréstimos, Zeni, gastos frequentes, páginas, atualizações ----------
 try{(function(){
-const T=(p,e)=>LANG==='en'?e:p;const $=id=>document.getElementById(id);const APPV='1.4.67';
+const T=(p,e)=>LANG==='en'?e:p;const $=id=>document.getElementById(id);const APPV='1.4.68';
 const st=document.createElement('style');st.textContent=`
 #bp77 .g93{margin:12px 2px 2px;font-size:13px;font-weight:700;letter-spacing:.02em}
 #bp77 .bi77.t1 b{color:#c0392b}html[data-theme="dark"] #bp77 .bi77.t1 b{color:#ff8a7a}
@@ -10046,7 +10046,7 @@ document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest
 try{const _wo=window.open;window.open=function(){ext();return _wo.apply(this,arguments);};}catch(e){}
 window.lockGrace119=()=>{const s=S();return{ext:(+s.grace||0)*60000,idle:(+s.idle||1)*60000};};
 // ===================== ATUALIZAÇÕES AUTOMÁTICAS =====================
-const BASE=window.__zuBase||'1.4.67',RUN=window.__zuRun||'1.4.67';const URLJ=()=>String((S().upUrl||'https://raw.githubusercontent.com/aodieus/zenith-one/main/app/')).replace(/\/?$/,'/');
+const BASE=window.__zuBase||'1.4.68',RUN=window.__zuRun||'1.4.68';const URLJ=()=>String((S().upUrl||'https://raw.githubusercontent.com/aodieus/zenith-one/main/app/')).replace(/\/?$/,'/');
 const cmpV=(a,b)=>{const A=String(a).split('.').map(n=>+n||0),B=String(b).split('.').map(n=>+n||0);for(let i=0;i<Math.max(A.length,B.length);i++){if((A[i]||0)!==(B[i]||0))return(A[i]||0)>(B[i]||0)?1:-1;}return 0;};
 const LS={g:k=>{try{return localStorage.getItem(k);}catch(e){return null;}},s:(k,v)=>{try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v);}catch(e){}}};
 function idb(fn){return new Promise((res,rej)=>{const rq=indexedDB.open('zu',1);rq.onupgradeneeded=()=>rq.result.createObjectStore('f');rq.onerror=()=>rej(rq.error);rq.onsuccess=()=>{try{fn(rq.result,res,rej);}catch(e){rej(e);}};});}
@@ -10080,6 +10080,7 @@ window.zuCheck119=check;
 window.addEventListener('load',()=>setTimeout(()=>{LS.s('zu_try',null);const m=LS.g('zu_msg');if(m){LS.s('zu_msg',null);setTimeout(()=>toast(m),1500);}},2500));
 if(document.readyState==='complete')setTimeout(()=>LS.s('zu_try',null),2500);
 setTimeout(()=>check(false),3000);
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState!=='visible')return;const last=+LS.g('zu_last')||0;const ev=LS.g('zu_every');const hh=ev==null?6:+ev;const lim=Math.max(hh*36e5,15*60000);if(Date.now()-last>=lim)setTimeout(()=>check(false),1500);});setInterval(()=>{if(document.visibilityState==='visible'){const last=+LS.g('zu_last')||0;const ev=LS.g('zu_every');const hh=ev==null?6:+ev;if(Date.now()-last>=Math.max(hh*36e5,30*60000))check(false);}},5*60000);
 setTimeout(()=>{try{let j={};try{j=JSON.parse(LS.g('zu_json')||'{}');}catch(_){}if(RUN!==BASE&&LS.g('zu_seen')!==RUN&&j.versao===RUN){LS.s('zu_seen',RUN);news(j);}else if(!LS.g('zu_seen'))LS.s('zu_seen',RUN);}catch(e){}},2500);
 function drawSet(){const c=$('fn119u');if(!c)return;const sv=LS.g('zu_ver');const wait=sv&&sv!==LS.g('zu_bad')&&cmpV(sv,RUN)>0?sv:'';const last=+LS.g('zu_last')||0;const ev=LS.g('zu_every');const hh=ev==null?6:+ev;
  const dot=(col,t,s2)=>`<div style="display:flex;gap:10px;align-items:flex-start;padding:7px 0"><span style="width:12px;height:12px;border-radius:50%;background:${col};flex:none;margin-top:4px"></span><span><b style="font-size:14px">${t}</b><small style="display:block;color:var(--muted,#5c685e)">${s2}</small></span></div>`;
@@ -11356,11 +11357,11 @@ const b64e=s=>btoa(unescape(encodeURIComponent(s))),b64d=s=>decodeURIComponent(e
 // ---------- juntar registo a registo ----------
 const TS=x=>String((x&&(x.editedAt||x.updatedAt||x.completedAt||x.doneAt||x.closedAt||x.createdAt||x.at))||'');
 const KEYF=x=>{if(x==null)return'';if(typeof x!=='object')return 's:'+String(x);if(x.rid&&x.date)return 'r:'+x.rid+':'+x.date;if(x.id!=null)return 'i:'+x.id;if(x.kind&&x.item&&x.item.id!=null)return 'k:'+x.kind+':'+x.item.id+':'+(x.at||'');if(x.name!=null&&x.history)return 'h:'+x.name;if(x.at)return 'a:'+x.at+':'+(x.txt||x.text||x.date||'');if(x.date&&x.name)return 'd:'+x.date+':'+x.name;return 'j:'+JSON.stringify(x);};
-function mergeArr(a,b,del){a=Array.isArray(a)?a:[];b=Array.isArray(b)?b:[];if(a.every(x=>typeof x!=='object')&&b.every(x=>typeof x!=='object'))return null;const M=new Map();a.forEach(x=>M.set(KEYF(x),x));b.forEach(y=>{const k=KEYF(y);const x=M.get(k);if(!x){M.set(k,y);return;}if(x&&y&&x.history&&y.history&&x.name!=null){const h=Array.from(new Set([].concat(x.history,y.history))).sort();M.set(k,Object.assign({},TS(y)>TS(x)?y:x,{history:h}));return;}if(TS(y)>TS(x))M.set(k,y);});
+function mergeArr(a,b,del,base){a=Array.isArray(a)?a:[];b=Array.isArray(b)?b:[];if(a.every(x=>typeof x!=='object')&&b.every(x=>typeof x!=='object'))return null;const M=new Map();const bk=new Set(b.map(KEYF));a.forEach(x=>{const k=KEYF(x);if(base&&base.has(k)&&!bk.has(k))return;M.set(k,x);});b.forEach(y=>{const k=KEYF(y);const x=M.get(k);if(!x){if(base&&base.has(k))return;M.set(k,y);return;}if(x&&y&&x.history&&y.history&&x.name!=null){const h=Array.from(new Set([].concat(x.history,y.history))).sort();M.set(k,Object.assign({},TS(y)>TS(x)?y:x,{history:h}));return;}if(TS(y)>TS(x))M.set(k,y);});
  let out=[...M.values()];if(del&&del.size)out=out.filter(x=>!(x&&typeof x==='object'&&x.id!=null&&del.has(String(x.id))&&!(TS(x)>del.get(String(x.id)))));return out;}
-function merge(L,R){if(!R||typeof R!=='object')return {M:L,n:0};const fresh=!(L.transactions||[]).length&&!(L.tasks||[]).length&&!((L.set133||{}).last);if(fresh){const M=Object.assign({},R,{set122:Object.assign({},R.set122||{},L.set122||{}),set133:Object.assign({},R.set133||{},L.set133||{})});return {M,n:(R.transactions||[]).length+(R.tasks||[]).length};}const del=new Map();[].concat(L.trash||[],R.trash||[]).forEach(t=>{if(t&&t.item&&t.item.id!=null){const k=String(t.item.id);const at=String(t.at||'');if(!del.has(k)||del.get(k)<at)del.set(k,at);}});del.size=del.size;
+function merge(L,R,BASE){if(!R||typeof R!=='object')return {M:L,n:0};const fresh=!(L.transactions||[]).length&&!(L.tasks||[]).length&&!((L.set133||{}).last);if(fresh){const M=Object.assign({},R,{set122:Object.assign({},R.set122||{},L.set122||{}),set133:Object.assign({},R.set133||{},L.set133||{})});return {M,n:(R.transactions||[]).length+(R.tasks||[]).length};}const del=new Map();[].concat(L.trash||[],R.trash||[]).forEach(t=>{if(t&&t.item&&t.item.id!=null){const k=String(t.item.id);const at=String(t.at||'');if(!del.has(k)||del.get(k)<at)del.set(k,at);}});del.size=del.size;
  const newer=String(R.updatedAt||'')>String(L.updatedAt||'');const M={};let n=0;const keys=new Set([...Object.keys(L),...Object.keys(R)]);
- keys.forEach(k=>{const a=L[k],b=R[k];if(b===undefined){M[k]=a;return;}if(a===undefined){M[k]=b;n++;return;}if(Array.isArray(a)||Array.isArray(b)){const m=k==='trash'?mergeArr(a,b,null):mergeArr(a,b,del);if(m===null){M[k]=newer?b:a;}else{M[k]=m;if(m.length!==(Array.isArray(a)?a.length:0))n+=Math.abs(m.length-(a||[]).length);}return;}
+ keys.forEach(k=>{const a=L[k],b=R[k];if(b===undefined){M[k]=a;return;}if(a===undefined){M[k]=b;n++;return;}if(Array.isArray(a)||Array.isArray(b)){const bs=BASE&&BASE[k]?new Set(BASE[k]):null;const m=k==='trash'?mergeArr(a,b,null,bs):mergeArr(a,b,del,bs);if(m===null){M[k]=newer?b:a;}else{M[k]=m;if(m.length!==(Array.isArray(a)?a.length:0))n+=Math.abs(m.length-(a||[]).length);}return;}
   if(k==='set133'||k==='set122'){M[k]=Object.assign({},b,a);return;}M[k]=newer?b:a;});
  if(Array.isArray(M.log)&&M.log.length>400)M.log=M.log.slice(-400);M.updatedAt=newer?R.updatedAt:L.updatedAt;return {M,n};}
 window.merge133=merge;
@@ -11369,12 +11370,13 @@ const PATH='sync/zenith.json.enc';let BUSY=false;
 async function sync(manual){const s=S();if(BUSY)return;if(!s.sync&&!manual)return;const g=G122();if(!g.ghRepo||!g.ghTok||!PW()){if(manual)msg(T('Falta ligar o GitHub privado (repositório, chave e palavra-passe do backup).','Connect the private GitHub first.'),0);return;}
  if(!window.crypt122){if(manual)msg('crypto',0);return;}BUSY=true;msg(T('A sincronizar…','Syncing…'),2);
  try{const f=await gh(PATH);let R=null;if(f&&f.content){try{R=JSON.parse(await window.crypt122.decrypt(b64d(f.content),PW()));}catch(e){throw new Error(T('palavra-passe diferente da do outro aparelho','password differs from the other device'));}}
-  const before=JSON.stringify(d);const {M,n}=merge(JSON.parse(before),R);const changed=JSON.stringify(M)!==before;
+  const before=JSON.stringify(d);let BASE=null;try{BASE=JSON.parse(localStorage.getItem('sy133base')||'null');}catch(_){}const {M,n}=merge(JSON.parse(before),R,R?BASE:null);const changed=JSON.stringify(M)!==before;
   if(changed){Object.keys(d).forEach(k=>{if(!(k in M))delete d[k];});Object.assign(d,M);}
   S().last=new Date().toISOString();S().lastDev=s.dev;save();
   const enc=await window.crypt122.encrypt(JSON.stringify(d),PW());let sha=f&&f.sha;await gh(PATH,{method:'PUT',body:{message:'sync '+s.dev+' '+new Date().toISOString().slice(0,16),content:b64e(enc),sha}});
   msg((changed?T('Sincronizado: ','Synced: ')+(n||1)+T(' alteração(ões) trazidas do outro aparelho.',' change(s) from the other device.'):T('Sincronizado. Já estava tudo igual.','Synced. Already up to date.')),1);
-  if(changed){try{sessionStorage.setItem('sy133r','1');}catch(_){}if(document.hidden)window.__rl133=1;else setTimeout(()=>location.reload(),900);}}
+  try{const B={};Object.keys(d).forEach(k=>{const v=d[k];if(Array.isArray(v)&&v.some(x=>x&&typeof x==='object'))B[k]=v.map(KEYF);});localStorage.setItem('sy133base',JSON.stringify(B));}catch(_){}
+  if(changed){try{tab(curTab);}catch(_){}}}
  catch(e){msg(T('Não consegui sincronizar: ','Sync failed: ')+(e.message||e),0);}BUSY=false;drawSet();}
 window.sync133=sync;
 let MSG='';function msg(m,ok){MSG=(ok===1?'✅ ':ok===2?'⏳ ':'⚠️ ')+m;try{toast(m);}catch(_){}const e=$('sym133');if(e)e.textContent=MSG;}
@@ -11438,7 +11440,7 @@ const T=(p,e)=>LANG==='en'?e:p;const $=id=>document.getElementById(id);
 function S(){let s=d.set134;if(!s||typeof s!=='object')s=d.set134={};const D={simple:0,man2:1,steps:1,stepsOff:0};for(const k in D)if(s[k]===undefined)s[k]=D[k];return s;}
 window.S134=S;
 // ---------- modo simples ----------
-const SIMPLE=['inicio','rotina','perfil','habitos','financas','orcamentos','relatorios','definicoes'];
+const SIMPLE=['inicio','rotina','perfil','habitos','financas','orcamentos','relatorios','revisao','definicoes','dados'];
 function simple(){document.body.classList.toggle('sm134',!!S().simple);}
 const css=SIMPLE.map(t=>`:not([data-tab="${t}"])`).join('');
 // ---------- «i» em 2 níveis ----------
@@ -11469,7 +11471,7 @@ window.addEventListener('click',e=>{if(e.target.closest&&e.target.closest('#ib65
 // ---------- Definições ----------
 const ck=(k,l,sub)=>`<label class="ck"><input type="checkbox" data-s134="${k}"${k==='stepsOff'?(S().stepsOff?'':' checked'):(S()[k]?' checked':'')}><span>${l}${sub?`<small class="hint" style="display:block;margin:2px 0 0">${sub}</small>`:''}</span></label>`;
 function setUI(){const g=$('fn133')||$('fn128')||$('fn127');if(!g||$('fn134'))return;g.insertAdjacentHTML('afterend',`<div class="g" id="fn134"><b>🧭 ${T('Modo simples e ajuda','Simple mode & help')}</b>
- ${ck('simple',T('Modo simples: só 8 separadores','Simple mode: only 8 tabs'),T('Início, Rotina, Perfil, Hábitos, Movimentos, Orçamentos, Relatórios e Definições. Os outros ficam escondidos, não apagados — desliga para voltarem.','Others are hidden, not deleted.'))}
+ ${ck('simple',T('Modo simples: só 10 separadores','Simple mode: only 10 tabs'),T('Início, Rotina, Perfil, Hábitos, Movimentos, Orçamentos, Relatórios, Saúde financeira, Definições e Backup. Os outros ficam escondidos, não apagados — desliga para voltarem.','Others are hidden, not deleted.'))}
  ${ck('man2',T('«i» em 2 níveis: primeiro o resumo','«i» in 2 levels: summary first'),T('Mostra as 3 primeiras secções e o botão «Ver o manual completo».','Shows 3 sections and a button for the rest.'))}
  ${ck('stepsOff',T('Cartão «Primeiros passos» no Início','«First steps» card on Home'),T('Some sozinho quando tudo estiver feito.','Disappears when all done.'))}</div>`);}
 document.addEventListener('change',e=>{const el=e.target;if(!el||!el.dataset||!el.dataset.s134)return;const k=el.dataset.s134;if(k==='stepsOff')S().stepsOff=el.checked?0:1;else S()[k]=el.checked?1:0;save();simple();toast(T('Guardado.','Saved.'));if(k==='simple'){try{tab(curTab);}catch(_){}}});
