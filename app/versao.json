@@ -1,6 +1,6 @@
 {
- "versao": "1.4.50",
+ "versao": "1.4.51",
  "ficheiro": "index.html",
- "sha256": "d8b86dba3da89beaf6d91340ce74344112ef55637e1f4a6c321315da9c871356",
- "novidades": "Perfil vivo: humor e energia num toque, etiquetas do dia, contagens, palavra de hoje, conquistas com imagem para partilhar, o teu ano em números, ano em pixels, foto do mês, Puff virtual e «Neste dia, há 1 ano»."
+ "sha256": "20b1e8c9bc5a8c105c0c5b2d60346e33e8a5933dbe8625bebdc7f54d24eba5bc",
+ "novidades": "A página Perfil voltou (Eu → Perfil) com tudo: conquistas, algoritmo, metas, linha do tempo, carta, pixels, foto do mês e Puff. Definições → Módulos: muda a ordem dos separadores com ↑ ↓."
 }

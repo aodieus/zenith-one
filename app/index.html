@@ -5,7 +5,7 @@
 <script>
 /* Zenith One — arranque com atualização automática (v1.4.49). Se houver uma versão mais nova guardada no telemóvel, entra nela; se falhar, volta à versão instalada. */
 (function(){try{
- var BV='1.4.50';
+ var BV='1.4.51';
  if(window.__zuInner){return;}
  window.__zuBase=BV;
  var ls=window.localStorage;if(!ls||!window.indexedDB)return;
@@ -470,7 +470,7 @@ footer{text-align:center;color:var(--muted);font-size:11px;line-height:1.4;paddi
 </section>
 <section class="tab" id="credito"></section>
 </main>
-<footer>Dados só neste dispositivo. Faz backups regularmente.<br>© 2026 Diego Pires Silva · Zenith One · v1.4.50<br><em>A vida muda. Atualiza.</em></footer>
+<footer>Dados só neste dispositivo. Faz backups regularmente.<br>© 2026 Diego Pires Silva · Zenith One · v1.4.51<br><em>A vida muda. Atualiza.</em></footer>
 
 <script>
 try{if(localStorage.getItem("sp_theme")==="dark")document.documentElement.dataset.theme="dark";}catch(e){}const LK='sistema_pessoal_lang';let LANG='pt';try{LANG=localStorage.getItem(LK)==='en'?'en':'pt';}catch(e){}
@@ -1821,7 +1821,7 @@ function load(){try{let d=JSON.parse(localStorage.getItem(KEY));if(d&&typeof d==
 let d=load(),timerInt=null,remaining=1800;
 let saveWarned=false;function save(){d.updatedAt=iso();try{localStorage.setItem(KEY,JSON.stringify(d));}catch(e){if(!saveWarned){saveWarned=true;alert('Não foi possível guardar neste dispositivo (armazenamento cheio ou bloqueado). Exporta um backup já.');}}}
 
-const GROUPS=[['dia','Dia',[['inicio','Início'],['rotina','Rotina'],['foco','Foco'],['matriz','Matriz'],['calendario','Calendário'],['agenda','Agenda']]],['eu','Eu',[['contactos','Contactos'],['energia','Energia'],['habitos','Hábitos'],['equilibrio','Equilíbrio'],['valores','Valores'],['evolucao','Evolução'],['semana','Revisão semanal'],['negocios','Projectos'],['estatisticas','Estatísticas']]],['dinheiro','Dinheiro',[['financas','Movimentos'],['contas','Contas'],['orcamentos','Orçamentos'],['contencao','Contenção'],['emprestimos','Empréstimos'],['planear','Planeamento'],['balance','Balance'],['networth','Património'],['cashflow','Cash-flow'],['spending','Spending'],['outlook','Outlook'],['importar','Importar CSV']]],['mais','Mais',[['revisao','Revisão'],['cartoes','Cartões'],['dados','Backup']]]];
+const GROUPS=[['dia','Dia',[['inicio','Início'],['rotina','Rotina'],['foco','Foco'],['matriz','Matriz'],['calendario','Calendário'],['agenda','Agenda']]],['eu','Eu',[['perfil','Perfil'],['contactos','Contactos'],['energia','Energia'],['habitos','Hábitos'],['equilibrio','Equilíbrio'],['valores','Valores'],['evolucao','Evolução'],['semana','Revisão semanal'],['negocios','Projectos'],['estatisticas','Estatísticas']]],['dinheiro','Dinheiro',[['financas','Movimentos'],['contas','Contas'],['orcamentos','Orçamentos'],['contencao','Contenção'],['emprestimos','Empréstimos'],['planear','Planeamento'],['balance','Balance'],['networth','Património'],['cashflow','Cash-flow'],['spending','Spending'],['outlook','Outlook'],['importar','Importar CSV']]],['mais','Mais',[['revisao','Revisão'],['cartoes','Cartões'],['dados','Backup']]]];
 function tab(name){const el=document.getElementById(name);if(!el||!el.classList.contains('tab'))name='inicio';if(!GROUPS.some(g=>g[2].some(t=>t[0]===name)))name=name==='cartoes'?'contas':'inicio';curTab=name;try{fbarDraw();}catch(e){}const g=GROUPS.find(g=>g[2].some(t=>t[0]===name));
 $('subnav').innerHTML=g[2].map(t=>`<button data-tab="${t[0]}" class="${t[0]===name?'active':''}">${t[1]}</button>`).join('');
 document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x.id===name));
@@ -3293,8 +3293,8 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('srch47').hidden
 
 // ===== G2) Automatizações e módulos =====
 const CORE=['inicio','definicoes','dados','financas','contas','rotina','agenda'];
-let ORIG=null;const origG=()=>{if(!ORIG)ORIG=GROUPS.map(g=>[g[0],g[1],g[2].map(t=>t.slice())]);return ORIG;};
-function applyHidden(){const hid=new Set(arr('hiddenTabs'));origG().forEach(o=>{const g=GROUPS.find(x=>x[0]===o[0]);if(!g)return;let L=o[2].filter(t=>CORE.includes(t[0])||!hid.has(t[0]));if(!L.length)L=[o[2][0]];g[2]=L;});}
+let ORIG=null;const origG=()=>{if(!ORIG)ORIG=GROUPS.map(g=>[g[0],g[1],g[2].map(t=>t.slice())]);return ORIG;};window.origG121=origG;setTimeout(()=>{window.applyHidden121=applyHidden;window.drawAuto121=drawAuto;},0);
+function applyHidden(){const hid=new Set(arr('hiddenTabs'));origG().forEach(o=>{const g=GROUPS.find(x=>x[0]===o[0]);if(!g)return;let L=o[2].filter(t=>CORE.includes(t[0])||!hid.has(t[0]));const OR=(d.tabOrd120||{})[o[0]];if(OR&&OR.length)L=L.slice().sort((a,b)=>{const x=OR.indexOf(a[0]),y=OR.indexOf(b[0]);return(x<0?999:x)-(y<0?999:y);});if(!L.length)L=[o[2][0]];g[2]=L;});}
 function drawAuto(){const b=ensure('definicoes','au47','beforeend');if(!b)return;const a=AU(),hid=new Set(arr('hiddenTabs'));
  const chk=(k,l)=>`<label class="fl" style="display:flex;gap:8px;align-items:center;margin:8px 0"><input type="checkbox" style="width:auto" data-c47="au-${k}"${a.on[k]?' checked':''}> ${l}</label>`;
  const sel=(k,vals,cur,suf)=>`<select data-c47="au-${k}">${vals.map(v=>`<option value="${v}"${+cur===v?' selected':''}>${v}${suf}</option>`).join('')}</select>`;
@@ -3303,8 +3303,8 @@ function drawAuto(){const b=ensure('definicoes','au47','beforeend');if(!b)return
  ${chk('bud',T('Orçamento perto do limite','Budget close to the limit'))}${sel('budPct',[80,90,100],a.budPct,'%')}
  ${chk('hab',T('Hábitos interrompidos','Broken habits'))}${chk('dec',T('Decisões por rever (30 e 90 dias)','Decisions to review (30 and 90 days)'))}
  <label class="fl" for="auMax47">${T('Máximo de avisos no Início','Maximum alerts on Home')}</label>${sel('max',[1,2,3,4,5],a.max,'')}
- <h3>${T('Módulos','Modules')}</h3><p class="hint">${T('Esconde separadores que não usas. Os dados ficam guardados e voltam quando os ligares. Início, Rotina, Agenda, Movimentos, Contas, Backup e Definições não se podem esconder.','Hide tabs you do not use. The data stays stored and returns when you turn them on. Home, Routine, Agenda, Transactions, Accounts, Backup and Settings cannot be hidden.')}</p>
- ${origG().map(g=>g[2].filter(t=>!CORE.includes(t[0])).map(t=>`<label class="fl" style="display:flex;gap:8px;align-items:center;margin:6px 0"><input type="checkbox" style="width:auto" data-c47="mod" data-id="${t[0]}"${hid.has(t[0])?'':' checked'}> ${esc(t[1])} <small class="muted">· ${esc(g[1])}</small></label>`).join('')).join('')}</div>`,false);}
+ <h3>${T('Módulos','Modules')}</h3><p class="hint">${T('Esconde separadores que não usas e muda a ordem com ↑ ↓. Os dados ficam guardados e voltam quando os ligares. Início, Rotina, Agenda, Movimentos, Contas, Backup e Definições não se podem esconder.','Hide tabs and reorder them with ↑ ↓.')}</p>
+ <p class="hint" style="margin:4px 0">${T('Usa ↑ ↓ para mudar a ordem dos separadores dentro de cada grupo.','Use ↑ ↓ to reorder tabs within each group.')}</p>${origG().map(g=>{const OR=(d.tabOrd120||{})[g[0]]||[];const L=g[2].slice().sort((a,b)=>{const x=OR.indexOf(a[0]),y=OR.indexOf(b[0]);return(x<0?999:x)-(y<0?999:y);});return `<div style="margin:12px 0 4px;font-weight:700">${esc(g[1])}</div>`+L.map((t,i)=>`<div style="display:flex;align-items:center;gap:6px;margin:4px 0"><label class="fl" style="display:flex;gap:8px;align-items:center;margin:0;flex:1"><input type="checkbox" style="width:auto" data-c47="mod" data-id="${t[0]}"${hid.has(t[0])||CORE.includes(t[0])?'':' checked'}${CORE.includes(t[0])?' checked disabled':''}> ${esc(t[1])}</label><button type="button" class="small secondary" data-mo121="${g[0]}|${t[0]}|u" ${i?'':'disabled'} style="width:auto;margin:0;padding:3px 10px" aria-label="${T('Subir','Up')}">↑</button><button type="button" class="small secondary" data-mo121="${g[0]}|${t[0]}|d" ${i<L.length-1?'':'disabled'} style="width:auto;margin:0;padding:3px 10px" aria-label="${T('Descer','Down')}">↓</button></div>`).join('');}).join('')}</div>`,false);}
 
 // ===== eventos =====
 document.addEventListener('click',e=>{const b=e.target.closest('[data-v47]');if(!b)return;const a=b.dataset.v47,i=+b.dataset.i;
@@ -3927,7 +3927,7 @@ document.addEventListener('click',e=>{const p=e.target.closest&&e.target.closest
 
 // ================= 4) Voltar ao mesmo sítio =================
 const PK='sp_pos57';let POS={};try{POS=JSON.parse(localStorage.getItem(PK)||'{}')||{};}catch(e){POS={};}
-const MEMV='1.4.50';if(POS.v!==MEMV)POS={v:MEMV};POS.y=POS.y||{};POS.g=POS.g||{};POS.t=POS.t||{};POS.gt=POS.gt||{};
+const MEMV='1.4.51';if(POS.v!==MEMV)POS={v:MEMV};POS.y=POS.y||{};POS.g=POS.g||{};POS.t=POS.t||{};POS.gt=POS.gt||{};
 const fresh=t=>{let m=35;try{const q=localStorage.getItem('sp_memmin');if(q!==null)m=+q;}catch(e){}return m<0||(m>0&&!!t&&Date.now()-t<m*60000);};
 const savePos=()=>{try{localStorage.setItem(PK,JSON.stringify(POS));}catch(e){}};
 const grpOf=n=>{const g=GROUPS.find(g=>g[2].some(t=>t[0]===n));return g?g[0]:null;};
@@ -5621,7 +5621,7 @@ emprestimos:['Empréstimos','Loans',[
 ['Relatório Mensal v2 📈','O Mensal começa pelo «Veredicto» (3 frases com o que aconteceu) e separa o «Resultado real»: o dia a dia de um lado, a indemnização e os pagamentos únicos (dívidas liquidadas de uma vez) do outro. «Runway» = quanto tempo dura o dinheiro livre (contas − cofre; o cofre nunca entra) em 3 cenários: ao ritmo atual sem rendimento, ao ritmo atual com o rendimento certo (ex.: subsídio) e com o teu plano. «Disciplina»: dias dentro do limite, dias sem gastar e melhores séries. «Subcategorias» com o custo por ano a este ritmo e «Fugas» (pequenos gastos repetidos). «Plano do mês»: real vs plano, linha a linha; toca em «Editar o plano» para mudar valores (entradas positivas, saídas negativas). «Previsão a 6 meses» do dinheiro livre. Meses sem dados não aparecem.','Monthly report v2','Verdict, real result, runway (3 scenarios), discipline, subcategories, leaks, plan, 6-month forecast.'],
 ['Contenção 🛡','Dinheiro → Contenção. Escolhe um modelo (Sem saídas, Mês sem gastos, Fim de semana, Personalizado) e a duração (até um dia ou até repor o cofre). Enquanto está ativa, ao registar uma despesa de hoje que bata numa regra, a app pergunta «Queres mesmo?»: «Desisti 💪» conta como poupança; «Esperar X min» obriga a esperar; compras grandes vão para «Quero comprar» durante 24 h; «Já gastei · registar» pede o motivo. Regras: categorias bloqueadas (ou tudo o que não é essencial), teto diário, pausa de 24 h acima de X €, horas de risco (avisos), máximo de levantamentos por semana, lembrete diário. O placar mostra dia X de N, poupado vs o teu normal, vezes que resististe, dias sem gastar e falhas. Sair antes do fim pede 2 confirmações e só fica disponível 24 h depois.','Containment 🛡','Hard rules to stop spending for a period, with scoreboard and 24 h exit.'],
 ['Contactos 📇','Eu → Contactos. Fichas com foto (fica pequena para não pesar), alcunha, telemóvel, e-mail, aniversário, relação, cor, etiquetas, morada e notas. As pessoas dos empréstimos aparecem sozinhas e ficam ligadas (botão «💰 Empréstimos»). Filtros: Todos, Com saldo, Aniversários, Instituições, Arquivados. 🎂 Aviso no dia e X dias antes (Definições); no dia, toca para enviar os parabéns pelo WhatsApp (texto editável em Definições → Contactos). «📥 Importar»: a AppMint não dá acesso direto aos contactos, por isso exportas um ficheiro .vcf na app Contactos do telemóvel e escolhes aqui (vêm nomes, números, e-mails, aniversários e fotos). Arquivar esconde; Apagar pede confirmação e vai para a Lixeira; «Juntar com…» funde duas fichas.','Contacts 📇','Profiles with photo and birthdays; import via .vcf.'],
-['Perfil 👤','Início → cartão «Olá» (toca na tua foto ou em «Perfil»). O perfil vive agora no cartão inicial: foto (com editor: arrastar, aproximar com dois dedos, rodar, espelhar), nome, frase, anel do dia à volta da foto (fecha-se quando o dia está bom: limite, hábitos, tarefas), céu animado conforme a hora e o tempo (estrelas e lua à noite, sol, nuvens, chuva, nevoeiro). Ao tocar abre o perfil completo: dados (✏️ Editar dados = nome, nascimento, cidade), frase, foto, «dias bons seguidos» (gasto variável dentro do limite + pelo menos um hábito) e nível (sobe com tarefas, hábitos, foco, dias bons e vezes que resististe). «O teu algoritmo» aprende com os teus dados: quando gastas mais, o que te dá energia (precisa de 6+ registos de energia), efeito dominó depois de noites fora, quanto poupas quando cumpres o limite, hábitos e dinheiro. «Pontos fortes / A vigiar» dos últimos 7 dias. Metas (cofre, poupanças, extra, dívidas a zero, objetivos). Linha do tempo automática + «➕ Momento». Carta para o teu eu do futuro: aparece no Início uma vez por mês num dia ao acaso. Tudo liga/desliga em Definições → Perfil.','Profile 👤','Cover, algorithm, strengths, goals, timeline, letter.'],
+['Perfil 👤','Eu → Perfil (primeira página de Eu) ou toca na tua foto / «Perfil» no cartão «Olá». No cartão inicial: foto (com editor: arrastar, aproximar com dois dedos, rodar, espelhar), nome, frase, anel do dia à volta da foto (fecha-se quando o dia está bom: limite, hábitos, tarefas), céu animado conforme a hora e o tempo (estrelas e lua à noite, sol, nuvens, chuva, nevoeiro). Ao tocar abre o perfil completo: dados (✏️ Editar dados = nome, nascimento, cidade), frase, foto, «dias bons seguidos» (gasto variável dentro do limite + pelo menos um hábito) e nível (sobe com tarefas, hábitos, foco, dias bons e vezes que resististe). «O teu algoritmo» aprende com os teus dados: quando gastas mais, o que te dá energia (precisa de 6+ registos de energia), efeito dominó depois de noites fora, quanto poupas quando cumpres o limite, hábitos e dinheiro. «Pontos fortes / A vigiar» dos últimos 7 dias. Metas (cofre, poupanças, extra, dívidas a zero, objetivos). Linha do tempo automática + «➕ Momento». Carta para o teu eu do futuro: aparece no Início uma vez por mês num dia ao acaso. Tudo liga/desliga em Definições → Perfil.','Profile 👤','Cover, algorithm, strengths, goals, timeline, letter.'],
 ['Deslizar 👆','Desliza o dedo para o lado no conteúdo para ir à página seguinte ou anterior do mesmo grupo; no fim do grupo passa para o grupo seguinte. Na barra de baixo, deslizar muda de grupo (Dia, Eu, Dinheiro…). As bordas do ecrã ficam livres para o gesto «voltar» do Android; tabelas e listas que deslizam de lado não mudam de página. Definições → Deslizar: ligar/desligar cada parte, sensibilidade, animação.','Swipe 👆','Swipe between sub-pages and groups.'],
 ['Hoje 📰','Cartão no Início com o dia em números. Fonte principal: um robô gratuito no GitHub (aodieus/zenith-one) que corre às 6:17 e às 16:47 e junta tudo num ficheiro; se falhar, a app vai direto às fontes. ⛽ Combustíveis no concelho de Setúbal (DGEG): média do gasóleo e da gasolina 95, variação da semana, posto mais barato e previsão da próxima semana. Também: câmbios (BCE), Euribor (BCE), inflação em Portugal (Eurostat) e o teu cofre ajustado à inflação, bolsas (PSI, S&P 500, Euro Stoxx, Brent — Stooq), ouro e Bitcoin (CoinGecko), número do dia da hotelaria (dormidas em Portugal, Eurostat), títulos de Portugal, Europa/economia, Mundo e Hotelaria (RSS) e «Neste dia» (Wikipédia, desligado por defeito). Atualiza ao abrir (se houver internet) ou no ↻. Definições → Hoje: ligar/desligar e ordenar blocos (↑↓), moedas, Euribor, símbolos, fontes RSS, aviso diário (10:00 por defeito) e «Testar fontes» para ver quais respondem no teu telemóvel.','Today 📰','Daily numbers and headlines from free sources.'],
 ['Planeamento do dinheiro 💶','Dinheiro → Planeamento (no topo). 📈 Ritmo do mês: linha cheia = quanto já gastaste este mês, tracejado = o mês passado; vês se estás a gastar mais depressa ao mesmo dia e onde chegas a este ritmo. ⏳ Idade do dinheiro: há quantos dias entrou o euro que gastas hoje (meta 30 dias = um mês de folga). 📅 Calendário de pagamentos: tudo o que vai entrar e sair (pagamentos marcados, mensais, prestações, subscrições e renda) e o teu dinheiro livre previsto dia a dia; vermelho = abaixo de zero; ‹ › muda de mês. ✉️ Envelopes: cada euro que entra ganha um trabalho (renda, Montepio, comida, noite…). Quando registas o subsídio ou o salário a app abre «Distribuir» sozinha; dás um valor a cada envelope até «por distribuir» chegar a 0. As barras mostram o gasto de cada envelope. 🪙 Arredondamentos: cada despesa arredonda ao euro (ou 2/5 €); a soma da semana vai para o cofre ao domingo — aviso no telemóvel e botão «Transferi ✔». 🔁 Pagamentos repetidos: a app encontra pagamentos que se repetem (precisa de 2 meses) e pergunta: Mensal, Outra… (semanal, trimestral, anual) ou Não é. ✂️ Subscrições e fixos com o custo por ano; ✂️ cria a tarefa «Cancelar» para hoje; ✕ = já não pago. Tudo liga/desliga em Definições → Planeamento do dinheiro.','Money planning 💶','Pace, age of money, payment calendar, envelopes, round-ups, subscriptions.'],
@@ -7203,7 +7203,7 @@ window.ord92.open=open;window.ord92.close=close;
 
 // ---------- v1.4.26: sino, empréstimos, Zeni, gastos frequentes, páginas, atualizações ----------
 try{(function(){
-const T=(p,e)=>LANG==='en'?e:p;const $=id=>document.getElementById(id);const APPV='1.4.50';
+const T=(p,e)=>LANG==='en'?e:p;const $=id=>document.getElementById(id);const APPV='1.4.51';
 const st=document.createElement('style');st.textContent=`
 #bp77 .g93{margin:12px 2px 2px;font-size:13px;font-weight:700;letter-spacing:.02em}
 #bp77 .bi77.t1 b{color:#c0392b}html[data-theme="dark"] #bp77 .bi77.t1 b{color:#ff8a7a}
@@ -9524,10 +9524,10 @@ function home(){const s=S(),hc=$('heroCard');let el=$('lt115');const mk=monthKey
 function setUI(){const g=$('fn97');if(!g||$('fn115'))return;const s=S();const ck=(k,l)=>`<label class="ck"><input type="checkbox" data-s115="${k}"${s[k]?' checked':''}><span>${l}</span></label>`;
  g.insertAdjacentHTML('afterbegin',`<div class="g" id="fn115"><b>👤 ${T('Perfil','Profile')}</b>${ck('on',T('Página «Perfil» (em Eu)','«Profile» page (in Me)'))}${ck('alg',T('O teu algoritmo','Your algorithm'))}${ck('fw',T('Pontos fortes e a vigiar','Strengths and watch'))}${ck('goals',T('Metas','Goals'))}${ck('tl',T('Linha do tempo','Timeline'))}${ck('letter',T('Carta para o futuro','Letter to the future'))}${ck('letterHome',T('Mostrar a carta no Início 1× por mês','Show the letter on Home monthly'))}</div>`);}
 document.addEventListener('change',e=>{const el=e.target;if(!el||!el.dataset||!el.dataset.s115)return;const s=S();s[el.dataset.s115]=el.checked?1:0;save();toast(el.checked?T('Ligado.','On.'):T('Desligado.','Off.'));if(el.dataset.s115==='on')navSync();home();});
-function navSync(){try{const g=GROUPS.find(x=>x[0]==='eu');if(!g)return;if(g[2].some(t=>t[0]==='perfil'))g[2]=g[2].filter(t=>t[0]!=='perfil');}catch(e){}}
+function navSync(){}
 navSync();
 window.alg115=alg;window.timeline115=timeline;window.letterHome115=home;window.fw115=fw;window.goals115=goals;window.xp115=xp;window.streak115=streak;
-const _t=tab;tab=function(name){if(name==='perfil')name='inicio';const r=_t.apply(this,[name].concat([].slice.call(arguments,1)));try{if(curTab==='perfil')page();if(curTab==='inicio')home();if(curTab==='definicoes')setUI();}catch(e){console.error(e);}return r;};
+const _t=tab;tab=function(name){const r=_t.apply(this,[name].concat([].slice.call(arguments,1)));try{if(curTab==='inicio')home();if(curTab==='definicoes')setUI();}catch(e){console.error(e);}return r;};
 try{home();if(curTab==='definicoes')setUI();}catch(e){}
 })();}catch(e){console.error(e);}
 
@@ -9919,10 +9919,10 @@ const _rh=renderHello;renderHello=function(){const r=_rh.apply(this,arguments);t
 try{renderHello(true);}catch(e){}setInterval(()=>{try{if(curTab==='inicio')renderHello(true);}catch(e){}},300000);
 // folha do perfil completo
 const SIGN=b=>{if(!/^\d{4}-\d{2}-\d{2}$/.test(b||''))return'';const m=+b.slice(5,7),dd=+b.slice(8,10),Z=[[1,20,'♑ Capricórnio'],[2,19,'♒ Aquário'],[3,21,'♓ Peixes'],[4,20,'♈ Carneiro'],[5,21,'♉ Touro'],[6,21,'♊ Gémeos'],[7,23,'♋ Caranguejo'],[8,23,'♌ Leão'],[9,23,'♍ Virgem'],[10,23,'♎ Balança'],[11,22,'♏ Escorpião'],[12,22,'♐ Sagitário'],[12,32,'♑ Capricórnio']];for(const [mm,dl,n] of Z)if(m===mm&&dd<dl)return n;return Z.find(z=>z[0]===m+1||(m===12&&z[0]===12&&z[1]===32))[2];};
-function sheet(){const p=(typeof pf==='function'?pf():d.profile)||{},s5=P115(),age=typeof pfAge==='function'?pfAge(p.birth):null;
+function sheet(target){const p=(typeof pf==='function'?pf():d.profile)||{},s5=P115(),age=typeof pfAge==='function'?pfAge(p.birth):null;
  let alg=[],fw={F:[],W:[]},G=[],TL=[];try{alg=window.alg115();}catch(e){}try{fw=window.fw115();}catch(e){}try{G=window.goals115();}catch(e){}try{TL=window.timeline115();}catch(e){}
  const dmy=x=>x?x.slice(8,10)+'/'+x.slice(5,7)+'/'+x.slice(0,4):'';
- const o=pop(`<div class="hd">${avatar()}<h2 style="margin:8px 0 2px">${esc(p.name||s5.name||T('O teu nome','Your name'))}</h2><div class="hint" style="margin:0">${[age!=null?age+T(' anos',' years'):'',p.city||'',SIGN(p.birth)].filter(Boolean).map(esc).join(' · ')}</div><p style="font-style:italic;margin:6px 0">«${esc(s5.phrase||'')}»</p>
+ const H=`<div class="hd">${avatar()}<h2 style="margin:8px 0 2px">${esc(p.name||s5.name||T('O teu nome','Your name'))}</h2><div class="hint" style="margin:0">${[age!=null?age+T(' anos',' years'):'',p.city||'',SIGN(p.birth)].filter(Boolean).map(esc).join(' · ')}</div><p style="font-style:italic;margin:6px 0">«${esc(s5.phrase||'')}»</p>
  <div style="display:flex;gap:6px;justify-content:center;flex-wrap:wrap"><button type="button" class="small secondary" data-pf119="edit" style="width:auto;margin:0">✏️ ${T('Editar dados','Edit details')}</button><button type="button" class="small secondary" data-pf119="phrase" style="width:auto;margin:0">💬 ${T('Frase','Quote')}</button><button type="button" class="small secondary" data-pf119="photo" style="width:auto;margin:0">📷 ${T('Foto','Photo')}</button>${s5.photo?`<button type="button" class="small secondary" data-pf119="nophoto" style="width:auto;margin:0">${T('Tirar foto','Remove photo')}</button>`:''}</div></div>
  <div id="pfx119"></div>
  ${s5.alg!==0?`<details open><summary>🧬 ${T('O teu algoritmo','Your algorithm')}</summary>${alg.map(a=>`<div class="al"><b>${esc(a.h)}:</b> ${esc(a.t)}${a.b?`<small>${esc(a.b)}</small>`:''}</div>`).join('')}</details>`:''}
@@ -9930,18 +9930,18 @@ function sheet(){const p=(typeof pf==='function'?pf():d.profile)||{},s5=P115(),a
  ${s5.goals!==0?`<details><summary>🎯 ${T('Metas','Goals')} (${G.length})</summary>${G.map(g=>`<div class="gl"><div style="display:flex;justify-content:space-between;gap:8px"><span>${esc(g.n)}</span><small class="muted">${g.p!=null?Math.round(g.p*100)+'% · ':''}${esc(g.s)}</small></div>${g.p!=null?`<div class="b"><i style="width:${Math.round(g.p*100)}%"></i></div>`:''}</div>`).join('')||'—'}</details>`:''}
  ${s5.tl!==0?`<details><summary>📜 ${T('Linha do tempo','Timeline')}</summary>${TL.map(e=>`<div style="margin:6px 0"><small class="muted">${dmy(e.d)}</small><br>${esc(e.t)}</div>`).join('')}<button type="button" class="small secondary" data-pf119="tl" style="width:auto;margin-top:6px">➕ ${T('Momento','Moment')}</button></details>`:''}
  ${s5.letter!==0?`<details><summary>✉️ ${T('Carta para o ','Letter to ')}${esc(String(p.name||'').split(' ')[0]||T('tu','you'))} ${T('de','of')} ${esc(s5.letterTo||'2027')}</summary><textarea id="lt119" rows="6" style="width:100%;margin-top:6px">${esc(s5.letterTxt||'')}</textarea><button type="button" class="small" data-pf119="letter" style="width:auto;margin-top:6px">${T('Guardar carta','Save letter')}</button></details>`:''}
- <div class="ac"><button type="button" data-pf119="close">${T('Fechar','Close')}</button></div>`,'ps119');
- try{if(window.profileExtra119)window.profileExtra119($('pfx119'));}catch(e){console.error(e);}return o;}
-window.profileSheet119=sheet;
+ <div class="ac"><button type="button" data-pf119="close">${T('Fechar','Close')}</button></div>`;let o;if(target){target.innerHTML=`<div class="card" id="ps119i">${H.replace(/<div class="ac"><button type="button" data-pf119="close">[^<]*<\/button><\/div>\s*$/,'')}</div>`;o=target;}else o=pop(H,'ps119');
+ try{if(window.profileExtra119)window.profileExtra119(o.querySelector('#pfx119'));}catch(e){console.error(e);}return o;}
+const openP=()=>{if($('perfil')&&GROUPS.some(g=>g[2].some(t=>t[0]==='perfil')))tab('perfil');else sheet();};const redraw=()=>{if(curTab==='perfil'&&$('perfil'))sheet($('perfil'));else if($('ps119'))sheet();};window.profileSheet119=()=>{if(curTab==='perfil')redraw();else sheet();};window.perfilPage119=()=>sheet($('perfil'));
 document.addEventListener('click',async e=>{const b=e.target.closest&&e.target.closest('[data-pf119],#pfOpen');if(!b)return;
- if(b.id==='pfOpen'){if(!S().hello)return;e.stopImmediatePropagation();e.preventDefault();sheet();return;}
+ if(b.id==='pfOpen'){if(!S().hello)return;e.stopImmediatePropagation();e.preventDefault();openP();return;}
  const a=b.dataset.pf119,s5=P115();
- if(a==='open'){sheet();return;}if(a==='close'){const o=$('ps119');if(o)o.remove();return;}
+ if(a==='open'){openP();return;}if(a==='close'){const o=$('ps119');if(o)o.remove();return;}
  if(a==='edit'){const o=$('ps119');if(o)o.remove();pfOpen();return;}
- if(a==='phrase'){const v=prompt(T('A tua frase:','Your quote:'),s5.phrase||'');if(v===null)return;s5.phrase=v.trim()||s5.phrase;save();renderHello(true);sheet();return;}
- if(a==='photo'){const u=await pickPhoto(360);if(!u)return;s5.photo=u;save();renderHello(true);sheet();toast(T('Foto guardada.','Photo saved.'));return;}
- if(a==='nophoto'){if(!confirm(T('Tirar a foto do perfil?','Remove profile photo?')))return;s5.photo='';save();renderHello(true);sheet();return;}
- if(a==='tl'){const t=prompt(T('O que aconteceu?','What happened?'),'');if(!t||!t.trim())return;const dt=prompt(T('Data (AAAA-MM-DD):','Date (YYYY-MM-DD):'),today());if(!dt||!/^\d{4}-\d{2}-\d{2}$/.test(dt.trim()))return;(d.tl115=d.tl115||[]).push({date:dt.trim(),text:t.trim()});save();sheet();return;}
+ if(a==='phrase'){const v=prompt(T('A tua frase:','Your quote:'),s5.phrase||'');if(v===null)return;s5.phrase=v.trim()||s5.phrase;save();renderHello(true);redraw();return;}
+ if(a==='photo'){const u=await pickPhoto(360);if(!u)return;s5.photo=u;save();renderHello(true);redraw();toast(T('Foto guardada.','Photo saved.'));return;}
+ if(a==='nophoto'){if(!confirm(T('Tirar a foto do perfil?','Remove profile photo?')))return;s5.photo='';save();renderHello(true);redraw();return;}
+ if(a==='tl'){const t=prompt(T('O que aconteceu?','What happened?'),'');if(!t||!t.trim())return;const dt=prompt(T('Data (AAAA-MM-DD):','Date (YYYY-MM-DD):'),today());if(!dt||!/^\d{4}-\d{2}-\d{2}$/.test(dt.trim()))return;(d.tl115=d.tl115||[]).push({date:dt.trim(),text:t.trim()});save();redraw();return;}
  if(a==='letter'){s5.letterTxt=$('lt119').value;save();toast(T('Carta guardada.','Letter saved.'));}},true);
 // ===================== ORGANIZAR EM TODAS AS PÁGINAS =====================
 function tools(sec){if(!sec||sec.id==='inicio'||sec.id==='definicoes')return;if(sec.querySelector(':scope > .tools53'))return;const cards=[...sec.children].filter(c=>c.classList.contains('card'));if(cards.length<2)return;sec.insertAdjacentHTML('beforeend',`<div class="tools53"><button type="button" class="small secondary" data-t53="edit">${T('Personalizar ordem','Customise order')}</button></div>`);}
@@ -9953,7 +9953,7 @@ document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest
 try{const _wo=window.open;window.open=function(){ext();return _wo.apply(this,arguments);};}catch(e){}
 window.lockGrace119=()=>{const s=S();return{ext:(+s.grace||0)*60000,idle:(+s.idle||1)*60000};};
 // ===================== ATUALIZAÇÕES AUTOMÁTICAS =====================
-const BASE=window.__zuBase||'1.4.50',RUN=window.__zuRun||'1.4.50';const URLJ=()=>String((S().upUrl||'https://raw.githubusercontent.com/aodieus/zenith-one/main/app/')).replace(/\/?$/,'/');
+const BASE=window.__zuBase||'1.4.51',RUN=window.__zuRun||'1.4.51';const URLJ=()=>String((S().upUrl||'https://raw.githubusercontent.com/aodieus/zenith-one/main/app/')).replace(/\/?$/,'/');
 const cmpV=(a,b)=>{const A=String(a).split('.').map(n=>+n||0),B=String(b).split('.').map(n=>+n||0);for(let i=0;i<Math.max(A.length,B.length);i++){if((A[i]||0)!==(B[i]||0))return(A[i]||0)>(B[i]||0)?1:-1;}return 0;};
 const LS={g:k=>{try{return localStorage.getItem(k);}catch(e){return null;}},s:(k,v)=>{try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v);}catch(e){}}};
 function idb(fn){return new Promise((res,rej)=>{const rq=indexedDB.open('zu',1);rq.onupgradeneeded=()=>rq.result.createObjectStore('f');rq.onerror=()=>rej(rq.error);rq.onsuccess=()=>{try{fn(rq.result,res,rej);}catch(e){rej(e);}};});}
@@ -9992,7 +9992,7 @@ function setUI(){const g=$('fn97');if(!g||$('fn119'))return;const s=S();const ck
 document.addEventListener('change',e=>{const el=e.target;if(!el)return;const s=S();if(el.id==='zu119on'){LS.s('zu_on',el.checked?'1':'0');toast(el.checked?T('Ligado.','On.'):T('Desligado.','Off.'));return;}if(!el.dataset)return;if(el.dataset.s119){s[el.dataset.s119]=el.checked?1:0;save();renderHello(true);toast(el.checked?T('Ligado.','On.'):T('Desligado.','Off.'));}else if(el.dataset.s119v){s[el.dataset.s119v]=+el.value;save();toast(T('Guardado.','Saved.'));}});
 document.addEventListener('click',async e=>{const b=e.target.closest&&e.target.closest('[data-zu119]');if(!b)return;if(b.dataset.zu119==='check'){check(true);return;}
  if(b.dataset.zu119==='base'){if(!confirm(T('Voltar à versão instalada (','Go back to the installed version (')+BASE+T(')? A versão descarregada é apagada; os teus dados ficam.',')? Your data stays.')))return;LS.s('zu_ver',null);LS.s('zu_try',null);if(window.__zuRun)LS.s('zu_bad',window.__zuRun);try{await delH();}catch(_){}try{save();}catch(_){}location.reload();}});
-const _t=tab;tab=function(name){if(name==='perfil'){const r=_t.apply(this,['inicio']);setTimeout(sheet,200);return r;}const r=_t.apply(this,arguments);try{if(curTab==='definicoes')setUI();if(curTab==='inicio')enhance();}catch(e){}return r;};
+const _t=tab;tab=function(name){const r=_t.apply(this,arguments);try{if(curTab==='perfil')sheet($('perfil'));if(curTab==='definicoes')setUI();if(curTab==='inicio')enhance();}catch(e){console.error(e);}return r;};
 try{if(curTab==='definicoes')setUI();}catch(e){}
 })();}catch(e){console.error(e);}
 
@@ -10145,6 +10145,18 @@ document.addEventListener('change',e=>{const el=e.target;if(!el||!el.dataset)ret
 const _rh=renderHello;renderHello=function(){const r=_rh.apply(this,arguments);try{enhance();}catch(e){console.error(e);}return r;};
 const _t=tab;tab=function(name){const r=_t.apply(this,arguments);try{if(curTab==='definicoes')setUI();if(curTab==='inicio'){checkAch();}}catch(e){console.error(e);}return r;};
 try{renderHello(true);if(curTab==='definicoes')setUI();setTimeout(checkAch,4000);}catch(e){}
+})();}catch(e){console.error(e);}
+
+// ---------- v1.4.51: página Perfil de volta + reordenar módulos ----------
+try{(function(){
+const T=(p,e)=>LANG==='en'?e:p;const $=id=>document.getElementById(id);
+// mudar a ordem dos separadores (Definições → Módulos)
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-mo121]');if(!b)return;e.preventDefault();const [gid,id,dir]=b.dataset.mo121.split('|');const g=GROUPS.find(x=>x[0]===gid);if(!g)return;
+ const O=d.tabOrd120=d.tabOrd120||{};let L=(O[gid]&&O[gid].length?O[gid].slice():[]);const all=(window.origG121?window.origG121():[]).find(x=>x[0]===gid);const ids=(all?all[2]:g[2]).map(t=>t[0]);ids.forEach(x=>{if(!L.includes(x))L.push(x);});L=L.filter(x=>ids.includes(x));
+ const i=L.indexOf(id),j=dir==='u'?i-1:dir==='d'?i+1:dir==='t'?0:L.length-1;if(i<0||j<0||j>=L.length)return;L.splice(i,1);L.splice(j,0,id);O[gid]=L;save();try{window.applyHidden121();tab(curTab);window.drawAuto121();}catch(err){console.error(err);}
+ setTimeout(()=>{const n=document.querySelector(`[data-mo121="${gid}|${id}|${dir}"]`);if(n)try{n.focus({preventScroll:false});n.scrollIntoView({block:'center'});}catch(_){}},50);toast(T('Ordem guardada.','Order saved.'));});
+// perfil: atualizar depois de editar os dados
+try{const _ps=pfSave;pfSave=async function(){const r=await _ps.apply(this,arguments);try{if(curTab==='perfil'&&window.perfilPage119)window.perfilPage119();}catch(e){}return r;};}catch(e){}
 })();}catch(e){console.error(e);}
 
 </script>
