@@ -5,7 +5,7 @@
 <script>
 /* Zenith One — arranque com atualização automática (v1.4.49). Se houver uma versão mais nova guardada no telemóvel, entra nela; se falhar, volta à versão instalada. */
 (function(){try{
- var BV='1.4.75';
+ var BV='1.4.76';
  if(window.__zuInner){return;}
  window.__zuBase=BV;
  var ls=window.localStorage;if(!ls||!window.indexedDB)return;
@@ -471,7 +471,7 @@ footer{text-align:center;color:var(--muted);font-size:11px;line-height:1.4;paddi
 </section>
 <section class="tab" id="credito"></section>
 </main>
-<footer>Dados só neste dispositivo. Faz backups regularmente.<br>© 2026 Diego Pires Silva · Zenith One · v1.4.75<br><em>A vida muda. Atualiza.</em></footer>
+<footer>Dados só neste dispositivo. Faz backups regularmente.<br>© 2026 Diego Pires Silva · Zenith One · v1.4.76<br><em>A vida muda. Atualiza.</em></footer>
 
 <script>
 try{if(localStorage.getItem("sp_theme")==="dark")document.documentElement.dataset.theme="dark";}catch(e){}const LK='sistema_pessoal_lang';let LANG='pt';try{LANG=localStorage.getItem(LK)==='en'?'en':'pt';}catch(e){}
@@ -3928,7 +3928,7 @@ document.addEventListener('click',e=>{const p=e.target.closest&&e.target.closest
 
 // ================= 4) Voltar ao mesmo sítio =================
 const PK='sp_pos57';let POS={};try{POS=JSON.parse(localStorage.getItem(PK)||'{}')||{};}catch(e){POS={};}
-const MEMV='1.4.75';if(POS.v!==MEMV)POS={v:MEMV};POS.y=POS.y||{};POS.g=POS.g||{};POS.t=POS.t||{};POS.gt=POS.gt||{};
+const MEMV='1.4.76';if(POS.v!==MEMV)POS={v:MEMV};POS.y=POS.y||{};POS.g=POS.g||{};POS.t=POS.t||{};POS.gt=POS.gt||{};
 const fresh=t=>{let m=35;try{const q=localStorage.getItem('sp_memmin');if(q!==null)m=+q;}catch(e){}return m<0||(m>0&&!!t&&Date.now()-t<m*60000);};
 const savePos=()=>{try{localStorage.setItem(PK,JSON.stringify(POS));}catch(e){}};
 const grpOf=n=>{const g=GROUPS.find(g=>g[2].some(t=>t[0]===n));return g?g[0]:null;};
@@ -7246,7 +7246,7 @@ window.ord92.open=open;window.ord92.close=close;
 
 // ---------- v1.4.26: sino, empréstimos, Zeni, gastos frequentes, páginas, atualizações ----------
 try{(function(){
-const T=(p,e)=>LANG==='en'?e:p;const $=id=>document.getElementById(id);const APPV='1.4.75';
+const T=(p,e)=>LANG==='en'?e:p;const $=id=>document.getElementById(id);const APPV='1.4.76';
 const st=document.createElement('style');st.textContent=`
 #bp77 .g93{margin:12px 2px 2px;font-size:13px;font-weight:700;letter-spacing:.02em}
 #bp77 .bi77.t1 b{color:#c0392b}html[data-theme="dark"] #bp77 .bi77.t1 b{color:#ff8a7a}
@@ -10049,7 +10049,7 @@ document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest
 try{const _wo=window.open;window.open=function(){ext();return _wo.apply(this,arguments);};}catch(e){}
 window.lockGrace119=()=>{const s=S();return{ext:(+s.grace||0)*60000,idle:(+s.idle||1)*60000};};
 // ===================== ATUALIZAÇÕES AUTOMÁTICAS =====================
-const BASE=window.__zuBase||'1.4.75',RUN=window.__zuRun||'1.4.75';const URLJ=()=>String((S().upUrl||'https://raw.githubusercontent.com/aodieus/zenith-one/main/app/')).replace(/\/?$/,'/');
+const BASE=window.__zuBase||'1.4.76',RUN=window.__zuRun||'1.4.76';const URLJ=()=>String((S().upUrl||'https://raw.githubusercontent.com/aodieus/zenith-one/main/app/')).replace(/\/?$/,'/');
 const cmpV=(a,b)=>{const A=String(a).split('.').map(n=>+n||0),B=String(b).split('.').map(n=>+n||0);for(let i=0;i<Math.max(A.length,B.length);i++){if((A[i]||0)!==(B[i]||0))return(A[i]||0)>(B[i]||0)?1:-1;}return 0;};
 const LS={g:k=>{try{return localStorage.getItem(k);}catch(e){return null;}},s:(k,v)=>{try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v);}catch(e){}}};
 function idb(fn){return new Promise((res,rej)=>{const rq=indexedDB.open('zu',1);rq.onupgradeneeded=()=>rq.result.createObjectStore('f');rq.onerror=()=>rej(rq.error);rq.onsuccess=()=>{try{fn(rq.result,res,rej);}catch(e){rej(e);}};});}
@@ -10058,7 +10058,7 @@ const delH=()=>idb((db,res)=>{const tx=db.transaction('f','readwrite');tx.object
 async function sha(t){try{const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t));return[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('');}catch(e){return null;}}
 let upBusy=false;
 let MSG='';const say=(m,ok)=>{MSG=(ok?'✅ ':'⚠️ ')+m+' · '+hhmm(Date.now());toast(m);};
-async function check(manual){if(manual)MSG='';if(/github\.io$/.test(location.hostname)){if(manual){say(T('Na app web, a versão nova entra sozinha ao recarregar a página.','On the web app, reload the page for the new version.'),1);}return;}if(upBusy){if(manual)toast(T('Já estou a procurar… um instante.','Already checking…'));return;}if(LS.g('zu_on')==='0'&&!manual)return;const last=+LS.g('zu_last')||0;const ev=LS.g('zu_every');const hh=ev==null?6:+ev;if(!manual&&hh>0&&Date.now()-last<hh*36e5)return;if(!navigator.onLine&&!manual)return;upBusy=true;LS.s('zu_last',String(Date.now()));
+async function check(manual){if(manual)MSG='';if(/github\.io$/.test(location.hostname)){try{const r=await fetch('versao.json?t='+Date.now(),{cache:'no-store'});const j=await r.json();let tried='';try{tried=sessionStorage.getItem('sp_webv')||'';}catch(_){}if(j&&j.versao&&cmpV(j.versao,RUN)>0&&(manual||tried!==j.versao)){try{sessionStorage.setItem('sp_webv',j.versao);}catch(_){}if(manual)say(T('Versão ','Version ')+j.versao+T(' — a abrir…',' — opening…'),1);try{sessionStorage.setItem('sp_unl',String(Date.now()));}catch(_){}location.replace(location.pathname+'?v='+j.versao+location.hash);return;}if(manual)say(T('Já tens a versão mais recente (','You have the latest version (')+RUN+').',1);}catch(e){if(manual)say(T('Não consegui procurar.','Could not check.'));}drawSet();return;}if(upBusy){if(manual)toast(T('Já estou a procurar… um instante.','Already checking…'));return;}if(LS.g('zu_on')==='0'&&!manual)return;const last=+LS.g('zu_last')||0;const ev=LS.g('zu_every');const hh=ev==null?6:+ev;if(!manual&&hh>0&&Date.now()-last<hh*36e5)return;if(!navigator.onLine&&!manual)return;upBusy=true;LS.s('zu_last',String(Date.now()));
  try{const r=await fetch(URLJ()+'versao.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error('HTTP '+r.status);const j=await r.json();const v=String(j.versao||'');const have=LS.g('zu_ver')||RUN;
   try{LS.s('zu_hist',JSON.stringify(j.historico||[]));}catch(_){}if(!v||cmpV(v,RUN)<=0||cmpV(v,have)<0||v===LS.g('zu_bad')){if(manual)say(T('Já tens a versão mais recente (','You have the latest version (')+RUN+').',1);upBusy=false;drawSet();return;}
   if(v===LS.g('zu_ver')){if(manual){say(T('Versão ','Version ')+v+T(' pronta a instalar.',' ready to install.'),1);ready(v,j.novidades);}upBusy=false;return;}
@@ -11367,10 +11367,14 @@ const TS=x=>String((x&&(x.editedAt||x.updatedAt||x.completedAt||x.doneAt||x.clos
 const KEYF=x=>{if(x==null)return'';if(typeof x!=='object')return 's:'+String(x);if(x.rid&&x.date)return 'r:'+x.rid+':'+x.date;if(x.id!=null)return 'i:'+x.id;if(x.kind&&x.item&&x.item.id!=null)return 'k:'+x.kind+':'+x.item.id+':'+(x.at||'');if(x.name!=null&&x.history)return 'h:'+x.name;if(x.at)return 'a:'+x.at+':'+(x.txt||x.text||x.date||'');if(x.date&&x.name)return 'd:'+x.date+':'+x.name;return 'j:'+JSON.stringify(x);};
 function mergeArr(a,b,del,base){a=Array.isArray(a)?a:[];b=Array.isArray(b)?b:[];if(a.every(x=>typeof x!=='object')&&b.every(x=>typeof x!=='object'))return null;const M=new Map();const bk=new Set(b.map(KEYF));a.forEach(x=>{const k=KEYF(x);if(base&&base.has(k)&&!bk.has(k))return;M.set(k,x);});b.forEach(y=>{const k=KEYF(y);const x=M.get(k);if(!x){if(base&&base.has(k))return;M.set(k,y);return;}if(x&&y&&x.history&&y.history&&x.name!=null){const h=Array.from(new Set([].concat(x.history,y.history))).sort();M.set(k,Object.assign({},TS(y)>TS(x)?y:x,{history:h}));return;}if(TS(y)>TS(x))M.set(k,y);});
  let out=[...M.values()];if(del&&del.size)out=out.filter(x=>!(x&&typeof x==='object'&&x.id!=null&&del.has(String(x.id))&&!(TS(x)>del.get(String(x.id)))));return out;}
-function merge(L,R,BASE){if(!R||typeof R!=='object')return {M:L,n:0};const fresh=!(L.transactions||[]).length&&!(L.tasks||[]).length&&!((L.set133||{}).last);if(fresh){const M=Object.assign({},R,{set122:Object.assign({},R.set122||{},L.set122||{}),set133:Object.assign({},R.set133||{},L.set133||{})});return {M,n:(R.transactions||[]).length+(R.tasks||[]).length};}const del=new Map();[].concat(L.trash||[],R.trash||[]).forEach(t=>{if(t&&t.item&&t.item.id!=null){const k=String(t.item.id);const at=String(t.at||'');if(!del.has(k)||del.get(k)<at)del.set(k,at);}});del.size=del.size;
+const RICH=o=>{let n=0;const w=(x,dp)=>{if(dp>6||x==null)return;if(Array.isArray(x)){n+=x.length;x.forEach(y=>w(y,dp+1));return;}if(typeof x==='object'){Object.values(x).forEach(y=>w(y,dp+1));return;}if(x!==''&&x!==false&&x!==0)n++;};w(o,0);return n;};
+const SIZE=D=>Object.keys(D||{}).reduce((a,k)=>a+(Array.isArray(D[k])?D[k].length:0),0);
+function merge(L,R,BASE){if(!R||typeof R!=='object')return {M:L,n:0};const fresh=!(L.transactions||[]).length&&!((L.set133||{}).last)&&SIZE(L)<SIZE(R)/3;if(fresh){const M=Object.assign({},R,{set122:Object.assign({},R.set122||{},L.set122||{}),set133:Object.assign({},R.set133||{},L.set133||{})});return {M,n:(R.transactions||[]).length+(R.tasks||[]).length};}const del=new Map();[].concat(L.trash||[],R.trash||[]).forEach(t=>{if(t&&t.item&&t.item.id!=null){const k=String(t.item.id);const at=String(t.at||'');if(!del.has(k)||del.get(k)<at)del.set(k,at);}});del.size=del.size;
  const newer=String(R.updatedAt||'')>String(L.updatedAt||'');const M={};let n=0;const keys=new Set([...Object.keys(L),...Object.keys(R)]);
  keys.forEach(k=>{const a=L[k],b=R[k];if(b===undefined){M[k]=a;return;}if(a===undefined){M[k]=b;n++;return;}if(Array.isArray(a)||Array.isArray(b)){const bs=BASE&&BASE[k]?new Set(BASE[k]):null;const m=k==='trash'?mergeArr(a,b,null,bs):mergeArr(a,b,del,bs);if(m===null){M[k]=newer?b:a;}else{M[k]=m;if(m.length!==(Array.isArray(a)?a.length:0))n+=Math.abs(m.length-(a||[]).length);}return;}
-  if(k==='set133'||k==='set122'){M[k]=Object.assign({},b,a);return;}M[k]=newer?b:a;});
+  if(k==='set133'||k==='set122'){M[k]=Object.assign({},b,a);if(k==='set133')M[k].devs=Object.assign({},(b&&b.devs)||{},(a&&a.devs)||{});return;}
+  if(a&&b&&typeof a==='object'&&typeof b==='object'){const ra=RICH(a),rb=RICH(b);if(!BASE){M[k]=SIZE(R)>SIZE(L)?(rb>=ra*0.5?b:a):(ra>=rb*0.5?a:b);return;}if(newer&&rb<ra*0.5){M[k]=a;return;}if(!newer&&ra<rb*0.5){M[k]=b;return;}M[k]=newer?b:a;return;}
+  if(!BASE){M[k]=SIZE(R)>SIZE(L)?b:a;return;}M[k]=newer?b:a;});
  if(Array.isArray(M.log)&&M.log.length>400)M.log=M.log.slice(-400);M.updatedAt=newer?R.updatedAt:L.updatedAt;return {M,n};}
 window.merge133=merge;
 // ---------- sincronizar ----------
@@ -11608,11 +11612,11 @@ async function ligarSheet(){const el=document.createElement('div');el.innerHTML=
  const r=await makeLink();if(r.err){el.innerHTML=`<p>${esc(r.err)}</p>`;return;}
  el.innerHTML=`<div class="st136"><span class="n">1</span>${T('Envia este link para ti (WhatsApp, e-mail…) e abre-o no computador.','Send this link to yourself and open it on the computer.')}</div><div class="lk136">${esc(r.link.slice(0,64))}…</div>
  <div class="r2"><button type="button" data-lg136="share">📤 ${T('Partilhar link','Share link')}</button><button type="button" class="secondary" data-lg136="copy">📋 ${T('Copiar','Copy')}</button></div>
- <div class="st136" style="margin-top:14px"><span class="n">2</span>${T('No computador, escreve este código:','On the computer, type this code:')}</div><div class="cd136">${r.code.slice(0,3)} ${r.code.slice(3)}</div>
+ <div class="st136" style="margin-top:14px"><span class="n">2</span>${T('No computador, escreve este código:','On the computer, type this code:')}</div><div class="cd136">${r.code.slice(0,3)} ${r.code.slice(3)}</div><button type="button" class="secondary" data-lg136="code" style="width:100%;margin:0 0 6px">📋 ${T('Copiar o código','Copy the code')}</button>
  <p class="hint">${T('Válido 10 minutos. Sem o código o link não abre nada: a chave e a palavra-passe vão cifradas dentro do link e não passam por nenhum servidor.','Valid 10 minutes. Without the code the link is useless.')}</p>
  <button type="button" class="secondary" data-lg136="new" style="width:100%">↻ ${T('Gerar outro código','New code')}</button>
- <div class="dv136"><b>${T('Aparelhos ligados','Linked devices')}</b><p class="hint" style="margin:4px 0 0">${devList()}</p></div>`;el._link=r.link;
- el.addEventListener('click',async ev=>{const b=ev.target.closest('[data-lg136]');if(!b)return;const k=b.dataset.lg136;if(k==='new'){ligarSheet();return;}if(k==='share'&&navigator.share){try{await navigator.share({title:'Zenith One',text:T('Abre no computador para ligar a Zenith One','Open on your computer'),url:el._link});return;}catch(_){}}try{await navigator.clipboard.writeText(el._link);toast(T('Link copiado.','Link copied.'));}catch(_){prompt(T('Copia o link:','Copy the link:'),el._link);}});}
+ <div class="dv136"><b>${T('Aparelhos ligados','Linked devices')}</b><p class="hint" style="margin:4px 0 0">${devList()}</p></div>`;el._link=r.link;el._code=r.code;
+ el.addEventListener('click',async ev=>{const b=ev.target.closest('[data-lg136]');if(!b)return;const k=b.dataset.lg136;if(k==='new'){ligarSheet();return;}if(k==='code'){try{await navigator.clipboard.writeText(el._code);toast(T('Código copiado.','Code copied.'));}catch(_){prompt(T('Código:','Code:'),el._code);}return;}if(k==='share'&&navigator.share){try{await navigator.share({title:'Zenith One',text:T('Abre no computador para ligar a Zenith One','Open on your computer'),url:el._link});return;}catch(_){}}try{await navigator.clipboard.writeText(el._link);toast(T('Link copiado.','Link copied.'));}catch(_){prompt(T('Copia o link:','Copy the link:'),el._link);}});}
 window.ligar136=ligarSheet;window.mk136=makeLink;
 function ligarBtn(){const g=$('fn133');if(!g||g.querySelector('[data-lgo136]'))return;const h=g.querySelector('b');const html=`<button type="button" class="small" data-lgo136="1" style="width:auto;margin:6px 0 4px">💻 ${T('Ligar o computador','Connect your computer')}</button>`;if(h)h.insertAdjacentHTML('afterend',html);}
 document.addEventListener('click',e=>{if(e.target.closest&&e.target.closest('[data-lgo136]'))ligarSheet();});

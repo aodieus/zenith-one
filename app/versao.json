@@ -1,21 +1,19 @@
 {
- "versao": "1.4.75",
+ "versao": "1.4.76",
  "ficheiro": "index.html",
- "sha256": "351b1f6f57a1a7a01d6b3bcc39b8353cf5d0dd1de286bef6867afbd5d99168f6",
- "novidades": "Ligar ao telemóvel numa só janela.",
+ "sha256": "3ce54fb8193d5b648f5d65e5964ecb8a7b67a2a4d523e00d2baaf7a7c227e25e",
+ "novidades": "Sincronização protege os teus dados (perfil, foto e definições não são trocados por dados vazios) · Botão «Copiar código» no Ligar o computador · A app web atualiza-se sozinha",
  "itens": [
-  {
-   "ic": "🔗",
-   "t": "Ligar ao telemóvel numa só janela",
-   "d": "Na app web: cola o link e escreve o código no mesmo sítio, um só botão."
-  },
-  {
-   "ic": "🌐",
-   "t": "App web sempre na versão do site",
-   "d": "A app web já não guarda versões antigas; recarregar traz a mais recente."
-  }
+  "Sincronização: um aparelho novo/vazio já não apaga o perfil, a foto e as definições dos outros",
+  "💻 Ligar o computador: botão «📋 Copiar código»",
+  "App web: vê sozinha se há versão nova e recarrega"
  ],
  "historico": [
+  {
+   "versao": "1.4.76",
+   "data": "08/12/2026",
+   "novidades": "Sincronização protege os teus dados (perfil, foto e definições não são trocados por dados vazios) · Botão «Copiar código» no Ligar o computador · A app web atualiza-se sozinha"
+  },
   {
    "v": "1.4.75",
    "data": "08/12/2026",
