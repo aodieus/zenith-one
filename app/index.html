@@ -5,7 +5,7 @@
 <script>
 /* Zenith One — arranque com atualização automática (v1.4.49). Se houver uma versão mais nova guardada no telemóvel, entra nela; se falhar, volta à versão instalada. */
 (function(){try{
- var BV='1.4.65';
+ var BV='1.4.66';
  if(window.__zuInner){return;}
  window.__zuBase=BV;
  var ls=window.localStorage;if(!ls||!window.indexedDB)return;
@@ -471,7 +471,7 @@ footer{text-align:center;color:var(--muted);font-size:11px;line-height:1.4;paddi
 </section>
 <section class="tab" id="credito"></section>
 </main>
-<footer>Dados só neste dispositivo. Faz backups regularmente.<br>© 2026 Diego Pires Silva · Zenith One · v1.4.65<br><em>A vida muda. Atualiza.</em></footer>
+<footer>Dados só neste dispositivo. Faz backups regularmente.<br>© 2026 Diego Pires Silva · Zenith One · v1.4.66<br><em>A vida muda. Atualiza.</em></footer>
 
 <script>
 try{if(localStorage.getItem("sp_theme")==="dark")document.documentElement.dataset.theme="dark";}catch(e){}const LK='sistema_pessoal_lang';let LANG='pt';try{LANG=localStorage.getItem(LK)==='en'?'en':'pt';}catch(e){}
@@ -3928,7 +3928,7 @@ document.addEventListener('click',e=>{const p=e.target.closest&&e.target.closest
 
 // ================= 4) Voltar ao mesmo sítio =================
 const PK='sp_pos57';let POS={};try{POS=JSON.parse(localStorage.getItem(PK)||'{}')||{};}catch(e){POS={};}
-const MEMV='1.4.65';if(POS.v!==MEMV)POS={v:MEMV};POS.y=POS.y||{};POS.g=POS.g||{};POS.t=POS.t||{};POS.gt=POS.gt||{};
+const MEMV='1.4.66';if(POS.v!==MEMV)POS={v:MEMV};POS.y=POS.y||{};POS.g=POS.g||{};POS.t=POS.t||{};POS.gt=POS.gt||{};
 const fresh=t=>{let m=35;try{const q=localStorage.getItem('sp_memmin');if(q!==null)m=+q;}catch(e){}return m<0||(m>0&&!!t&&Date.now()-t<m*60000);};
 const savePos=()=>{try{localStorage.setItem(PK,JSON.stringify(POS));}catch(e){}};
 const grpOf=n=>{const g=GROUPS.find(g=>g[2].some(t=>t[0]===n));return g?g[0]:null;};
@@ -7243,7 +7243,7 @@ window.ord92.open=open;window.ord92.close=close;
 
 // ---------- v1.4.26: sino, empréstimos, Zeni, gastos frequentes, páginas, atualizações ----------
 try{(function(){
-const T=(p,e)=>LANG==='en'?e:p;const $=id=>document.getElementById(id);const APPV='1.4.65';
+const T=(p,e)=>LANG==='en'?e:p;const $=id=>document.getElementById(id);const APPV='1.4.66';
 const st=document.createElement('style');st.textContent=`
 #bp77 .g93{margin:12px 2px 2px;font-size:13px;font-weight:700;letter-spacing:.02em}
 #bp77 .bi77.t1 b{color:#c0392b}html[data-theme="dark"] #bp77 .bi77.t1 b{color:#ff8a7a}
@@ -10046,7 +10046,7 @@ document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest
 try{const _wo=window.open;window.open=function(){ext();return _wo.apply(this,arguments);};}catch(e){}
 window.lockGrace119=()=>{const s=S();return{ext:(+s.grace||0)*60000,idle:(+s.idle||1)*60000};};
 // ===================== ATUALIZAÇÕES AUTOMÁTICAS =====================
-const BASE=window.__zuBase||'1.4.65',RUN=window.__zuRun||'1.4.65';const URLJ=()=>String((S().upUrl||'https://raw.githubusercontent.com/aodieus/zenith-one/main/app/')).replace(/\/?$/,'/');
+const BASE=window.__zuBase||'1.4.66',RUN=window.__zuRun||'1.4.66';const URLJ=()=>String((S().upUrl||'https://raw.githubusercontent.com/aodieus/zenith-one/main/app/')).replace(/\/?$/,'/');
 const cmpV=(a,b)=>{const A=String(a).split('.').map(n=>+n||0),B=String(b).split('.').map(n=>+n||0);for(let i=0;i<Math.max(A.length,B.length);i++){if((A[i]||0)!==(B[i]||0))return(A[i]||0)>(B[i]||0)?1:-1;}return 0;};
 const LS={g:k=>{try{return localStorage.getItem(k);}catch(e){return null;}},s:(k,v)=>{try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v);}catch(e){}}};
 function idb(fn){return new Promise((res,rej)=>{const rq=indexedDB.open('zu',1);rq.onupgradeneeded=()=>rq.result.createObjectStore('f');rq.onerror=()=>rej(rq.error);rq.onsuccess=()=>{try{fn(rq.result,res,rej);}catch(e){rej(e);}};});}
@@ -11373,7 +11373,7 @@ async function sync(manual){const s=S();if(BUSY)return;if(!s.sync&&!manual)retur
   S().last=new Date().toISOString();S().lastDev=s.dev;save();
   const enc=await window.crypt122.encrypt(JSON.stringify(d),PW());let sha=f&&f.sha;await gh(PATH,{method:'PUT',body:{message:'sync '+s.dev+' '+new Date().toISOString().slice(0,16),content:b64e(enc),sha}});
   msg((changed?T('Sincronizado: ','Synced: ')+(n||1)+T(' alteração(ões) trazidas do outro aparelho.',' change(s) from the other device.'):T('Sincronizado. Já estava tudo igual.','Synced. Already up to date.')),1);
-  if(changed){try{sessionStorage.setItem('sy133r','1');}catch(_){}setTimeout(()=>location.reload(),900);}}
+  if(changed){try{sessionStorage.setItem('sy133r','1');}catch(_){}if(document.hidden)window.__rl133=1;else setTimeout(()=>location.reload(),900);}}
  catch(e){msg(T('Não consegui sincronizar: ','Sync failed: ')+(e.message||e),0);}BUSY=false;drawSet();}
 window.sync133=sync;
 let MSG='';function msg(m,ok){MSG=(ok===1?'✅ ':ok===2?'⏳ ':'⚠️ ')+m;try{toast(m);}catch(_){}const e=$('sym133');if(e)e.textContent=MSG;}
@@ -11420,6 +11420,10 @@ function webFirst(){if(!WEB)return;const g=G122();if(g.ghTok&&PW())return;if(!wi
  <button type="button" data-w133="go" style="margin-top:10px">🔄 ${T('Trazer os meus dados','Bring my data')}</button><p class="hint">${T('A chave e a palavra-passe ficam só neste navegador.','Token and password stay in this browser only.')}</p>`;
  el.addEventListener('click',ev=>{if(!ev.target.closest('[data-w133]'))return;d.set122=d.set122||{};d.set122.ghRepo=$('w133r').value.trim();d.set122.ghTok=$('w133t').value.trim();try{localStorage.setItem('sp_bkpw122',$('w133p').value);}catch(_){}S().sync=1;S().dev='web';save();try{sheet125.close();}catch(_){}sync(true);});
  try{sheet125.open([{t:'🌐 '+T('Zenith One na web','Zenith One on the web'),mode:'tmp',el}],0);}catch(_){}}
+// ---------- recarregar sem voltar a pedir o desbloqueio ----------
+const unl=()=>{try{const ls=$('lockScreen');if(!ls||ls.hidden)sessionStorage.setItem('sp_unl',String(Date.now()));}catch(_){}};
+window.addEventListener('pagehide',()=>{if(document.visibilityState==='visible')unl();});
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&window.__rl133){window.__rl133=0;setTimeout(()=>{const ls=$('lockScreen');if(ls&&!ls.hidden)return;unl();location.reload();},400);}});
 // ---------- arranque ----------
 setTimeout(()=>{try{deep();}catch(_){}},600);
 setTimeout(()=>{try{let r=0;try{r=sessionStorage.getItem('sy133r');sessionStorage.removeItem('sy133r');}catch(_){}if(r){msg(T('Sincronizado ✔','Synced ✔'),1);}else if(S().sync&&S().auto)sync(false);webFirst();wgPush(false);}catch(e){console.error(e);}},5000);

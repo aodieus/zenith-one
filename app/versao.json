@@ -1,16 +1,28 @@
 {
- "versao": "1.4.65",
+ "versao": "1.4.66",
  "ficheiro": "index.html",
- "sha256": "90a3508bbad10e32e93fbef2a762547cdbd6db479a848e5e4f7f177e46c6c0d5",
- "novidades": "Widget com chave própria.",
+ "sha256": "bf0d532dfae082d4129603126d4e8605efa09bb6dbd632e0775c7e6aeac4e973",
+ "novidades": "Desbloqueio não volta a ser pedido ao recarregar.",
  "itens": [
   {
-   "ic": "📱",
-   "t": "Chave só para o widget",
-   "d": "Campo próprio para uma chave «classic» só com «gist» (a «my backup» não tem essa opção)."
+   "ic": "🔒",
+   "t": "Sem pedir o desbloqueio à toa",
+   "d": "Quando a app recarrega sozinha (sincronizar, atualizar), já não volta a pedir o desbloqueio."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.66",
+   "data": "08/12/2026",
+   "t": "Desbloqueio não volta a ser pedido ao recarregar.",
+   "itens": [
+    {
+     "ic": "🔒",
+     "t": "Sem pedir o desbloqueio à toa",
+     "d": "Quando a app recarrega sozinha (sincronizar, atualizar), já não volta a pedir o desbloqueio."
+    }
+   ]
+  },
   {
    "v": "1.4.65",
    "data": "08/12/2026",
