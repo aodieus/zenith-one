@@ -1,16 +1,28 @@
 {
- "versao": "1.4.82",
+ "versao": "1.4.83",
  "ficheiro": "index.html",
- "sha256": "3e71b7d0c4870d9c7d5ac216b1dcf03e311b184f77e5a95a03fd74b8c0443376",
- "novidades": "Impressão digital na web sem erro falso",
+ "sha256": "5a81398c49ae9128aeec724e52a3891d744d294732d8c9ab966f08d3f44141ef",
+ "novidades": "Abertura animada (1,5 s)",
  "itens": [
   {
-   "ic": "👆",
-   "t": "Impressão digital na web sem erro falso",
-   "d": "Se o navegador não deixar pedir o dedo sozinho, já não aparece erro: tocas em «👆 Impressão digital» e confirma."
+   "ic": "✨",
+   "t": "Abertura animada",
+   "d": "Ao abrir, a bola sobe a escada (1,5 s) no ecrã azul e desvanece para a app. O bloqueio usa a mesma animação rápida."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.83",
+   "data": "08/12/2026",
+   "t": "Abertura animada.",
+   "itens": [
+    {
+     "ic": "✨",
+     "t": "Abertura animada",
+     "d": "Ao abrir, a bola sobe a escada (1,5 s) no ecrã azul e desvanece para a app. O bloqueio usa a mesma animação rápida."
+    }
+   ]
+  },
   {
    "v": "1.4.82",
    "data": "08/12/2026",
