@@ -1,36 +1,28 @@
 {
- "versao": "1.4.61",
+ "versao": "1.4.62",
  "ficheiro": "index.html",
- "sha256": "23a9b211144b748d907098d20f4ef1348db151a882a0941755a6f9be60e286c5",
- "novidades": "O teu mascote, Saúde financeira em Análise e manual nos Relatórios.",
+ "sha256": "68f1f406487acca9f88aa662334885307905ba8d89a2fe0efd4777ef8c596105",
+ "novidades": "Saúde financeira já não desaparece ao reorganizar.",
  "itens": [
   {
-   "ic": "🐹",
-   "t": "O teu mascote",
-   "d": "O Puff substitui o Zeni: escolhe animal, nome, cor, acessório ou foto tua. Sobe de nível com hábitos, humor, dias sem gastar e o limite."
-  },
-  {
    "ic": "📊",
-   "t": "Saúde financeira em Análise",
-   "d": "Fica ao lado dos Relatórios. A Revisão semanal continua em Eu."
-  },
-  {
-   "ic": "ℹ️",
-   "t": "Manual nos Relatórios",
-   "d": "A página Relatórios tem agora o botão «i» com o manual completo."
-  },
-  {
-   "ic": "📜",
-   "t": "Histórico de versões em botão",
-   "d": "Volta a ser um botão grande que abre e fecha ali mesmo."
-  },
-  {
-   "ic": "🧹",
-   "t": "Mascote arrumado",
-   "d": "Mensagem só uma vez; Nível junto com Frequência; Estilo passa a Personalidade; um só «Sons». Opções antigas guardadas, não apagadas."
+   "t": "Saúde financeira não some",
+   "d": "Ao reorganizar ou esconder separadores, a Saúde financeira fica sempre em Análise."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.62",
+   "data": "08/12/2026",
+   "t": "Saúde financeira já não desaparece ao reorganizar.",
+   "itens": [
+    {
+     "ic": "📊",
+     "t": "Saúde financeira não some",
+     "d": "Ao reorganizar ou esconder separadores, a Saúde financeira fica sempre em Análise."
+    }
+   ]
+  },
   {
    "v": "1.4.61",
    "data": "08/12/2026",
