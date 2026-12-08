@@ -1,6 +1,6 @@
 {
- "versao": "1.4.53",
+ "versao": "1.4.54",
  "ficheiro": "index.html",
- "sha256": "0ed104aa7595dc681434e8cf2cd039761b200a73872a4c3eac0eff40cab72b8a",
- "novidades": "Separador Mundo (dinheiro, combustíveis, trabalho com candidaturas, procura de casa com os teus critérios, notícias), leitor de notícias sem pedir desbloqueio ao voltar, Início com «Agora» e «O teu dia», Perfil com capa e menu na foto, porquê das medalhas, Definições por temas, janela para ordenar separadores, toques que levam ao sítio certo."
+ "sha256": "ee556fa7eda9a232e5d69d5c34dc4ddc134d930060fe70db34cfc59543427348",
+ "novidades": "Início arrumado (Olá → Agora → Dinheiro → O teu dia → Mais), 🙈 também no Agora, Definições com Rápido e 10 temas dobrados, Análise num só separador, «saltar para» nas páginas longas, atalho das subscrições, backup do GitHub conta como exportado."
 }
