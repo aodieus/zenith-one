@@ -1,16 +1,28 @@
 {
- "versao": "1.4.66",
+ "versao": "1.4.67",
  "ficheiro": "index.html",
- "sha256": "bf0d532dfae082d4129603126d4e8605efa09bb6dbd632e0775c7e6aeac4e973",
- "novidades": "Desbloqueio não volta a ser pedido ao recarregar.",
+ "sha256": "8fddbbda24dc9dce04a36a41b3a209e70217b15f1b4b5d098260b327531a1077",
+ "novidades": "Registo rápido já não desaparece depois de guardar.",
  "itens": [
   {
-   "ic": "🔒",
-   "t": "Sem pedir o desbloqueio à toa",
-   "d": "Quando a app recarrega sozinha (sincronizar, atualizar), já não volta a pedir o desbloqueio."
+   "ic": "⚡",
+   "t": "Registo rápido fica no sítio",
+   "d": "Depois de guardar no Início, o campo continua lá para o próximo registo."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.67",
+   "data": "08/12/2026",
+   "t": "Registo rápido já não desaparece depois de guardar.",
+   "itens": [
+    {
+     "ic": "⚡",
+     "t": "Registo rápido fica no sítio",
+     "d": "Depois de guardar no Início, o campo continua lá para o próximo registo."
+    }
+   ]
+  },
   {
    "v": "1.4.66",
    "data": "08/12/2026",
