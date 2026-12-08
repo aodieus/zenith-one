@@ -1,21 +1,28 @@
 {
- "versao": "1.4.79",
+ "versao": "1.4.80",
  "ficheiro": "index.html",
- "sha256": "2be3089aeafa17e18d0650c11ade47b1fe27050aecd5f6ea5cb858e0cae841cb",
- "novidades": "Bloqueio na app web · nível certo logo ao abrir",
+ "sha256": "922e56466be5294cecb479ef17eda467b37c80edce95bec2b3def13bc0aca533",
+ "novidades": "Novo ecrã de bloqueio com o logo animado",
  "itens": [
   {
-   "ic": "🔐",
-   "t": "Bloqueio na app web",
-   "d": "Ao abrir pede a palavra-passe do backup ou a impressão digital/Windows Hello; bloqueia após 5 min sem mexer ou 1 min fora do separador. Definições → 🔒 Privacidade."
-  },
-  {
-   "ic": "⭐",
-   "t": "Nível certo logo ao abrir",
-   "d": "Já não aparece primeiro o nível antigo e depois o novo."
+   "ic": "🔒",
+   "t": "Novo ecrã de bloqueio da app",
+   "d": "O logo animado (a bola sobe a escada) ocupa o ecrã; por baixo, «Zenith One bloqueado» e o botão 👆 Desbloquear. Funciona sem internet."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.80",
+   "data": "08/12/2026",
+   "t": "Novo ecrã de bloqueio com o logo animado.",
+   "itens": [
+    {
+     "ic": "🔒",
+     "t": "Novo ecrã de bloqueio da app",
+     "d": "O logo animado (a bola sobe a escada) ocupa o ecrã; por baixo, «Zenith One bloqueado» e o botão 👆 Desbloquear. Funciona sem internet."
+    }
+   ]
+  },
   {
    "v": "1.4.79",
    "data": "08/12/2026",
