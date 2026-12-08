@@ -1,24 +1,71 @@
 {
- "versao": "1.4.60",
+ "versao": "1.4.61",
  "ficheiro": "index.html",
- "sha256": "0b13a5a33ec92895fc1f4aee41416a2daf70bd94971ab62ac2cf2d531d1bc266",
- "novidades": "Revisão sem duplicados e histórico de versões a abrir.",
+ "sha256": "23a9b211144b748d907098d20f4ef1348db151a882a0941755a6f9be60e286c5",
+ "novidades": "O teu mascote, Saúde financeira em Análise e manual nos Relatórios.",
  "itens": [
   {
-   "ic": "🗓",
-   "t": "Revisão num só sítio",
-   "d": "Fica só em Eu, com «Semana» e «Finanças». Já não aparece repetida em Mais."
+   "ic": "🐹",
+   "t": "O teu mascote",
+   "d": "O Puff substitui o Zeni: escolhe animal, nome, cor, acessório ou foto tua. Sobe de nível com hábitos, humor, dias sem gastar e o limite."
+  },
+  {
+   "ic": "📊",
+   "t": "Saúde financeira em Análise",
+   "d": "Fica ao lado dos Relatórios. A Revisão semanal continua em Eu."
+  },
+  {
+   "ic": "ℹ️",
+   "t": "Manual nos Relatórios",
+   "d": "A página Relatórios tem agora o botão «i» com o manual completo."
   },
   {
    "ic": "📜",
-   "t": "Histórico de versões abre",
-   "d": "Dentro de Atualizações automáticas, o histórico volta a abrir."
+   "t": "Histórico de versões em botão",
+   "d": "Volta a ser um botão grande que abre e fecha ali mesmo."
+  },
+  {
+   "ic": "🧹",
+   "t": "Mascote arrumado",
+   "d": "Mensagem só uma vez; Nível junto com Frequência; Estilo passa a Personalidade; um só «Sons». Opções antigas guardadas, não apagadas."
   }
  ],
  "historico": [
   {
+   "v": "1.4.61",
+   "data": "08/12/2026",
+   "t": "O teu mascote, Saúde financeira em Análise e manual nos Relatórios.",
+   "itens": [
+    {
+     "ic": "🐹",
+     "t": "O teu mascote",
+     "d": "O Puff substitui o Zeni: escolhe animal, nome, cor, acessório ou foto tua. Sobe de nível com hábitos, humor, dias sem gastar e o limite."
+    },
+    {
+     "ic": "📊",
+     "t": "Saúde financeira em Análise",
+     "d": "Fica ao lado dos Relatórios. A Revisão semanal continua em Eu."
+    },
+    {
+     "ic": "ℹ️",
+     "t": "Manual nos Relatórios",
+     "d": "A página Relatórios tem agora o botão «i» com o manual completo."
+    },
+    {
+     "ic": "📜",
+     "t": "Histórico de versões em botão",
+     "d": "Volta a ser um botão grande que abre e fecha ali mesmo."
+    },
+    {
+     "ic": "🧹",
+     "t": "Mascote arrumado",
+     "d": "Mensagem só uma vez; Nível junto com Frequência; Estilo passa a Personalidade; um só «Sons». Opções antigas guardadas, não apagadas."
+    }
+   ]
+  },
+  {
    "v": "1.4.60",
-   "data": "2026-12-08",
+   "data": "08/12/2026",
    "t": "Revisão sem duplicados e histórico de versões a abrir.",
    "itens": [
     {

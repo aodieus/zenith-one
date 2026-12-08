@@ -5,7 +5,7 @@
 <script>
 /* Zenith One — arranque com atualização automática (v1.4.49). Se houver uma versão mais nova guardada no telemóvel, entra nela; se falhar, volta à versão instalada. */
 (function(){try{
- var BV='1.4.60';
+ var BV='1.4.61';
  if(window.__zuInner){return;}
  window.__zuBase=BV;
  var ls=window.localStorage;if(!ls||!window.indexedDB)return;
@@ -471,7 +471,7 @@ footer{text-align:center;color:var(--muted);font-size:11px;line-height:1.4;paddi
 </section>
 <section class="tab" id="credito"></section>
 </main>
-<footer>Dados só neste dispositivo. Faz backups regularmente.<br>© 2026 Diego Pires Silva · Zenith One · v1.4.60<br><em>A vida muda. Atualiza.</em></footer>
+<footer>Dados só neste dispositivo. Faz backups regularmente.<br>© 2026 Diego Pires Silva · Zenith One · v1.4.61<br><em>A vida muda. Atualiza.</em></footer>
 
 <script>
 try{if(localStorage.getItem("sp_theme")==="dark")document.documentElement.dataset.theme="dark";}catch(e){}const LK='sistema_pessoal_lang';let LANG='pt';try{LANG=localStorage.getItem(LK)==='en'?'en':'pt';}catch(e){}
@@ -3928,7 +3928,7 @@ document.addEventListener('click',e=>{const p=e.target.closest&&e.target.closest
 
 // ================= 4) Voltar ao mesmo sítio =================
 const PK='sp_pos57';let POS={};try{POS=JSON.parse(localStorage.getItem(PK)||'{}')||{};}catch(e){POS={};}
-const MEMV='1.4.60';if(POS.v!==MEMV)POS={v:MEMV};POS.y=POS.y||{};POS.g=POS.g||{};POS.t=POS.t||{};POS.gt=POS.gt||{};
+const MEMV='1.4.61';if(POS.v!==MEMV)POS={v:MEMV};POS.y=POS.y||{};POS.g=POS.g||{};POS.t=POS.t||{};POS.gt=POS.gt||{};
 const fresh=t=>{let m=35;try{const q=localStorage.getItem('sp_memmin');if(q!==null)m=+q;}catch(e){}return m<0||(m>0&&!!t&&Date.now()-t<m*60000);};
 const savePos=()=>{try{localStorage.setItem(PK,JSON.stringify(POS));}catch(e){}};
 const grpOf=n=>{const g=GROUPS.find(g=>g[2].some(t=>t[0]===n));return g?g[0]:null;};
@@ -4491,7 +4491,7 @@ const PEARL={feliz:['#fff1d4','#efc98f'],pens:['#fff1d4','#e9c48c'],conc:['#fbe6
 const COL={ok:{l:'#9be0b0',m:'#2e8b57',d:'#1b5e3a',bg:'#e3f3e8',fg:'#1b5e3a'},worry:{l:'#ffe08a',m:'#e0a100',d:'#8a6200',bg:'#fff1cc',fg:'#8a6200'},sad:{l:'#ffb3a8',m:'#d64a3a',d:'#8f2418',bg:'#fde3df',fg:'#8f2418'},wow:{l:'#d7c2ff',m:'#8a5cf0',d:'#4c2aa8',bg:'#ece3ff',fg:'#4c2aa8'},sleep:{l:'#bcd3f5',m:'#4a6fb0',d:'#2a4478',bg:'#e0eafb',fg:'#2a4478'},proud:{l:'#ffe9a0',m:'#d9a520',d:'#7d5a00',bg:'#fff1c9',fg:'#7d5a00'},think:{l:'#bcd6ff',m:'#3b82f6',d:'#1d4ea8',bg:'#e0ecff',fg:'#1d4ea8'},focus:{l:'#d6ccff',m:'#7c5cff',d:'#4a2fb0',bg:'#ece7ff',fg:'#4a2fb0'}};
 COL.tired=COL.sleep;
 let BID=0;
-function ball(mood,s){const k=EX[mood]||'feliz',A=ACC[k],P=PEARL[k],i='z'+(++BID),e='#6b4a22',w=`stroke="${e}" stroke-width="3.6" stroke-linecap="round" fill="none" filter="url(#b3${i})" opacity=".9"`;
+function ball(mood,s){if(window.pet129)return window.pet129(mood,s);const k=EX[mood]||'feliz',A=ACC[k],P=PEARL[k],i='z'+(++BID),e='#6b4a22',w=`stroke="${e}" stroke-width="3.6" stroke-linecap="round" fill="none" filter="url(#b3${i})" opacity=".9"`;
  const F={
  feliz:`<path d="M80 98 Q88 88 96 98" ${w}/><path d="M124 98 Q132 88 140 98" ${w}/><path d="M92 122 Q110 138 128 122" ${w}/>`,
  pens:`<circle cx="88" cy="98" r="5" fill="${e}"/><circle cx="132" cy="98" r="5" fill="${e}"/><path d="M122 84 L142 79" ${w}/><path d="M96 126 H122" ${w}/><circle cx="168" cy="52" r="4" fill="${A}"/><circle cx="180" cy="38" r="6" fill="${A}"/>`,
@@ -4948,7 +4948,7 @@ function setCard63(){const sec=$('definicoes');if(!sec)return;let c=$('mascSet63
  ${chk('sound',T('Sons do Zeni','Zeni sounds'))}
  <label class="rw" style="display:block"><span>${T('Volume','Volume')}: <b id="volV64">${s.vol}%</b></span><input type="range" min="0" max="100" step="5" value="${s.vol}" data-vol64="1" aria-label="${T('Volume','Volume')}"></label>
  ${SGROUPS().map(g=>`<div class="rw"><label style="display:flex;gap:8px;align-items:center;min-width:0"><input class="check" type="checkbox" data-sg64="${g[0]}" ${s.sndOff[g[0]]?'':'checked'}><span>${g[1]}</span></label><button type="button" class="small secondary" data-hear64="${g[2]}">${T('Ouvir','Play')}</button></div>`).join('')}
- <button type="button" class="small secondary" data-in64="3" style="margin-top:10px">${T('Rever a apresentação do Zeni','Replay Zeni\'s introduction')}</button>`;}
+ <button type="button" class="small secondary" data-in64="3" style="margin-top:10px">${T('Rever a apresentação do Zeni','Replay Zeni\'s introduction')}</button>`;try{window.ms129&&ms129(c)}catch(e){}}
 document.addEventListener('click',e=>{const x=e.target;if(!x||!x.closest)return;let el;
  if(el=x.closest('[data-in64]')){const s=S63(),v=el.dataset.in64;if(v==='3'){s.intro64=false;save();toast(T('Apresentação disponível no Início.','Introduction available on Home.'));try{tab('inicio');}catch(e2){}return;}s.intro64=true;save();intro64();if(v==='1')snd64('abrir',true);return;}
  if(el=x.closest('[data-hear64]')){snd64(el.dataset.hear64,true);return;}});
@@ -5150,7 +5150,7 @@ historico:['Histórico','History',[
 };
 function infoHtml(k){const x=(window.INFO70||{})[k]||INFO[k];if(!x)return '';const en=LANG==='en';return `<h3>${esc(en?x[1]:x[0])}</h3><div class="man70">${x[2].map(b=>`<h4>${esc(en?b[2]:b[0])}</h4><p>${esc(en?b[3]:b[1])}</p>`).join('')}</div><div class="acts"><button type="button" class="small" data-x65>${T('Fechar','Close')}</button></div>`;}
 function infoRows(){const o=$('ibar65');if(o)o.remove();const tl=document.querySelector('header .tools');if(!tl)return;let b=$('ib65');if(!b){b=document.createElement('button');b.id='ib65';b.type='button';b.textContent='i';const th=$('themeBtn');th?tl.insertBefore(b,th):tl.appendChild(b);}
- const ok=!!INFO[curTab];b.hidden=!ok;b.dataset.i65=curTab;b.setAttribute('aria-label',T('Informação sobre esta página','Information about this page'));}
+ const ok=!!(INFO[curTab]||(window.INFO70||{})[curTab]);b.hidden=!ok;b.dataset.i65=curTab;b.setAttribute('aria-label',T('Informação sobre esta página','Information about this page'));}
 document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-i65]');if(!b)return;e.preventDefault();e.stopPropagation();modal65(infoHtml(b.dataset.i65));},true);
 
 // ===== Orçamentos =====
@@ -5304,7 +5304,7 @@ setInterval(()=>{try{fzUpdate();}catch(e){}},30000);
 // definições do Zeni flutuante
 function fzSettings(){const c=$('mascSet63');if(!c||c.querySelector('[data-fl65]'))return;const anchor=c.querySelector('[data-in64]');const s=S();
  const row=document.createElement('div');row.innerHTML=`<label class="rw"><span>${T('Zeni flutuante','Floating Zeni')}<small class="hint" style="display:block;margin:2px 0 0">${T('Uma bolinha no canto de cada página. Toca para ouvir, arrasta para mudar de sítio.','A small ball in the corner of every page. Tap to listen, drag to move it.')}</small></span><input class="check" type="checkbox" data-fl65="1" ${s.float!==false?'checked':''}></label><button type="button" class="small secondary" data-flr65="1" style="margin-top:6px">${T('Repor a posição do Zeni','Reset Zeni\'s position')}</button>`;
- if(anchor)anchor.parentNode.insertBefore(row,anchor);else c.appendChild(row);}
+ if(anchor)anchor.parentNode.insertBefore(row,anchor);else c.appendChild(row);try{window.ms129&&ms129(c)}catch(e){}}
 document.addEventListener('change',e=>{const t=e.target;if(t&&t.dataset&&t.dataset.fl65){const s=S();s.float=t.checked;save();fzUpdate();}});
 document.addEventListener('click',e=>{if(e.target.closest&&e.target.closest('[data-flr65]')){const s=S();delete s.fpos;save();const el=$('fz65');if(el)fzPlace(el);toast(T('Posição reposta.','Position reset.'));}});
 function fzHook(){try{const mc=$('mascSet63');if(!mc)return;if(!mc.dataset.o65){mc.dataset.o65='1';new MutationObserver(()=>{try{fzSettings();}catch(e){}}).observe(mc,{childList:true});}fzSettings();}catch(e){}}
@@ -5664,7 +5664,8 @@ emprestimos:['Empréstimos','Loans',[
 ['Categorias que aprendem 🤖','Quando corriges a categoria no Registo rápido, a app cria/atualiza a regra dessa descrição. Ao abrir Movimentos, se as duas últimas vezes de uma mesma descrição tiveram a mesma categoria e não há regra, a app aprende sozinha e avisa («🤖 Aprendi: «Winter» → Bar e café»). As regras ficam em Definições → Dinheiro → Categorias automáticas, onde as podes mudar ou apagar.','Learning categories 🤖','Rules from your corrections.'],
 ['Resumo da manhã ☀️','Todos os dias à hora escolhida (padrão 9:00) recebes no telemóvel: podes gastar hoje, número de tarefas, receitas previstas para esse dia e «Como estás?». No dia em que deve entrar uma receita, o Início mostra «💶 Hoje deve entrar…» com «Ver». Definições → Início → «⚡ Registo rápido e avisos».','Morning summary ☀️','Daily notification.'],
 ['Novidades ao abrir ✨','Quando a app se atualiza sozinha, na primeira vez que abre a versão nova mostra «✨ Atualizada para…» com as novidades. A procura de versão nova faz-se 3 s depois de abrires.','What’s new ✨','Shown once per version.'],
-['Revisão num só sítio 🗓','A Revisão passou a estar só em Eu (já não aparece também em Mais). Dentro dela tens dois botões: «Semana» (a revisão semanal guiada) e «Finanças» (nota da saúde financeira, plano de ação, metas e projeção). Em Mais ficam Definições, Backup e Histórico.','Review in one place 🗓','Eu → Revisão.'],
+['Revisão e Saúde financeira 🗓','A «Revisão semanal» (hábitos, tarefas, o que correu bem) fica em Eu. A «Saúde financeira» (nota de 0 a 100, plano de ação, metas e projeção de caixa) passou para Análise, ao lado dos Relatórios. Em Mais ficam Definições, Backup e Histórico.','Review and Financial health 🗓','Eu → Revisão semanal; Análise → Saúde financeira.'],
+['O teu mascote 🐾','O Ze​ni deu lugar ao teu mascote — por defeito o Puff 🐹. Em Definições → Aspeto → Mascote (ou no cartão do mascote no Perfil, «🐾 Personalizar») escolhes: animal (hamster, cão, gato, coelho, pássaro, tartaruga, peixe ou uma foto tua), nome, cor e acessório (laço, chapéu, óculos, cachecol, coroa). Vês logo as três caras: feliz, preocupado e a dormir. O mascote aparece no topo, na faixa de mensagens e no mostrador «Pode gastar», e o nome dele substitui «Ze​ni» em toda a app. Nível: sobe com os últimos 30 dias — cada hábito cumprido +10 XP, cada dia com humor/energia registado +8, cada dia sem gastar +6 e estar dentro do limite do mês +60; cada nível são 150 XP. O antigo «Puff (virtual)» do Perfil juntou-se a este cartão e ficou desligado (volta a ligá-lo em Definições → Perfil vivo, se quiseres). A «Ficha do Puff» (veterinário, vacinas, peso) continua separada. Arrumação: a mensagem aparece só uma vez (na faixa de cima; podes voltar a ligar «também dentro da página»); «Nível» juntou-se à «Frequência e profundidade»; «Estilo» chama-se «Personalidade»; os 7 sons ficaram num só «Sons» com volume. As opções antigas (sons um a um, nível, flutuante, repor posição) não foram apagadas: estão em «Opções antigas (escondidas)», no fim do cartão do Mascote.','Your mascot 🐾','Customise in Settings → Look.'],
 ['Frequência das atualizações ⬆️','Definições → Automação e GitHub → Atualizações automáticas → «Procurar versão nova»: sempre que abro, de 1 em 1 hora, 3 em 3, 6 em 6 (padrão), 12 em 12 ou uma vez por dia. «Procurar agora» continua a procurar na hora.','Update frequency ⬆️','Choose how often.'],
 ['Pessoas: filtro, arquivo e instituições','Em cima do cartão: «Com saldo» (por defeito: só quem te deve ou a quem deves), «Todas» e «🏦 Instituições» (bancos, empresas e Estado, ex.: Montepio — ficam à parte das pessoas). Na ficha: «Arquivar» esconde a pessoa (fica em «📦 Arquivadas» no fim do cartão; não apaga nada e volta sozinha se houver dívida nova) e «É uma instituição» muda-a de grupo.','People: filter, archive, institutions','With balance / All / Institutions. Archive hides a person; nothing is deleted.'],
  ['Lembrar por WhatsApp 💬','Em cada empréstimo que te devem há «💬 Lembrar»: abre uma mensagem simpática, já escrita (dia combinado, atraso ou sem data, com o que já foi devolvido), que podes mudar e enviar no WhatsApp, partilhar ou copiar. Com o telemóvel guardado na ficha, abre logo a conversa certa. No dia em que alguém te tem de pagar, tocar no aviso do telemóvel abre esta mensagem.','WhatsApp reminders 💬','A kind, ready-made message per loan; tapping the payment-day notification opens it.'],
@@ -7235,7 +7236,7 @@ window.ord92.open=open;window.ord92.close=close;
 
 // ---------- v1.4.26: sino, empréstimos, Zeni, gastos frequentes, páginas, atualizações ----------
 try{(function(){
-const T=(p,e)=>LANG==='en'?e:p;const $=id=>document.getElementById(id);const APPV='1.4.60';
+const T=(p,e)=>LANG==='en'?e:p;const $=id=>document.getElementById(id);const APPV='1.4.61';
 const st=document.createElement('style');st.textContent=`
 #bp77 .g93{margin:12px 2px 2px;font-size:13px;font-weight:700;letter-spacing:.02em}
 #bp77 .bi77.t1 b{color:#c0392b}html[data-theme="dark"] #bp77 .bi77.t1 b{color:#ff8a7a}
@@ -10038,7 +10039,7 @@ document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest
 try{const _wo=window.open;window.open=function(){ext();return _wo.apply(this,arguments);};}catch(e){}
 window.lockGrace119=()=>{const s=S();return{ext:(+s.grace||0)*60000,idle:(+s.idle||1)*60000};};
 // ===================== ATUALIZAÇÕES AUTOMÁTICAS =====================
-const BASE=window.__zuBase||'1.4.60',RUN=window.__zuRun||'1.4.60';const URLJ=()=>String((S().upUrl||'https://raw.githubusercontent.com/aodieus/zenith-one/main/app/')).replace(/\/?$/,'/');
+const BASE=window.__zuBase||'1.4.61',RUN=window.__zuRun||'1.4.61';const URLJ=()=>String((S().upUrl||'https://raw.githubusercontent.com/aodieus/zenith-one/main/app/')).replace(/\/?$/,'/');
 const cmpV=(a,b)=>{const A=String(a).split('.').map(n=>+n||0),B=String(b).split('.').map(n=>+n||0);for(let i=0;i<Math.max(A.length,B.length);i++){if((A[i]||0)!==(B[i]||0))return(A[i]||0)>(B[i]||0)?1:-1;}return 0;};
 const LS={g:k=>{try{return localStorage.getItem(k);}catch(e){return null;}},s:(k,v)=>{try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v);}catch(e){}}};
 function idb(fn){return new Promise((res,rej)=>{const rq=indexedDB.open('zu',1);rq.onupgradeneeded=()=>rq.result.createObjectStore('f');rq.onerror=()=>rej(rq.error);rq.onsuccess=()=>{try{fn(rq.result,res,rej);}catch(e){rej(e);}};});}
@@ -10078,7 +10079,7 @@ function drawSet(){const c=$('fn119u');if(!c)return;const sv=LS.g('zu_ver');cons
  let H=[];try{H=JSON.parse(LS.g('zu_hist')||'[]');}catch(e){}
  c.innerHTML=`<div style="border-left:2px solid var(--line,#e5eae4);margin:4px 0 8px 5px;padding-left:12px">${dot('#3fae74',T('A correr agora: ','Running now: ')+esc(RUN),RUN===BASE?T('a versão instalada no AppMint','the AppMint installed version'):T('versão descarregada do GitHub','downloaded from GitHub'))}${wait?dot('#c9a24a',T('À espera: ','Waiting: ')+esc(wait),T('entra quando abrires a app · ','loads next launch · ')+`<a href="#" data-zu127="go" style="color:#3fae74;font-weight:700">${T('Abrir já','Open now')}</a>`):''}${dot('#7f8d84',T('Instalada no AppMint: ','Installed in AppMint: ')+esc(BASE),T('a base de segurança, se algo falhar','the safety base if something fails'))}</div>
  <p class="hint" style="margin:2px 0 6px">${ago==null?T('Ainda não procurou.','Not checked yet.'):T('Última procura: há ','Last check: ')+(ago<60?ago+' min':Math.round(ago/60)+' h')+T(' · próxima: ',' · next: ')+nxt}</p>${LS.g('zu_bad')?`<p class="hint">⚠️ ${T('Versão ignorada por erro: ','Skipped (error): ')}${esc(LS.g('zu_bad'))}</p>`:''}
- ${H.length?`<details style="margin-top:6px"><summary><b>📜 ${T('Histórico de versões','Version history')}</b></summary>${H.slice(0,12).map(x=>`<div style="display:flex;gap:10px;padding:8px 0;border-top:1px solid var(--line,#e5eae4)"><span style="background:var(--soft,#eaf1eb);border-radius:8px;padding:2px 7px;font-weight:700;font-size:12px;height:fit-content">${esc(x.v)}</span><span>${esc(x.t||'')}<small style="display:block;color:var(--muted,#5c685e)">${esc(x.data||'')}${(x.itens||[]).length?' · '+x.itens.length+(x.itens.length===1?T(' novidade',' change'):T(' novidades',' changes')):''}</small>${(x.itens||[]).length?`<small style="display:block;color:var(--muted,#5c685e)">${x.itens.map(i=>esc((i.ic||'')+' '+i.t)).join(' · ')}</small>`:''}</span></div>`).join('')}</details>`:''}`;}
+ ${H.length?`<details class="vh129"><summary><b>📜 ${T('Histórico de versões','Version history')}</b></summary>${H.slice(0,12).map(x=>`<div style="display:flex;gap:10px;padding:8px 0;border-top:1px solid var(--line,#e5eae4)"><span style="background:var(--soft,#eaf1eb);border-radius:8px;padding:2px 7px;font-weight:700;font-size:12px;height:fit-content">${esc(x.v)}</span><span>${esc(x.t||'')}<small style="display:block;color:var(--muted,#5c685e)">${esc(x.data||'')}${(x.itens||[]).length?' · '+x.itens.length+(x.itens.length===1?T(' novidade',' change'):T(' novidades',' changes')):''}</small>${(x.itens||[]).length?`<small style="display:block;color:var(--muted,#5c685e)">${x.itens.map(i=>esc((i.ic||'')+' '+i.t)).join(' · ')}</small>`:''}</span></div>`).join('')}</details>`:''}`;}
 document.addEventListener('click',e=>{if(e.target.closest&&e.target.closest('[data-zu127]')){e.preventDefault();try{save();}catch(_){}location.reload();}});
 // ===================== DEFINIÇÕES =====================
 function setUI(){const g=$('fn97');if(!g||$('fn119'))return;const s=S();const ck=(k,l)=>`<label class="ck"><input type="checkbox" data-s119="${k}"${s[k]?' checked':''}><span>${l}</span></label>`;
@@ -10874,7 +10875,7 @@ function dates(root){if(!S().dates||LANG==='en'||!root)return;const w=document.c
 const NO40='.cal,.calendar,table,.jp124,.mg126,.chips123,.tg125,.car,.px,.grid7,.days,.th123,.sts123,#subnav,nav,.st123,.qk124,.tl124,.dt,.ft,#sh125 .hd,.tools53,.mw124';
 function b40(root){if(!S().b40||!root)return;root.querySelectorAll('button').forEach(b=>{if(b.classList.contains('b40')||b.closest(NO40))return;const r=b.getBoundingClientRect();if(r.height>0&&r.height<32&&(b.textContent||'').trim().length<=22)b.classList.add('b40');});}
 // ===== 6. Juntar separadores =====
-const MG=()=>[{k:'cal',l:T('Calendário','Calendar'),t:[['calendario',T('Mês','Month')],['agenda',T('Agenda','Agenda')]]},{k:'bem',l:T('Bem-estar','Wellbeing'),t:[['energia',T('Energia','Energy')],['equilibrio',T('Check-ins','Check-ins')]]},{k:'rev',l:T('Revisão','Review'),t:[['semana',T('Semana','Week')],['revisao',T('Finanças','Finances')]]}];
+const MG=()=>[{k:'cal',l:T('Calendário','Calendar'),t:[['calendario',T('Mês','Month')],['agenda',T('Agenda','Agenda')]]},{k:'bem',l:T('Bem-estar','Wellbeing'),t:[['energia',T('Energia','Energy')],['equilibrio',T('Check-ins','Check-ins')]]}];
 const lastOf=k=>{try{return localStorage.getItem('sp_mg126_'+k);}catch(e){return null;}};
 function mergeNav(){if(!S().merge)return;const nav=$('subnav');if(!nav)return;const B=[...nav.querySelectorAll('button[data-tab]')];
  MG().forEach(m=>{const ids=m.t.map(x=>x[0]);const inNav=B.filter(b=>ids.includes(b.dataset.tab)&&!(m.keep||[]).includes(b.dataset.tab));if(!inNav.length)return;const cur=ids.includes(curTab);const tgt=cur?curTab:(ids.includes(lastOf(m.k))&&B.some(b=>b.dataset.tab===lastOf(m.k))?lastOf(m.k):inNav[0].dataset.tab);const first=inNav[0];first.textContent=m.l;first.dataset.tab=tgt;first.classList.toggle('active',cur&&!(m.keep||[]).includes(curTab));inNav.slice(1).forEach(b=>b.remove());});
@@ -11051,8 +11052,128 @@ const _t=tab;tab=function(name){const r=_t.apply(this,arguments);try{if(curTab==
 setTimeout(()=>{try{if(curTab==='inicio'){place();todayInc();}}catch(e){}},900);
 })();}catch(e){console.error(e);}
 
-// ===== 1.4.60: Revisão num só sítio (Eu) =====
-(function(){try{const eu=GROUPS.find(g=>g[0]==='eu'),ma=GROUPS.find(g=>g[0]==='mais');if(!eu||!ma)return;const i=ma[2].findIndex(t=>t[0]==='revisao');if(i<0)return;const it=ma[2].splice(i,1)[0];const j=eu[2].findIndex(t=>t[0]==='semana');eu[2].splice(j<0?eu[2].length:j+1,0,it);try{tab(curTab);}catch(_){}}catch(e){console.error(e);}})();
+// ===== 1.4.60/61: Revisão sem duplicados — Semana fica em Eu, Saúde financeira vai para Análise =====
+(function(){try{const an=GROUPS.find(g=>g[0]==='analise'),ma=GROUPS.find(g=>g[0]==='mais');if(!an||!ma)return;const i=ma[2].findIndex(t=>t[0]==='revisao');if(i<0)return;ma[2].splice(i,1);const j=an[2].findIndex(t=>t[0]==='relatorios');an[2].splice(j<0?0:j+1,0,['revisao',LANG==='en'?'Financial health':'Saúde financeira']);try{tab(curTab);}catch(_){}}catch(e){console.error(e);}})();
+
+// ===== 1.4.61: Mascote (o teu animal) em vez do Zeni =====
+(function(){
+const T=(p,e)=>LANG==='en'?e:p;const $=id=>document.getElementById(id);
+const SP=[['hamster','🐹',T('Hamster','Hamster'),'#e8b27a'],['cao','🐶',T('Cão','Dog'),'#c98d55'],['gato','🐱',T('Gato','Cat'),'#a9a9b3'],['coelho','🐰',T('Coelho','Rabbit'),'#efe7dc'],['passaro','🐦',T('Pássaro','Bird'),'#6fb3e0'],['tartaruga','🐢',T('Tartaruga','Turtle'),'#7cb36b'],['peixe','🐟',T('Peixe','Fish'),'#f09a4a'],['foto','📷',T('Foto minha','My photo'),'#e8b27a']];
+const COLS=['#e8b27a','#c98d55','#8a5a3b','#f3ede4','#a9a9b3','#4a4040','#f09a4a','#7cb36b','#6fb3e0','#f2a7b8'];
+const ACCS=[['',T('Nada','None')],['laco',T('Laço','Bow')],['chapeu',T('Chapéu','Hat')],['oculos',T('Óculos','Glasses')],['cachecol',T('Cachecol','Scarf')],['coroa',T('Coroa','Crown')]];
+function M(){let m=d.mascot129;if(!m||typeof m!=='object'){m=d.mascot129={sp:'hamster',name:'Puff',color:'',acc:'',photo:'',bub:false,old:false,seen:false};}if(!m.name)m.name='Puff';if(!m.sp)m.sp='hamster';return m;}
+window.M129=M;
+(function(){const m=M();if(!m.petMig){m.petMig=1;if(!d.set120||typeof d.set120!=='object')d.set120={};d.set120.pet=0;}})();
+const spOf=k=>SP.find(x=>x[0]===k)||SP[0];
+function sh(hex,f){let c=String(hex||'#e8b27a').replace('#','');if(c.length===3)c=c.split('').map(x=>x+x).join('');const n=parseInt(c,16);let r=n>>16&255,g=n>>8&255,b=n&255;const t=f<0?0:255,p=Math.abs(f);r=Math.round((t-r)*p+r);g=Math.round((t-g)*p+g);b=Math.round((t-b)*p+b);return '#'+((1<<24)+(r<<16)+(g<<8)+b).toString(16).slice(1);}
+const MAP={feliz:'feliz',ok:'feliz',vit:'vit',proud:'vit',pens:'pens',think:'pens',conc:'pens',focus:'pens',desc:'dorme',sleep:'dorme',tired:'dorme',ale:'preoc',worry:'preoc',sad:'preoc',wow:'preoc',preoc:'preoc',dorme:'dorme'};
+let PID=0;
+// cara: olhos em (cx±dx, ey), boca em my
+function face(ex,cx,dx,ey,my,ink){const L=cx-dx,R=cx+dx,w=`stroke="${ink}" stroke-width="2.6" stroke-linecap="round" fill="none"`;const eye=(x)=>`<circle cx="${x}" cy="${ey}" r="4.2" fill="${ink}"/><circle cx="${x+1.4}" cy="${ey-1.5}" r="1.4" fill="#fff"/>`;const blush=`<ellipse cx="${L-6}" cy="${ey+9}" rx="5" ry="3" fill="#ff8a8a" opacity=".45"/><ellipse cx="${R+6}" cy="${ey+9}" rx="5" ry="3" fill="#ff8a8a" opacity=".45"/>`;
+ if(ex==='feliz')return eye(L)+eye(R)+blush+`<path d="M${cx-6} ${my} Q${cx-3} ${my+4} ${cx} ${my} Q${cx+3} ${my+4} ${cx+6} ${my}" ${w}/>`;
+ if(ex==='vit')return `<path d="M${L-5} ${ey+1} Q${L} ${ey-5} ${L+5} ${ey+1}" ${w}/><path d="M${R-5} ${ey+1} Q${R} ${ey-5} ${R+5} ${ey+1}" ${w}/>`+blush+`<path d="M${cx-7} ${my-1} Q${cx} ${my+9} ${cx+7} ${my-1} Z" fill="${ink}"/><path d="M${cx-3} ${my+3} Q${cx} ${my+6} ${cx+3} ${my+3}" fill="#ff8a8a"/>`;
+ if(ex==='pens')return eye(L)+eye(R)+`<path d="M${cx-4} ${my+1} H${cx+4}" ${w}/>`;
+ if(ex==='preoc')return eye(L)+eye(R)+`<path d="M${L-6} ${ey-9} L${L+4} ${ey-6}" ${w}/><path d="M${R+6} ${ey-9} L${R-4} ${ey-6}" ${w}/><path d="M${cx-6} ${my+2} Q${cx-3} ${my-1} ${cx} ${my+2} Q${cx+3} ${my+5} ${cx+6} ${my+2}" ${w}/><path d="M${R+16} ${ey-12} q-4 7 0 9 q4 -2 0 -9z" fill="#7cc4ff"/>`;
+ if(ex==='dorme')return `<path d="M${L-5} ${ey} Q${L} ${ey+4} ${L+5} ${ey}" ${w}/><path d="M${R-5} ${ey} Q${R} ${ey+4} ${R+5} ${ey}" ${w}/><ellipse cx="${cx}" cy="${my+2}" rx="2.6" ry="3" fill="${ink}"/><text x="${R+12}" y="${ey-14}" font-size="13" font-weight="800" fill="#8fa8d8" font-family="sans-serif">z</text><text x="${R+21}" y="${ey-23}" font-size="10" font-weight="800" fill="#8fa8d8" font-family="sans-serif">z</text>`;
+ return eye(L)+eye(R);}
+function acc(a,top,cx,neckY,col){if(!a)return'';
+ if(a==='laco')return `<g transform="translate(${cx+16} ${top+4}) rotate(-15)"><path d="M0 0 L-12 -8 L-12 8 Z" fill="#e2557a"/><path d="M0 0 L12 -8 L12 8 Z" fill="#e2557a"/><circle r="3.6" fill="#b8325a"/></g>`;
+ if(a==='chapeu')return `<g transform="translate(${cx} ${top+2})"><ellipse cx="0" cy="0" rx="22" ry="5" fill="#2f3b52"/><path d="M-13 0 V-16 Q0 -20 13 -16 V0 Z" fill="#3b4a66"/><rect x="-13" y="-6" width="26" height="4" fill="#e2557a"/></g>`;
+ if(a==='oculos')return '';
+ if(a==='cachecol')return `<path d="M${cx-24} ${neckY} Q${cx} ${neckY+9} ${cx+24} ${neckY} L${cx+24} ${neckY+7} Q${cx} ${neckY+16} ${cx-24} ${neckY+7} Z" fill="#d9534f"/><path d="M${cx+10} ${neckY+8} l6 18 l8 -2 l-5 -17z" fill="#c0433f"/>`;
+ if(a==='coroa')return `<path d="M${cx-13} ${top+2} L${cx-15} ${top-12} L${cx-6} ${top-5} L${cx} ${top-15} L${cx+6} ${top-5} L${cx+15} ${top-12} L${cx+13} ${top+2} Z" fill="#f5c542" stroke="#c99a1d" stroke-width="1.5"/>`;return'';}
+function glasses(cx,dx,ey){return `<g fill="none" stroke="#2f3b52" stroke-width="2.2"><circle cx="${cx-dx}" cy="${ey}" r="8"/><circle cx="${cx+dx}" cy="${ey}" r="8"/><path d="M${cx-dx+8} ${ey} H${cx+dx-8}"/></g>`;}
+function body(sp,c,ex,i){const k=sh(c,-.28),l=sh(c,.55),ink='#3a2a20',p='#ff9fb0';let s='',top=22,cx=60,dx=13,ey=60,my=74,neck=92;
+ if(sp==='hamster'){s=`<ellipse cx="60" cy="68" rx="42" ry="38" fill="${c}"/><circle cx="30" cy="34" r="11" fill="${c}"/><circle cx="90" cy="34" r="11" fill="${c}"/><circle cx="30" cy="34" r="6" fill="${p}"/><circle cx="90" cy="34" r="6" fill="${p}"/><ellipse cx="60" cy="80" rx="27" ry="23" fill="${l}"/><ellipse cx="34" cy="74" rx="11" ry="9" fill="${l}"/><ellipse cx="86" cy="74" rx="11" ry="9" fill="${l}"/><ellipse cx="60" cy="68" rx="4" ry="3" fill="${p}"/><ellipse cx="44" cy="104" rx="7" ry="4" fill="${p}"/><ellipse cx="76" cy="104" rx="7" ry="4" fill="${p}"/>`;top=30;ey=58;my=73;neck=94;}
+ else if(sp==='cao'){s=`<ellipse cx="60" cy="64" rx="36" ry="34" fill="${c}"/><ellipse cx="25" cy="58" rx="11" ry="24" fill="${k}" transform="rotate(14 25 58)"/><ellipse cx="95" cy="58" rx="11" ry="24" fill="${k}" transform="rotate(-14 95 58)"/><ellipse cx="60" cy="78" rx="20" ry="15" fill="${l}"/><ellipse cx="60" cy="70" rx="6" ry="4.5" fill="${ink}"/><ellipse cx="76" cy="50" rx="9" ry="8" fill="${k}" opacity=".55"/>`;top=30;ey=56;my=80;neck=96;}
+ else if(sp==='gato'){s=`<path d="M28 44 L32 14 L52 32 Z" fill="${c}"/><path d="M92 44 L88 14 L68 32 Z" fill="${c}"/><path d="M33 38 L35 22 L46 32 Z" fill="${p}"/><path d="M87 38 L85 22 L74 32 Z" fill="${p}"/><ellipse cx="60" cy="64" rx="38" ry="34" fill="${c}"/><ellipse cx="60" cy="80" rx="18" ry="12" fill="${l}"/><path d="M56 70 H64 L60 75 Z" fill="${p}"/><g stroke="${ink}" stroke-width="1.4" opacity=".55"><path d="M24 72 L42 74"/><path d="M24 80 L42 78"/><path d="M96 72 L78 74"/><path d="M96 80 L78 78"/></g>`;top=30;ey=58;my=79;neck=96;}
+ else if(sp==='coelho'){s=`<ellipse cx="44" cy="26" rx="9" ry="24" fill="${c}"/><ellipse cx="76" cy="26" rx="9" ry="24" fill="${c}"/><ellipse cx="44" cy="28" rx="4.5" ry="17" fill="${p}"/><ellipse cx="76" cy="28" rx="4.5" ry="17" fill="${p}"/><ellipse cx="60" cy="70" rx="36" ry="32" fill="${c}"/><ellipse cx="60" cy="82" rx="17" ry="12" fill="${l}"/><ellipse cx="60" cy="73" rx="4" ry="3" fill="${p}"/><rect x="56" y="84" width="8" height="7" rx="2" fill="#fff" stroke="${k}" stroke-width="1"/>`;top=40;ey=62;my=79;neck=98;}
+ else if(sp==='passaro'){s=`<path d="M56 18 Q60 4 66 18 Q70 10 70 24" fill="${k}"/><ellipse cx="60" cy="66" rx="38" ry="38" fill="${c}"/><ellipse cx="60" cy="82" rx="24" ry="20" fill="${l}"/><ellipse cx="24" cy="74" rx="9" ry="18" fill="${k}" transform="rotate(20 24 74)"/><ellipse cx="96" cy="74" rx="9" ry="18" fill="${k}" transform="rotate(-20 96 74)"/><path d="M52 68 L68 68 L60 78 Z" fill="#f5a623"/>`;top=30;ey=56;my=86;neck=98;}
+ else if(sp==='tartaruga'){s=`<ellipse cx="60" cy="96" rx="46" ry="20" fill="${k}"/><path d="M22 96 Q60 64 98 96" fill="${sh(c,-.4)}" opacity=".5"/><g fill="${sh(c,-.12)}" opacity=".6"><circle cx="40" cy="100" r="6"/><circle cx="60" cy="104" r="6"/><circle cx="80" cy="100" r="6"/></g><ellipse cx="60" cy="56" rx="30" ry="28" fill="${c}"/><ellipse cx="60" cy="68" rx="16" ry="9" fill="${l}" opacity=".7"/>`;top=30;ey=52;my=68;neck=84;dx=11;}
+ else if(sp==='peixe'){s=`<path d="M60 30 Q66 10 82 18 Q72 26 70 34 Z" fill="${k}"/><path d="M22 66 Q4 54 8 80 Q16 72 24 74 Z" fill="${k}"/><path d="M98 66 Q116 54 112 80 Q104 72 96 74 Z" fill="${k}"/><ellipse cx="60" cy="66" rx="40" ry="36" fill="${c}"/><ellipse cx="60" cy="82" rx="24" ry="14" fill="${l}" opacity=".8"/><g fill="none" stroke="${k}" stroke-width="2" opacity=".5"><path d="M34 46 Q40 52 34 58"/><path d="M86 46 Q80 52 86 58"/></g>`;top=32;ey=60;my=78;neck=100;}
+ const ac=M().acc;return s+face(ex,cx,dx,ey,my,ink)+(ac==='oculos'?glasses(cx,dx,ey):acc(ac,top,cx,neck,c));}
+function pet(mood,s){const m=M(),ex=MAP[mood]||'feliz',i='p'+(++PID),c=m.color||spOf(m.sp)[3];
+ if(m.sp==='foto'&&m.photo){const em={feliz:'😊',vit:'🤩',pens:'🤔',preoc:'😟',dorme:'😴'}[ex];return `<svg width="${s}" height="${s}" viewBox="0 0 120 120" aria-hidden="true"><defs><clipPath id="c${i}"><circle cx="60" cy="60" r="52"/></clipPath></defs><circle cx="60" cy="60" r="56" fill="${c}"/><image href="${m.photo}" x="8" y="8" width="104" height="104" preserveAspectRatio="xMidYMid slice" clip-path="url(#c${i})" ${ex==='dorme'?'opacity=".6"':''}/>${s>=56?`<circle cx="96" cy="96" r="17" fill="#fff"/><text x="96" y="103" font-size="20" text-anchor="middle">${em}</text>`:''}</svg>`;}
+ const sp=m.sp==='foto'?'hamster':m.sp;
+ return `<svg width="${s}" height="${s}" viewBox="0 0 120 120" aria-hidden="true" class="pet129"><ellipse cx="60" cy="112" rx="34" ry="5" fill="#000" opacity=".12"/>${body(sp,c,ex,i)}</svg>`;}
+window.pet129=pet;
+
+// ===== nível (hábitos, humor, contenção e limite) =====
+function lvl(){const t0=today(),a=new Date(t0+'T12:00');a.setDate(a.getDate()-29);const A=a.toISOString().slice(0,10);let hab=0,hum=0,lim=0,cont=0;
+ (d.habits||[]).forEach(h=>(h.history||[]).forEach(x=>{if(x>=A&&x<=t0)hab++;}));
+ const md=new Set();(d.wellbeing||[]).forEach(w=>{if(w.date>=A&&w.date<=t0)md.add(w.date);});(d.energyLogs||[]).forEach(w=>{if(w.date>=A&&w.date<=t0)md.add(w.date);});hum=md.size;
+ try{const L=window.lim106&&window.lim106();if(L&&L.left>=0)lim=1;}catch(e){}
+ const sp=new Set((d.transactions||[]).filter(x=>x.type==='despesa'&&x.date>=A&&x.date<=t0&&!/transf/i.test(x.category||'')).map(x=>x.date));const n=Math.round((new Date(t0)-a)/864e5)+1;cont=Math.max(0,n-sp.size);
+ const xp=hab*10+hum*8+cont*6+lim*60,lv=Math.floor(xp/150)+1;return {xp,lv,cur:xp%150,need:150,hab,hum,cont,lim};}
+window.lvl129=lvl;
+
+// ===== Perfil: cartão do mascote =====
+function card(){const m=M(),L=lvl();return `<div class="card" id="pc129"><div style="display:flex;gap:12px;align-items:center"><div>${pet(L.lim?'feliz':'preoc',72)}</div><div style="flex:1;min-width:0"><b style="font-size:17px">${esc(m.name)}</b> <small class="hint">${T('nível','level')} ${L.lv}</small><div style="height:8px;border-radius:6px;background:var(--soft,#eaf1eb);margin:6px 0 4px;overflow:hidden"><div style="height:100%;width:${Math.round(L.cur/L.need*100)}%;background:var(--accent,#2f7d4f)"></div></div><small class="hint">${L.cur}/${L.need} XP · ${T('últimos 30 dias','last 30 days')}</small></div></div>
+ <div class="mx129"><span>✅ ${L.hab} ${T('hábitos','habits')}</span><span>🙂 ${L.hum} ${T('dias com humor','mood days')}</span><span>🧊 ${L.cont} ${T('dias sem gastar','no-spend days')}</span><span>${L.lim?'🟢 '+T('dentro do limite','within limit'):'🔴 '+T('acima do limite','over limit')}</span></div>
+ <button type="button" class="small secondary" data-pz129="1">🐾 ${T('Personalizar','Customise')}</button></div>`;}
+const _pe=window.profileExtra119;window.profileExtra119=box=>{try{if(_pe)_pe(box);}catch(e){console.error(e);}try{box.insertAdjacentHTML('afterbegin',card());}catch(e){console.error(e);}};
+function goSet(){try{tab('definicoes');setTimeout(()=>{const b=document.querySelector('[data-dc123="ap"]');if(b)b.click();setTimeout(()=>{const e=$('ms129');if(e)e.scrollIntoView({block:'start',behavior:'smooth'});},400);},250);}catch(e){}}
+window.goMascot129=goSet;
+
+// ===== Definições: editor do mascote + arrumação do Zeni =====
+function editor(){const m=M(),c=m.color||spOf(m.sp)[3];return `<div id="ms129"><div class="pv129">${['feliz','preoc','dorme'].map(k=>`<div>${pet(k,74)}<small>${{feliz:T('feliz','happy'),preoc:T('preocupado','worried'),dorme:T('a dormir','asleep')}[k]}</small></div>`).join('')}</div>
+ <label class="rw"><span>${T('Nome','Name')}</span><input type="text" data-mn129="1" value="${esc(m.name)}" maxlength="18" style="max-width:160px"></label>
+ <div class="lb129">${T('Animal','Animal')}</div><div class="ch129">${SP.map(x=>`<button type="button" data-msp129="${x[0]}" class="${m.sp===x[0]?'on':''}">${x[1]} ${x[2]}</button>`).join('')}</div>
+ ${m.sp==='foto'?`<label class="rw"><span>${m.photo?T('Trocar a foto','Change photo'):T('Escolher foto','Pick photo')}</span><input type="file" accept="image/*" data-mph129="1" style="max-width:170px"></label>`:''}
+ <div class="lb129">${T('Cor','Colour')}</div><div class="ch129">${COLS.map(x=>`<button type="button" data-mc129="${x}" class="sw129 ${c===x?'on':''}" style="background:${x}" aria-label="${x}"></button>`).join('')}</div>
+ <div class="lb129">${T('Acessório','Accessory')}</div><div class="ch129">${ACCS.map(x=>`<button type="button" data-ma129="${x[0]}" class="${(m.acc||'')===x[0]?'on':''}">${x[1]}</button>`).join('')}</div>
+ <label class="rw"><span>${T('Mostrar a mensagem também dentro da página','Also show the message inside the page')}<small class="hint" style="display:block;margin:2px 0 0">${T('Desligado: a mensagem aparece só uma vez, na faixa de cima.','Off: the message shows once, in the top strip.')}</small></span><input class="check" type="checkbox" data-mb129="1" ${m.bub?'checked':''}></label></div>`;}
+function tidy(c){if(!c)return;const m=M();const h=c.querySelector(':scope > h2');if(h)h.textContent='🐾 '+T('Mascote','Mascot');
+ if(!$('ms129')){const p=c.querySelector(':scope > p.hint');(p||h).insertAdjacentHTML('afterend',editor());}
+ let od=c.querySelector('details.od129');if(!od){od=document.createElement('details');od.className='od129';od.innerHTML=`<summary>${T('Opções antigas (escondidas)','Old options (hidden)')}</summary><p class="hint">${T('Não foi apagado nada: estas opções ficaram aqui guardadas e continuam a funcionar.','Nothing was deleted: these options are kept here and still work.')}</p>`;c.appendChild(od);}
+ const mv=el=>{if(el&&!od.contains(el))od.appendChild(el);};
+ const lv=c.querySelector('select[data-ss64="level"]');if(lv)mv(lv.closest('.rw'));
+ c.querySelectorAll('[data-sg64]').forEach(x=>mv(x.closest('.rw')));
+ const fl=c.querySelector('[data-fl65]');if(fl){mv(fl.closest('.rw'));}const fr=c.querySelector('[data-flr65]');if(fr)mv(fr);
+ const st=c.querySelector('select[data-ss64="style"]');if(st){const sp=st.closest('.rw').querySelector('span');if(sp)sp.textContent=T('Personalidade','Personality');}
+ const fq=c.querySelector('select[data-ss64="freq"]');if(fq){const sp=fq.closest('.rw').querySelector('span');if(sp)sp.textContent=T('Frequência e profundidade','Frequency and depth');[...fq.options].forEach(o=>{if(o.value==='low')o.textContent=T('Baixa: só o essencial','Low: essentials only');if(o.value==='normal')o.textContent=T('Normal: + padrões e tendências','Normal: + patterns and trends');if(o.value==='high')o.textContent=T('Alta: + lembretes','High: + nudges');});}
+ const ap=c.querySelector('[data-in64="3"]');if(ap)ap.textContent=T('Apresentação do mascote','Mascot introduction');
+ const sn=c.querySelector('[data-ms63="sound"]');if(sn){const sp=sn.closest('.rw').querySelector('span');if(sp)sp.textContent=T('Sons','Sounds');}
+ od.hidden=!od.querySelector('.rw,button[data-flr65]');names(c);}
+window.ms129=tidy;
+document.addEventListener('change',e=>{const t=e.target;if(!t||!t.dataset)return;if(t.dataset.ss64==='freq'){try{const s=(typeof S63==='function'?S63():(d.set63||{}));s.level=t.value==='low'?'ess':'int';}catch(_){}}});
+function redraw(){const e=$('ms129');if(e){e.outerHTML=editor();}FZK();try{if(typeof renderHero==='function')renderHero();}catch(_){}names(document.body);bub();}
+function FZK(){try{const f=$('fz65');if(f){const b=f.querySelector('.ball63');if(b)b.innerHTML=pet('ok',parseInt((b.querySelector('svg')||{}).getAttribute&&b.querySelector('svg').getAttribute('width'))||40);}}catch(_){}}
+document.addEventListener('click',e=>{const x=e.target.closest&&e.target.closest('[data-msp129],[data-mc129],[data-ma129],[data-pz129]');if(!x)return;const m=M();
+ if(x.dataset.pz129){goSet();return;}
+ if(x.dataset.msp129){m.sp=x.dataset.msp129;m.color='';}else if(x.dataset.mc129)m.color=x.dataset.mc129;else m.acc=x.dataset.ma129;save();redraw();});
+document.addEventListener('change',e=>{const t=e.target;if(!t||!t.dataset)return;const m=M();
+ if(t.dataset.mn129){m.name=(t.value||'').trim().slice(0,18)||'Puff';save();names(document.body);const c=$('pc129');if(c)c.outerHTML=card();}
+ else if(t.dataset.mb129){m.bub=t.checked;save();bub();}
+ else if(t.dataset.mph129&&t.files&&t.files[0]){const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const z=256,cv=document.createElement('canvas');cv.width=cv.height=z;const g=cv.getContext('2d'),q=Math.min(im.width,im.height);g.drawImage(im,(im.width-q)/2,(im.height-q)/2,q,q,0,0,z,z);m.photo=cv.toDataURL('image/jpeg',.85);save();redraw();};im.src=r.result;};r.readAsDataURL(t.files[0]);}});
+// mensagem só uma vez
+function bub(){document.body.classList.toggle('nb129',!M().bub);}
+// trocar «Zeni» pelo nome do mascote no texto
+function names(root){const n=M().name;if(!root||n==='Zeni')return;const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:x=>/\bZeni\b/.test(x.nodeValue)&&!(x.parentElement&&x.parentElement.closest('script,style,textarea,input,[contenteditable]'))?1:2});const L=[];let x;while(x=w.nextNode())L.push(x);L.forEach(x=>{x.nodeValue=x.nodeValue.replace(/\bZeni\b/g,n);});}
+window.names129=names;
+let NT=0;new MutationObserver(ms=>{if(NT)return;NT=setTimeout(()=>{NT=0;try{names(document.body);}catch(_){}},120);}).observe(document.body,{childList:true,subtree:true,characterData:false});
+const st=document.createElement('style');st.textContent=`
+body.nb129 .zs64{display:none!important}
+#ms129 .pv129{display:flex;justify-content:space-around;gap:6px;padding:8px 0 4px;background:var(--soft,#eaf1eb);border-radius:16px;margin:6px 0 10px}#ms129 .pv129>div{text-align:center}#ms129 .pv129 small{display:block;color:var(--muted,#5c685e);font-size:12px}
+#ms129 .lb129{font-size:13px;font-weight:700;margin:10px 0 6px}#ms129 .ch129{display:flex;flex-wrap:wrap;gap:6px}#ms129 .ch129 button{border:1px solid var(--line,#e5eae4);background:var(--panel,#fff);color:inherit;border-radius:999px;padding:7px 11px;font-size:13px;min-height:0}#ms129 .ch129 button.on{border-color:var(--accent,#2f7d4f);box-shadow:0 0 0 2px var(--accent,#2f7d4f) inset;font-weight:700}
+#ms129 .ch129 .sw129{width:30px;height:30px;padding:0;border-radius:50%}
+details.od129{margin-top:12px}details.od129>summary{cursor:pointer;color:var(--muted,#5c685e);font-size:13px;padding:6px 0}
+#pc129 .mx129{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}#pc129 .mx129 span{background:var(--soft,#eaf1eb);border-radius:999px;padding:4px 9px;font-size:12px}
+svg.pet129{overflow:visible}
+details.vh129{margin-top:8px}details.vh129>summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:14px 16px;border:1px solid var(--line,#e5eae4);border-radius:16px;background:var(--panel,#fff);font-weight:600;cursor:pointer}details.vh129>summary::-webkit-details-marker{display:none}details.vh129>summary::marker{content:''}details.vh129>summary:after{content:'›';font-size:22px;color:var(--muted,#5c685e);transition:transform .15s}details.vh129[open]>summary:after{transform:rotate(90deg)}details.vh129[open]>summary{border-bottom-left-radius:6px;border-bottom-right-radius:6px}`;document.head.appendChild(st);
+// primeira vez: apresentar o mascote
+let FT=0;function first(){const m=M();bub();if(m.seen)return;if(!window.sheet125)return;if(window.SHEET125&&FT++<6){setTimeout(first,2500);return;}m.seen=true;save();const el=document.createElement('div');el.innerHTML=`<div style="text-align:center;padding:6px 0">${pet('feliz',120)}<h3 style="margin:6px 0">${T('Olá! Agora sou o','Hi! I am now')} ${esc(m.name)} 🐹</h3><p class="hint">${T('O Ze\u200bni deu lugar ao teu mascote. Escolhe o animal, o nome, a cor e um acessório — ou usa uma foto tua. Sobe de nível com os hábitos, o humor, os dias sem gastar e o limite do mês.','Ze\u200bni became your mascot. Pick the animal, name, colour and an accessory — or use your own photo. Levels up with habits, mood, no-spend days and the monthly limit.')}</p><button type="button" data-pz129="1">🐾 ${T('Personalizar','Customise')}</button></div>`;try{sheet125.open([{t:T('O teu mascote','Your mascot'),mode:'tmp',el}],0);}catch(e){}}
+setTimeout(()=>{try{first();FZK();names(document.body);}catch(e){console.error(e);}},3200);
+bub();
+})();
+// ===== Manual «i» da página Relatórios =====
+try{window.INFO70=window.INFO70||{};if(!INFO70.relatorios)INFO70.relatorios=['Relatórios','Reports',[
+['Para que serve','A página onde vês o teu mês (ou outro período) como um consultor: os números que importam, o que está bem, o que está mal e o que fazer a seguir. Tudo sai dos dados que registaste na app — dinheiro, hábitos, humor, metas e empréstimos.','What it is for','Your period seen like a consultant would: key numbers, what is good, what is not, and what to do next.'],
+['Período','Em cima escolhes Semana, Mês, 3 meses ou Ano. «De … a …» deixa-te escolher duas datas quaisquer. A linha por baixo mostra o período exato que está a ser usado (o mês atual vai até hoje). Tudo na página muda com o período.','Period','Week, Month, 3 months, Year or a custom range.'],
+['Painel do CEO','Nove números do período: Receita, Custos e Resultado (lucro ou prejuízo) com a variação face ao período anterior; Taxa de poupança (o que sobra em % da receita — fica negativa quando gastas mais do que recebes; «+X por confirmar» são receitas previstas que ainda não marcaste como recebidas, e «se confirmares» mostra como ficaria); Burn diário (média gasta por dia) contra o teu limite diário; Runway (quantos dias aguentavas sem receita, só com o que tens nas contas, sem o cofre); Dívida/Rendimento (prestações face ao rendimento — abaixo de 35% está bem); Fixos + dívidas (peso dos custos fixos); Património (o que tens menos o que deves, com o cofre à parte). Verde = bem, vermelho = atenção.','CEO panel','Nine key numbers for the period, green good, red attention.'],
+['Os teus relatórios','Lista dos relatórios prontos: 📈 Mensal (P&L), 🗓 Anual, 🤝 Empréstimos, 👥 Pessoas, 🌱 Eu (pessoal: humor, energia, humor × gasto, etiquetas, metas e 3 ações) e 🧠 Vida e hábitos. «Ver» abre o relatório numa folha por cima da página (fecha com ✕, a seta de voltar ou a deslizar para baixo). «PDF» descarrega-o pronto a guardar ou enviar.','Your reports','Ready reports: View opens it, PDF downloads it.'],
+['Personalizar e criar','⚙ em cada relatório escolhe que blocos entram e a ordem (ex.: Painel do CEO, gráficos, tabela por categoria, «O que fazer agora»). «Criar» faz um relatório teu com os blocos que quiseres; «⭐ Guardar também como modelo» deixa-o na lista para usar sempre.','Customise and create','Pick blocks, create your own, save as a template.'],
+['Ligações','A Saúde financeira (nota de 0 a 100, plano de ação, metas, projeção) está no separador ao lado. O relatório «Eu» também abre a partir do Perfil. Os valores escondem-se com 🙈 como no resto da app.','Links','Financial health is in the next tab.']]];}catch(e){console.error(e);}
 
 </script>
 </body>
