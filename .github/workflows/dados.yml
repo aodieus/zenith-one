@@ -17,8 +17,6 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: '20' }
-      - name: Sonda
-        run: node scripts/probe.mjs || true
       - name: Juntar dados públicos
         run: node scripts/dados.mjs
         env: { CONCELHO: 'Setúbal' }
