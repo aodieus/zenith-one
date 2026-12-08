@@ -1,41 +1,88 @@
 {
- "versao": "1.4.57",
+ "versao": "1.4.58",
  "ficheiro": "index.html",
- "sha256": "7548105f81ea25199ce648f797fb3f05f592b3d5fbee44130d00cf3e9e3c38cf",
- "novidades": "Botões na mesma linha, atualizações mais claras, capa a toda a altura, relatório «Eu», Definições em quadrados.",
+ "sha256": "b09735f7deb56ac0abdec32622222219a008b2b1bea8bb1a6a73d6ca1d66a65c",
+ "novidades": "Registo rápido, categorias que aprendem, resumo da manhã, relatórios arrumados.",
  "itens": [
   {
-   "ic": "⋯",
-   "t": "Botões na mesma linha",
-   "d": "ícones redondos e um menu «⋯», listas mais curtas"
+   "ic": "⚡",
+   "t": "Registo rápido",
+   "d": "escreve «café 1,20 ontem» no Início ou em Movimentos"
   },
   {
-   "ic": "⬆️",
-   "t": "Atualizações mais claras",
-   "d": "esta folha, linha do tempo e histórico de versões"
+   "ic": "🤖",
+   "t": "Categorias que aprendem",
+   "d": "corriges uma vez, a app lembra-se"
+  },
+  {
+   "ic": "☀️",
+   "t": "Resumo da manhã",
+   "d": "podes gastar, tarefas e humor no telemóvel"
+  },
+  {
+   "ic": "📊",
+   "t": "Relatórios arrumados",
+   "d": "cada relatório abre na sua folha; Revisão separada"
+  },
+  {
+   "ic": "📄",
+   "t": "O teu relatório no Perfil",
+   "d": "um quadrado como os outros"
   },
   {
    "ic": "🖼",
-   "t": "Capa a toda a altura",
-   "d": "enquadrar, zoom, altura e escurecer"
+   "t": "Capa sem tremer",
+   "d": "o ajuste tem a forma exata da capa"
   },
   {
-   "ic": "🌱",
-   "t": "Relatório «Eu»",
-   "d": "humor, energia, metas, conquistas e 3 ações"
-  },
-  {
-   "ic": "⚙️",
-   "t": "Definições em quadrados",
-   "d": "cada parte abre numa folha, sem descer"
-  },
-  {
-   "ic": "📐",
-   "t": "Separadores sem cortes",
-   "d": "o último já não fica apagado"
+   "ic": "✨",
+   "t": "Novidades ao abrir",
+   "d": "esta folha aparece sempre que a app se atualiza"
   }
  ],
  "historico": [
+  {
+   "v": "1.4.58",
+   "data": "08/12/2026",
+   "t": "Registo rápido, categorias que aprendem, relatórios arrumados",
+   "itens": [
+    {
+     "ic": "⚡",
+     "t": "Registo rápido",
+     "d": "escreve «café 1,20 ontem» no Início ou em Movimentos"
+    },
+    {
+     "ic": "🤖",
+     "t": "Categorias que aprendem",
+     "d": "corriges uma vez, a app lembra-se"
+    },
+    {
+     "ic": "☀️",
+     "t": "Resumo da manhã",
+     "d": "podes gastar, tarefas e humor no telemóvel"
+    },
+    {
+     "ic": "📊",
+     "t": "Relatórios arrumados",
+     "d": "cada relatório abre na sua folha; Revisão separada"
+    },
+    {
+     "ic": "📄",
+     "t": "O teu relatório no Perfil",
+     "d": "um quadrado como os outros"
+    },
+    {
+     "ic": "🖼",
+     "t": "Capa sem tremer",
+     "d": "o ajuste tem a forma exata da capa"
+    },
+    {
+     "ic": "✨",
+     "t": "Novidades ao abrir",
+     "d": "esta folha aparece sempre que a app se atualiza"
+    }
+   ]
+  },
   {
    "v": "1.4.57",
    "data": "08/12/2026",
