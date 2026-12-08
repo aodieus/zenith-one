@@ -1,50 +1,50 @@
 {
  "v": 1,
- "at": "2026-12-08T02:07:52.343Z",
+ "at": "2026-12-08T02:09:10.794Z",
  "fontes": {
   "combustiveis": {
    "ok": true,
-   "ms": 912
+   "ms": 1218
   },
   "previsao": {
    "ok": true,
-   "ms": 395
+   "ms": 689
   },
   "mercados": {
    "ok": true,
-   "ms": 354
+   "ms": 830
   },
   "cambios": {
    "ok": true,
-   "ms": 373
+   "ms": 434
   },
   "euribor": {
    "ok": true,
-   "ms": 28806
+   "ms": 14360
   },
   "inflacao": {
    "ok": true,
-   "ms": 409
+   "ms": 4551
   },
   "dormidas": {
    "ok": true,
-   "ms": 331
+   "ms": 199
   },
   "rss:portugal": {
    "ok": true,
-   "ms": 61
+   "ms": 890
   },
   "rss:economia": {
    "ok": true,
-   "ms": 393
+   "ms": 1057
   },
   "rss:mundo": {
    "ok": true,
-   "ms": 338
+   "ms": 169
   },
   "rss:hotelaria": {
    "ok": true,
-   "ms": 588
+   "ms": 619
   }
  },
  "combustiveis": {
@@ -141,23 +141,23 @@
    "v": 89.53,
    "d": -0.4,
    "moeda": "USD",
-   "at": "2026-12-08T01:57:29.000Z"
+   "at": "2026-12-08T01:59:02.000Z"
   },
   {
    "s": "GC=F",
    "n": "Ouro",
-   "v": 3805.8,
-   "d": 0.55,
+   "v": 3808.1,
+   "d": 0.62,
    "moeda": "USD",
-   "at": "2026-12-08T01:57:50.000Z"
+   "at": "2026-12-08T01:59:09.000Z"
   },
   {
    "s": "BTC-EUR",
    "n": "Bitcoin",
-   "v": 43184.56,
-   "d": 0.7,
+   "v": 43395.4,
+   "d": 1.19,
    "moeda": "EUR",
-   "at": "2026-12-08T02:07:24.000Z"
+   "at": "2026-12-08T02:09:05.000Z"
   }
  ],
  "cambios": [
@@ -207,8 +207,9 @@
   }
  ],
  "inflacao": {
-  "v": 2.4,
-  "at": "2025-12"
+  "v": 103.67,
+  "at": "2026-11",
+  "src": "prc_hicp_minr"
  },
  "dormidas": {
   "v": 9463481,
@@ -217,32 +218,34 @@
  },
  "noticias": {
   "portugal": {
-   "src": "Observador - Últimas",
+   "src": "RTP Notícias / Geral / País",
+   "url": "https://www.rtp.pt/noticias/rss/pais",
    "itens": [
     {
-     "t": "1h. TAP. Antigo Presidente apela a que não se perca tempo",
-     "url": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2468/"
+     "t": "Entrevista RTP. Governo regional dos Açores prioriza apoio às famílias e recuperação do danos",
+     "url": "https://www.rtp.pt/noticias/pais/entrevista-rtp-governo-regional-dos-acores-prioriza-apoio-as-familias-e-recuperacao-do-danos_n1783999"
     },
     {
-     "t": "NASA publica primeiras imagens de telescópio espacial",
-     "url": "https://observador.pt/2026/12/08/isto-e-pura-magia-nasa-publica-as-primeiras-imagens-captadas-pelo-telescopio-nancy-grace-roman/"
+     "t": "Mais de 80 famílias da Ribeira Grande formalizaram hoje pedidos de apoio",
+     "url": "https://www.rtp.pt/noticias/pais/mais-de-80-familias-da-ribeira-grande-formalizaram-hoje-pedidos-de-apoio_n1783965"
     },
     {
-     "t": "Municípios com novas taxas verdes e sobre cruzeiros",
-     "url": "https://observador.pt/2026/12/08/lei-das-financas-locais-quer-taxas-sobre-carros-poluentes-agua-desperdicada-e-comercio-online/"
+     "t": "Tribunal reagenda para janeiro novo julgamento da derrocada de estrada em Borba",
+     "url": "https://www.rtp.pt/noticias/pais/tribunal-reagenda-para-janeiro-novo-julgamento-da-derrocada-de-estrada-em-borba_n1783940"
     },
     {
-     "t": "O regresso ao consenso cultural?",
-     "url": "https://observador.pt/opiniao/o-regresso-ao-consenso-cultural/"
+     "t": "Astérix e Obélix enfrentam uma nova aventura no Reino da Núbia",
+     "url": "https://www.rtp.pt/noticias/pais/asterix-e-obelix-enfrentam-uma-nova-aventura-no-reino-da-nubia_n1783997"
     },
     {
-     "t": "O Mamdani de São João da Madeira",
-     "url": "https://observador.pt/opiniao/o-mamdani-de-sao-joao-da-madeira/"
+     "t": "Tradicional \"Madeiro de Penamacor\" já começou a ser preparado",
+     "url": "https://www.rtp.pt/noticias/pais/tradicional-madeiro-de-penamacor-ja-comecou-a-ser-preparado_v1783988"
     }
    ]
   },
   "economia": {
    "src": "ECO",
+   "url": "https://eco.sapo.pt/feed/",
    "itens": [
     {
      "t": "Mau tempo. Presidente do Governo dos Açores vai escrever à Comissão Europeia",
@@ -267,32 +270,34 @@
    ]
   },
   "mundo": {
-   "src": "Observador - Últimas",
+   "src": "RTP Notícias / Geral / Mundo",
+   "url": "https://www.rtp.pt/noticias/rss/mundo",
    "itens": [
     {
-     "t": "1h. TAP. Antigo Presidente apela a que não se perca tempo",
-     "url": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2468/"
+     "t": "Arábia Saudita afirma ter intercetado míssil dos rebeldes Huthis",
+     "url": "https://www.rtp.pt/noticias/mundo/arabia-saudita-afirma-ter-intercetado-missil-dos-rebeldes-huthis_n1783994"
     },
     {
-     "t": "NASA publica primeiras imagens de telescópio espacial",
-     "url": "https://observador.pt/2026/12/08/isto-e-pura-magia-nasa-publica-as-primeiras-imagens-captadas-pelo-telescopio-nancy-grace-roman/"
+     "t": "Donald Trump dá sinais de perda de memória recente",
+     "url": "https://www.rtp.pt/noticias/mundo/donald-trump-da-sinais-de-perda-de-memoria-recente_v1783984"
     },
     {
-     "t": "Municípios com novas taxas verdes e sobre cruzeiros",
-     "url": "https://observador.pt/2026/12/08/lei-das-financas-locais-quer-taxas-sobre-carros-poluentes-agua-desperdicada-e-comercio-online/"
+     "t": "Londres promete novos mísseis a Kiev já a partir de janeiro",
+     "url": "https://www.rtp.pt/noticias/mundo/londres-promete-novos-misseis-a-kiev-ja-a-partir-de-janeiro_v1783983"
     },
     {
-     "t": "O regresso ao consenso cultural?",
-     "url": "https://observador.pt/opiniao/o-regresso-ao-consenso-cultural/"
+     "t": "ONU Mulheres pede casamento infantil em África tratado como crime e não união",
+     "url": "https://www.rtp.pt/noticias/mundo/onu-mulheres-pede-casamento-infantil-em-africa-tratado-como-crime-e-nao-uniao_n1783876"
     },
     {
-     "t": "O Mamdani de São João da Madeira",
-     "url": "https://observador.pt/opiniao/o-mamdani-de-sao-joao-da-madeira/"
+     "t": "Metsola candidata-se a terceiro mandato na presidência do Parlamento Europeu",
+     "url": "https://www.rtp.pt/noticias/mundo/metsola-candidata-se-a-terceiro-mandato-na-presidencia-do-parlamento-europeu_n1783873"
     }
    ]
   },
   "hotelaria": {
    "src": "Ambitur",
+   "url": "https://www.ambitur.pt/feed/",
    "itens": [
     {
      "t": "Estratégia Turismo 2035 será apresentada a 15 de dezembro, às 17h30, na Fundação Champalimaud",
