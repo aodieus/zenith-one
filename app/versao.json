@@ -1,61 +1,38 @@
 {
- "versao": "1.4.59",
+ "versao": "1.4.60",
  "ficheiro": "index.html",
- "sha256": "eb9ed7cdc9c20ea74a0e958f1f964ce36b2191f5802110d79a9859c8682fe529",
- "novidades": "Correções nas folhas, no «Hoje» e nas Definições, mais as novidades da 1.4.58.",
+ "sha256": "0b13a5a33ec92895fc1f4aee41416a2daf70bd94971ab62ac2cf2d531d1bc266",
+ "novidades": "Revisão sem duplicados e histórico de versões a abrir.",
  "itens": [
   {
-   "ic": "🛠",
-   "t": "Folhas corrigidas",
-   "d": "os números do «Hoje» já não ficam em colunas estreitas"
+   "ic": "🗓",
+   "t": "Revisão num só sítio",
+   "d": "Fica só em Eu, com «Semana» e «Finanças». Já não aparece repetida em Mais."
   },
   {
-   "ic": "🧹",
-   "t": "Sem «robô do GitHub»",
-   "d": "só «Atualizado às…»"
-  },
-  {
-   "ic": "⚙️",
-   "t": "Definições",
-   "d": "ao voltar a um tema, os quadrados aparecem"
-  },
-  {
-   "ic": "⚡",
-   "t": "Registo rápido",
-   "d": "escreve «café 1,20 ontem» no Início ou em Movimentos"
-  },
-  {
-   "ic": "🤖",
-   "t": "Categorias que aprendem",
-   "d": "corriges uma vez, a app lembra-se"
-  },
-  {
-   "ic": "☀️",
-   "t": "Resumo da manhã",
-   "d": "podes gastar, tarefas e humor no telemóvel"
-  },
-  {
-   "ic": "📊",
-   "t": "Relatórios arrumados",
-   "d": "cada relatório abre na sua folha; Revisão separada"
-  },
-  {
-   "ic": "📄",
-   "t": "O teu relatório no Perfil",
-   "d": "um quadrado como os outros"
-  },
-  {
-   "ic": "🖼",
-   "t": "Capa sem tremer",
-   "d": "o ajuste tem a forma exata da capa"
-  },
-  {
-   "ic": "✨",
-   "t": "Novidades ao abrir",
-   "d": "esta folha aparece sempre que a app se atualiza"
+   "ic": "📜",
+   "t": "Histórico de versões abre",
+   "d": "Dentro de Atualizações automáticas, o histórico volta a abrir."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.60",
+   "data": "2026-12-08",
+   "t": "Revisão sem duplicados e histórico de versões a abrir.",
+   "itens": [
+    {
+     "ic": "🗓",
+     "t": "Revisão num só sítio",
+     "d": "Fica só em Eu, com «Semana» e «Finanças». Já não aparece repetida em Mais."
+    },
+    {
+     "ic": "📜",
+     "t": "Histórico de versões abre",
+     "d": "Dentro de Atualizações automáticas, o histórico volta a abrir."
+    }
+   ]
+  },
   {
    "v": "1.4.59",
    "data": "08/12/2026",

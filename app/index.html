@@ -5,7 +5,7 @@
 <script>
 /* Zenith One — arranque com atualização automática (v1.4.49). Se houver uma versão mais nova guardada no telemóvel, entra nela; se falhar, volta à versão instalada. */
 (function(){try{
- var BV='1.4.59';
+ var BV='1.4.60';
  if(window.__zuInner){return;}
  window.__zuBase=BV;
  var ls=window.localStorage;if(!ls||!window.indexedDB)return;
@@ -471,7 +471,7 @@ footer{text-align:center;color:var(--muted);font-size:11px;line-height:1.4;paddi
 </section>
 <section class="tab" id="credito"></section>
 </main>
-<footer>Dados só neste dispositivo. Faz backups regularmente.<br>© 2026 Diego Pires Silva · Zenith One · v1.4.59<br><em>A vida muda. Atualiza.</em></footer>
+<footer>Dados só neste dispositivo. Faz backups regularmente.<br>© 2026 Diego Pires Silva · Zenith One · v1.4.60<br><em>A vida muda. Atualiza.</em></footer>
 
 <script>
 try{if(localStorage.getItem("sp_theme")==="dark")document.documentElement.dataset.theme="dark";}catch(e){}const LK='sistema_pessoal_lang';let LANG='pt';try{LANG=localStorage.getItem(LK)==='en'?'en':'pt';}catch(e){}
@@ -3928,7 +3928,7 @@ document.addEventListener('click',e=>{const p=e.target.closest&&e.target.closest
 
 // ================= 4) Voltar ao mesmo sítio =================
 const PK='sp_pos57';let POS={};try{POS=JSON.parse(localStorage.getItem(PK)||'{}')||{};}catch(e){POS={};}
-const MEMV='1.4.59';if(POS.v!==MEMV)POS={v:MEMV};POS.y=POS.y||{};POS.g=POS.g||{};POS.t=POS.t||{};POS.gt=POS.gt||{};
+const MEMV='1.4.60';if(POS.v!==MEMV)POS={v:MEMV};POS.y=POS.y||{};POS.g=POS.g||{};POS.t=POS.t||{};POS.gt=POS.gt||{};
 const fresh=t=>{let m=35;try{const q=localStorage.getItem('sp_memmin');if(q!==null)m=+q;}catch(e){}return m<0||(m>0&&!!t&&Date.now()-t<m*60000);};
 const savePos=()=>{try{localStorage.setItem(PK,JSON.stringify(POS));}catch(e){}};
 const grpOf=n=>{const g=GROUPS.find(g=>g[2].some(t=>t[0]===n));return g?g[0]:null;};
@@ -5664,6 +5664,7 @@ emprestimos:['Empréstimos','Loans',[
 ['Categorias que aprendem 🤖','Quando corriges a categoria no Registo rápido, a app cria/atualiza a regra dessa descrição. Ao abrir Movimentos, se as duas últimas vezes de uma mesma descrição tiveram a mesma categoria e não há regra, a app aprende sozinha e avisa («🤖 Aprendi: «Winter» → Bar e café»). As regras ficam em Definições → Dinheiro → Categorias automáticas, onde as podes mudar ou apagar.','Learning categories 🤖','Rules from your corrections.'],
 ['Resumo da manhã ☀️','Todos os dias à hora escolhida (padrão 9:00) recebes no telemóvel: podes gastar hoje, número de tarefas, receitas previstas para esse dia e «Como estás?». No dia em que deve entrar uma receita, o Início mostra «💶 Hoje deve entrar…» com «Ver». Definições → Início → «⚡ Registo rápido e avisos».','Morning summary ☀️','Daily notification.'],
 ['Novidades ao abrir ✨','Quando a app se atualiza sozinha, na primeira vez que abre a versão nova mostra «✨ Atualizada para…» com as novidades. A procura de versão nova faz-se 3 s depois de abrires.','What’s new ✨','Shown once per version.'],
+['Revisão num só sítio 🗓','A Revisão passou a estar só em Eu (já não aparece também em Mais). Dentro dela tens dois botões: «Semana» (a revisão semanal guiada) e «Finanças» (nota da saúde financeira, plano de ação, metas e projeção). Em Mais ficam Definições, Backup e Histórico.','Review in one place 🗓','Eu → Revisão.'],
 ['Frequência das atualizações ⬆️','Definições → Automação e GitHub → Atualizações automáticas → «Procurar versão nova»: sempre que abro, de 1 em 1 hora, 3 em 3, 6 em 6 (padrão), 12 em 12 ou uma vez por dia. «Procurar agora» continua a procurar na hora.','Update frequency ⬆️','Choose how often.'],
 ['Pessoas: filtro, arquivo e instituições','Em cima do cartão: «Com saldo» (por defeito: só quem te deve ou a quem deves), «Todas» e «🏦 Instituições» (bancos, empresas e Estado, ex.: Montepio — ficam à parte das pessoas). Na ficha: «Arquivar» esconde a pessoa (fica em «📦 Arquivadas» no fim do cartão; não apaga nada e volta sozinha se houver dívida nova) e «É uma instituição» muda-a de grupo.','People: filter, archive, institutions','With balance / All / Institutions. Archive hides a person; nothing is deleted.'],
  ['Lembrar por WhatsApp 💬','Em cada empréstimo que te devem há «💬 Lembrar»: abre uma mensagem simpática, já escrita (dia combinado, atraso ou sem data, com o que já foi devolvido), que podes mudar e enviar no WhatsApp, partilhar ou copiar. Com o telemóvel guardado na ficha, abre logo a conversa certa. No dia em que alguém te tem de pagar, tocar no aviso do telemóvel abre esta mensagem.','WhatsApp reminders 💬','A kind, ready-made message per loan; tapping the payment-day notification opens it.'],
@@ -7234,7 +7235,7 @@ window.ord92.open=open;window.ord92.close=close;
 
 // ---------- v1.4.26: sino, empréstimos, Zeni, gastos frequentes, páginas, atualizações ----------
 try{(function(){
-const T=(p,e)=>LANG==='en'?e:p;const $=id=>document.getElementById(id);const APPV='1.4.59';
+const T=(p,e)=>LANG==='en'?e:p;const $=id=>document.getElementById(id);const APPV='1.4.60';
 const st=document.createElement('style');st.textContent=`
 #bp77 .g93{margin:12px 2px 2px;font-size:13px;font-weight:700;letter-spacing:.02em}
 #bp77 .bi77.t1 b{color:#c0392b}html[data-theme="dark"] #bp77 .bi77.t1 b{color:#ff8a7a}
@@ -10037,7 +10038,7 @@ document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest
 try{const _wo=window.open;window.open=function(){ext();return _wo.apply(this,arguments);};}catch(e){}
 window.lockGrace119=()=>{const s=S();return{ext:(+s.grace||0)*60000,idle:(+s.idle||1)*60000};};
 // ===================== ATUALIZAÇÕES AUTOMÁTICAS =====================
-const BASE=window.__zuBase||'1.4.59',RUN=window.__zuRun||'1.4.59';const URLJ=()=>String((S().upUrl||'https://raw.githubusercontent.com/aodieus/zenith-one/main/app/')).replace(/\/?$/,'/');
+const BASE=window.__zuBase||'1.4.60',RUN=window.__zuRun||'1.4.60';const URLJ=()=>String((S().upUrl||'https://raw.githubusercontent.com/aodieus/zenith-one/main/app/')).replace(/\/?$/,'/');
 const cmpV=(a,b)=>{const A=String(a).split('.').map(n=>+n||0),B=String(b).split('.').map(n=>+n||0);for(let i=0;i<Math.max(A.length,B.length);i++){if((A[i]||0)!==(B[i]||0))return(A[i]||0)>(B[i]||0)?1:-1;}return 0;};
 const LS={g:k=>{try{return localStorage.getItem(k);}catch(e){return null;}},s:(k,v)=>{try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v);}catch(e){}}};
 function idb(fn){return new Promise((res,rej)=>{const rq=indexedDB.open('zu',1);rq.onupgradeneeded=()=>rq.result.createObjectStore('f');rq.onerror=()=>rej(rq.error);rq.onsuccess=()=>{try{fn(rq.result,res,rej);}catch(e){rej(e);}};});}
@@ -10077,7 +10078,7 @@ function drawSet(){const c=$('fn119u');if(!c)return;const sv=LS.g('zu_ver');cons
  let H=[];try{H=JSON.parse(LS.g('zu_hist')||'[]');}catch(e){}
  c.innerHTML=`<div style="border-left:2px solid var(--line,#e5eae4);margin:4px 0 8px 5px;padding-left:12px">${dot('#3fae74',T('A correr agora: ','Running now: ')+esc(RUN),RUN===BASE?T('a versão instalada no AppMint','the AppMint installed version'):T('versão descarregada do GitHub','downloaded from GitHub'))}${wait?dot('#c9a24a',T('À espera: ','Waiting: ')+esc(wait),T('entra quando abrires a app · ','loads next launch · ')+`<a href="#" data-zu127="go" style="color:#3fae74;font-weight:700">${T('Abrir já','Open now')}</a>`):''}${dot('#7f8d84',T('Instalada no AppMint: ','Installed in AppMint: ')+esc(BASE),T('a base de segurança, se algo falhar','the safety base if something fails'))}</div>
  <p class="hint" style="margin:2px 0 6px">${ago==null?T('Ainda não procurou.','Not checked yet.'):T('Última procura: há ','Last check: ')+(ago<60?ago+' min':Math.round(ago/60)+' h')+T(' · próxima: ',' · next: ')+nxt}</p>${LS.g('zu_bad')?`<p class="hint">⚠️ ${T('Versão ignorada por erro: ','Skipped (error): ')}${esc(LS.g('zu_bad'))}</p>`:''}
- ${H.length?`<details style="margin-top:6px"><summary><b>📜 ${T('Histórico de versões','Version history')}</b></summary>${H.slice(0,12).map(x=>`<div style="display:flex;gap:10px;padding:8px 0;border-top:1px solid var(--line,#e5eae4)"><span style="background:var(--soft,#eaf1eb);border-radius:8px;padding:2px 7px;font-weight:700;font-size:12px;height:fit-content">${esc(x.v)}</span><span>${esc(x.t||'')}<small style="display:block;color:var(--muted,#5c685e)">${esc(x.data||'')}${(x.itens||[]).length?' · '+x.itens.length+T(' novidades',' changes'):''}</small>${(x.itens||[]).length?`<small style="display:block;color:var(--muted,#5c685e)">${x.itens.map(i=>esc((i.ic||'')+' '+i.t)).join(' · ')}</small>`:''}</span></div>`).join('')}</details>`:''}`;}
+ ${H.length?`<details style="margin-top:6px"><summary><b>📜 ${T('Histórico de versões','Version history')}</b></summary>${H.slice(0,12).map(x=>`<div style="display:flex;gap:10px;padding:8px 0;border-top:1px solid var(--line,#e5eae4)"><span style="background:var(--soft,#eaf1eb);border-radius:8px;padding:2px 7px;font-weight:700;font-size:12px;height:fit-content">${esc(x.v)}</span><span>${esc(x.t||'')}<small style="display:block;color:var(--muted,#5c685e)">${esc(x.data||'')}${(x.itens||[]).length?' · '+x.itens.length+(x.itens.length===1?T(' novidade',' change'):T(' novidades',' changes')):''}</small>${(x.itens||[]).length?`<small style="display:block;color:var(--muted,#5c685e)">${x.itens.map(i=>esc((i.ic||'')+' '+i.t)).join(' · ')}</small>`:''}</span></div>`).join('')}</details>`:''}`;}
 document.addEventListener('click',e=>{if(e.target.closest&&e.target.closest('[data-zu127]')){e.preventDefault();try{save();}catch(_){}location.reload();}});
 // ===================== DEFINIÇÕES =====================
 function setUI(){const g=$('fn97');if(!g||$('fn119'))return;const s=S();const ck=(k,l)=>`<label class="ck"><input type="checkbox" data-s119="${k}"${s[k]?' checked':''}><span>${l}</span></label>`;
@@ -10727,7 +10728,7 @@ const CSS125=`body.a125 .fold70b,body.a125 .fold110b{display:none!important}
 #sh125 .bd2{flex:1;overflow:auto;padding:0 12px 10px;-webkit-overflow-scrolling:touch}#sh125 .bd2 > .in125.col53 > *{display:revert!important}#sh125 .bd2 > .in125{border:0!important;box-shadow:none!important;margin:0!important;background:var(--panel,#fff)!important;display:block!important}
 #sh125 .sft{flex:none;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 12px calc(10px + env(safe-area-inset-bottom));border-top:1px solid var(--line,#e5eae4)}#sh125 .sft button{width:auto;margin:0;padding:9px 12px;border-radius:12px;font-size:13px;background:var(--soft,#eaf1eb);color:var(--ink,#202820);border:0;max-width:40%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#sh125 .sft button:disabled{opacity:.3}#sh125 .sdt{display:flex;gap:5px}#sh125 .sdt i{width:6px;height:6px;border-radius:6px;background:var(--line,#cfd6cf)}#sh125 .sdt i.on{width:16px;background:var(--ink,#202820)}
 body.a125 details.d125>summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:13px 14px;margin:6px 0;border:1px solid var(--line,#e5eae4);border-radius:16px;background:var(--panel,#fff);font-weight:600;cursor:pointer}body.a125 details.d125>summary::-webkit-details-marker{display:none}body.a125 details.d125>summary::marker{content:''}body.a125 details.d125>summary:after{content:'›';font-size:20px;color:var(--muted,#5c685e);flex:none}
-body.a125 details.d125:not([open])>*:not(summary){display:none}
+body.a125 details.d125:not([open])>*:not(summary){display:none}#sh125 details.d125[open]>summary:after{transform:rotate(90deg)}#sh125 details.d125>summary:after{transition:transform .15s}
 .th123{display:grid!important;grid-template-columns:1fr 1fr;gap:8px!important}.th123 button{height:88px!important;flex:none!important}
 .cb125{position:absolute;right:10px;top:10px;z-index:2;width:auto;margin:0;padding:6px 11px;border-radius:999px;background:rgba(0,0,0,.45);color:#fff;border:0;font-size:12.5px}
 .cv123{position:relative;overflow:hidden;background-size:cover!important;background-position:center!important}.cv123 .mo{position:absolute;right:26px;top:16px;width:30px;height:30px;border-radius:50%;box-shadow:-8px 5px 0 0 #f3dc8e}.cv123 .su{position:absolute;right:26px;top:16px;width:34px;height:34px;border-radius:50%;background:radial-gradient(circle,#fff7c0,#f6c94a);box-shadow:0 0 30px #f6c94a}.cv123 .st{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;animation:tw125 3s infinite}@keyframes tw125{50%{opacity:.2}}
@@ -10801,7 +10802,7 @@ const moPf=new MutationObserver(()=>{clearTimeout(moPf.t);moPf.t=setTimeout(()=>
 setTimeout(()=>{const p=$('perfil');if(p)moPf.observe(p,{childList:true,subtree:true});},900);
 // ===================== DETALHES NOUTRAS PÁGINAS → folha =====================
 function detTiles(){if(!on())return;const sec=$(curTab);if(!sec||curTab==='perfil')return;const CL=[...sec.children].filter(c=>c.classList.contains('col53')&&c.classList.contains('card')&&!c.classList.contains('off92'));let G=sec.querySelector(':scope > .tg125.c53');if(CL.length){if(!G){G=document.createElement('div');G.className='tg125 c53';}if(G.nextElementSibling!==CL[0])CL[0].insertAdjacentElement('beforebegin',G);CL.forEach(c=>{c.classList.add('hd124');c.dataset.t125=1;});const tt=c=>((c.querySelector(':scope > h2')||{}).textContent||'').replace(/[▶▸▾▴]/g,'').trim();G._list=CL.map(c=>({t:tt(c),mode:'card',get:()=>c}));G._keys=CL.map((c,i)=>String(i));const HT=CL.map((c,i)=>tileBtn(String(i),tt(c),c)).join('');if(G._h!==HT){G._h=HT;G.innerHTML=HT;}}else if(G)G.remove();sec.querySelectorAll('details:not(.d125)').forEach(dt=>{if(dt.closest('form')||dt.closest('#sh125')||dt.querySelector('input,select,textarea'))return;dt.classList.add('d125');dt.open=false;});}
-document.addEventListener('click',e=>{const sm=e.target.closest&&e.target.closest('details.d125 > summary');if(!sm||!on())return;if(e.target.closest('button,a,input')&&e.target.closest('button,a,input')!==sm)return;e.preventDefault();const dt=sm.parentElement;open([{t:sm.textContent.replace(/[✕×]/g,'').trim(),mode:'kids',get:()=>dt}],0);},true);
+document.addEventListener('click',e=>{const sm=e.target.closest&&e.target.closest('details.d125 > summary');if(!sm||!on())return;if(sm.closest('#sh125'))return;if(e.target.closest('button,a,input')&&e.target.closest('button,a,input')!==sm)return;e.preventDefault();const dt=sm.parentElement;open([{t:sm.textContent.replace(/[✕×]/g,'').trim(),mode:'kids',get:()=>dt}],0);},true);
 // ===================== CAPA DO PERFIL =====================
 const COV={gold:['Dourado','linear-gradient(120deg,#0b1628,#1d4a4a 50%,#c9a24a)'],sky:['🌙 Céu animado (muda com a hora)',''],sea:['Mar de Setúbal','linear-gradient(120deg,#0d3b4f,#2aa3a3)'],sunset:['Pôr do sol','linear-gradient(120deg,#4a1d2e,#e0805a)'],arr:['Arrábida','linear-gradient(120deg,#13301f,#4f8a4f)'],photo:['📷 Foto minha','']};
 const S5=()=>{let s=d.set125;if(!s||typeof s!=='object')s=d.set125={cover:'gold'};return s;};
@@ -10873,7 +10874,7 @@ function dates(root){if(!S().dates||LANG==='en'||!root)return;const w=document.c
 const NO40='.cal,.calendar,table,.jp124,.mg126,.chips123,.tg125,.car,.px,.grid7,.days,.th123,.sts123,#subnav,nav,.st123,.qk124,.tl124,.dt,.ft,#sh125 .hd,.tools53,.mw124';
 function b40(root){if(!S().b40||!root)return;root.querySelectorAll('button').forEach(b=>{if(b.classList.contains('b40')||b.closest(NO40))return;const r=b.getBoundingClientRect();if(r.height>0&&r.height<32&&(b.textContent||'').trim().length<=22)b.classList.add('b40');});}
 // ===== 6. Juntar separadores =====
-const MG=()=>[{k:'cal',l:T('Calendário','Calendar'),t:[['calendario',T('Mês','Month')],['agenda',T('Agenda','Agenda')]]},{k:'bem',l:T('Bem-estar','Wellbeing'),t:[['energia',T('Energia','Energy')],['equilibrio',T('Check-ins','Check-ins')]]},{k:'rev',l:T('Revisão','Review'),t:[['semana',T('Semana','Week')],['revisao',T('Plano de ação','Action plan')]]}];
+const MG=()=>[{k:'cal',l:T('Calendário','Calendar'),t:[['calendario',T('Mês','Month')],['agenda',T('Agenda','Agenda')]]},{k:'bem',l:T('Bem-estar','Wellbeing'),t:[['energia',T('Energia','Energy')],['equilibrio',T('Check-ins','Check-ins')]]},{k:'rev',l:T('Revisão','Review'),t:[['semana',T('Semana','Week')],['revisao',T('Finanças','Finances')]]}];
 const lastOf=k=>{try{return localStorage.getItem('sp_mg126_'+k);}catch(e){return null;}};
 function mergeNav(){if(!S().merge)return;const nav=$('subnav');if(!nav)return;const B=[...nav.querySelectorAll('button[data-tab]')];
  MG().forEach(m=>{const ids=m.t.map(x=>x[0]);const inNav=B.filter(b=>ids.includes(b.dataset.tab)&&!(m.keep||[]).includes(b.dataset.tab));if(!inNav.length)return;const cur=ids.includes(curTab);const tgt=cur?curTab:(ids.includes(lastOf(m.k))&&B.some(b=>b.dataset.tab===lastOf(m.k))?lastOf(m.k):inNav[0].dataset.tab);const first=inNav[0];first.textContent=m.l;first.dataset.tab=tgt;first.classList.toggle('active',cur&&!(m.keep||[]).includes(curTab));inNav.slice(1).forEach(b=>b.remove());});
@@ -11049,6 +11050,9 @@ document.addEventListener('change',e=>{const el=e.target;if(!el||!el.dataset)ret
 const _t=tab;tab=function(name){const r=_t.apply(this,arguments);try{if(curTab==='inicio'){setTimeout(()=>{place();todayInc();},150);}if(curTab==='financas'){setTimeout(()=>{place();learn();},150);}if(curTab==='definicoes')setUI();}catch(e){console.error(e);}return r;};
 setTimeout(()=>{try{if(curTab==='inicio'){place();todayInc();}}catch(e){}},900);
 })();}catch(e){console.error(e);}
+
+// ===== 1.4.60: Revisão num só sítio (Eu) =====
+(function(){try{const eu=GROUPS.find(g=>g[0]==='eu'),ma=GROUPS.find(g=>g[0]==='mais');if(!eu||!ma)return;const i=ma[2].findIndex(t=>t[0]==='revisao');if(i<0)return;const it=ma[2].splice(i,1)[0];const j=eu[2].findIndex(t=>t[0]==='semana');eu[2].splice(j<0?eu[2].length:j+1,0,it);try{tab(curTab);}catch(_){}}catch(e){console.error(e);}})();
 
 </script>
 </body>
