@@ -1,66 +1,66 @@
 {
  "v": 1,
- "at": "2026-12-08T05:37:03.454Z",
+ "at": "2026-12-08T07:40:04.247Z",
  "fontes": {
   "combustiveis": {
    "ok": true,
-   "ms": 910
+   "ms": 1609
   },
   "previsao": {
    "ok": true,
-   "ms": 481
+   "ms": 709
   },
   "mercados": {
    "ok": true,
-   "ms": 350
+   "ms": 295
   },
   "cambios": {
    "ok": true,
-   "ms": 352
+   "ms": 392
   },
   "euribor": {
-   "ok": true,
-   "ms": 29524
+   "ok": false,
+   "erro": "This operation was aborted"
   },
   "inflacao": {
    "ok": true,
-   "ms": 722
+   "ms": 1193
   },
   "dormidas": {
    "ok": true,
-   "ms": 142
+   "ms": 230
   },
   "rss:portugal": {
    "ok": true,
-   "ms": 509
+   "ms": 401
   },
   "rss:economia": {
    "ok": true,
-   "ms": 598
+   "ms": 310
   },
   "rss:mundo": {
    "ok": true,
-   "ms": 8
+   "ms": 177
   },
   "rss:hotelaria": {
    "ok": true,
-   "ms": 540
+   "ms": 773
   },
   "emprego": {
    "ok": true,
-   "ms": 5413
+   "ms": 7291
   },
   "ipma": {
    "ok": true,
-   "ms": 716
+   "ms": 869
   },
   "renda": {
    "ok": true,
-   "ms": 1151
+   "ms": 1956
   },
   "eventos": {
    "ok": true,
-   "ms": 7377
+   "ms": 7107
   }
  },
  "combustiveis": {
@@ -148,32 +148,32 @@
    "n": "Euro Stoxx 50",
    "v": 6188.39,
    "d": -0.21,
-   "moeda": null,
+   "moeda": "EUR",
    "at": "2026-12-07T17:00:00.000Z"
   },
   {
    "s": "BZ=F",
    "n": "Brent",
-   "v": 89.67,
-   "d": -0.24,
+   "v": 89.56,
+   "d": -0.37,
    "moeda": "USD",
-   "at": "2026-12-08T05:23:03.000Z"
+   "at": "2026-12-08T07:30:01.000Z"
   },
   {
    "s": "GC=F",
    "n": "Ouro",
-   "v": 3796.7,
-   "d": 0.31,
+   "v": 3807.8,
+   "d": 0.61,
    "moeda": "USD",
-   "at": "2026-12-08T05:26:43.000Z"
+   "at": "2026-12-08T07:30:01.000Z"
   },
   {
    "s": "BTC-EUR",
    "n": "Bitcoin",
-   "v": 43451.76,
-   "d": 1.32,
+   "v": 43744.94,
+   "d": 0.33,
    "moeda": "EUR",
-   "at": "2026-12-08T05:36:38.000Z"
+   "at": "2026-12-08T07:40:00.000Z"
   }
  ],
  "cambios": [
@@ -208,18 +208,6 @@
    "v": 2.7874762,
    "d": 0.153,
    "at": "2026-11"
-  },
-  {
-   "m": "6",
-   "v": 3.032619,
-   "d": 0.058,
-   "at": "2026-11"
-  },
-  {
-   "m": "12",
-   "v": 3.3139048,
-   "d": 0.075,
-   "at": "2026-11"
   }
  ],
  "inflacao": {
@@ -237,6 +225,12 @@
    "src": "RTP Notícias / Geral / País",
    "url": "https://www.rtp.pt/noticias/rss/pais",
    "itens": [
+    {
+     "t": "\"Incidente de cibersegurança\". Ataque informático paralisa portal do Ministério da Justiça",
+     "url": "https://www.rtp.pt/noticias/pais/incidente-de-ciberseguranca-ataque-informatico-paralisa-portal-do-ministerio-da-justica_n1784029",
+     "txt": "A Polícia Judiciária está a investigar o ataque ao portal do órgão do Governo, levado a cabo por uma entidade que se identifica como Gothic Panda Entreprises.",
+     "at": "2026-12-08T07:26:26.000Z"
+    },
     {
      "t": "Entrevista RTP. Governo regional dos Açores prioriza apoio às famílias e recuperação do danos",
      "url": "https://www.rtp.pt/noticias/pais/entrevista-rtp-governo-regional-dos-acores-prioriza-apoio-as-familias-e-recuperacao-do-danos_n1783999",
@@ -260,12 +254,6 @@
      "url": "https://www.rtp.pt/noticias/pais/asterix-e-obelix-enfrentam-uma-nova-aventura-no-reino-da-nubia_n1783997",
      "txt": "Rui Unas e João Catarré são as novas vozes portuguesas dos heróis gauleses, numa história marcada por uma poção mágica que transforma os adultos em crianças.",
      "at": "2026-12-07T21:56:13.000Z"
-    },
-    {
-     "t": "Tradicional \"Madeiro de Penamacor\" já começou a ser preparado",
-     "url": "https://www.rtp.pt/noticias/pais/tradicional-madeiro-de-penamacor-ja-comecou-a-ser-preparado_v1783988",
-     "txt": "Como manda a tradição, os jovens da vila que completaram 20 anos já começaram a cortar e a recolher a lenha para alimentar aquele que já é considerado o maior Madeiro do país.",
-     "at": "2026-12-07T21:20:52.000Z"
     }
    ]
   },
@@ -310,34 +298,34 @@
    "url": "https://www.rtp.pt/noticias/rss/mundo",
    "itens": [
     {
-     "t": "Arábia Saudita afirma ter intercetado míssil dos rebeldes Huthis",
-     "url": "https://www.rtp.pt/noticias/mundo/arabia-saudita-afirma-ter-intercetado-missil-dos-rebeldes-huthis_n1783994",
-     "txt": "Um míssil disparado pelos Huthis do Iémen contra Riade foi hoje intercetado, informou a coligação liderada pela Arábia Saudita que combate os rebeldes pró-Irão.",
-     "at": "2026-12-07T22:19:27.000Z"
+     "t": "Congresso do MPLA com atenções centradas no candidato a Presidente de Angola",
+     "url": "https://www.rtp.pt/noticias/mundo/congresso-do-mpla-com-atencoes-centradas-no-candidato-a-presidente-de-angola_n1784026",
+     "txt": "O IX Congresso Ordinário do MPLA arranca, na quarta-feira com as atenções centradas no anúncio do nome do candidato do partido do poder em Angola a Presidente da República.",
+     "at": "2026-12-08T07:38:18.000Z"
     },
     {
-     "t": "Donald Trump dá sinais de perda de memória recente",
-     "url": "https://www.rtp.pt/noticias/mundo/donald-trump-da-sinais-de-perda-de-memoria-recente_v1783984",
-     "txt": "O presidente norte-americano fez um discurso a falar nas eleições intercalares como se fossem ocorrer no futuro, quando as eleições, na verdade, já ocorreram há mais de um mês.",
-     "at": "2026-12-07T21:12:47.000Z"
+     "t": "José Maria Neves inicia segundo mandato presidencial em Cabo Verde",
+     "url": "https://www.rtp.pt/noticias/mundo/jose-maria-neves-inicia-segundo-mandato-presidencial-em-cabo-verde_n1784025",
+     "txt": "José Maria Neves inicia hoje o segundo mandato como Presidente de Cabo Verde, com a tomada de posse marcada para as 10:00 (11:00 em Lisboa), perante a Assembleia Nacional, na cidade da Praia.",
+     "at": "2026-12-08T07:37:38.000Z"
     },
     {
-     "t": "Londres promete novos mísseis a Kiev já a partir de janeiro",
-     "url": "https://www.rtp.pt/noticias/mundo/londres-promete-novos-misseis-a-kiev-ja-a-partir-de-janeiro_v1783983",
-     "txt": "O Reino Unido anunciou a entrega a Kiev de um pacote de mísseis Storm Shadow já no próximo mês.",
-     "at": "2026-12-07T21:06:47.000Z"
+     "t": "Trump chama \"animal\" a menor acusado de matar um imigrante chinês e pede \"retaliações\"",
+     "url": "https://www.rtp.pt/noticias/mundo/trump-chama-animal-a-menor-acusado-de-matar-um-imigrante-chines-e-pede-retaliacoes_n1784021",
+     "txt": "O Presidente norte-americano, Donald Trump, classificou segunda-feira como \"animal\" um menor de 17 anos acusado de espancar até à morte um imigrante chinês no metro de Nova Iorque, pedindo \"retaliações\", independentemente de ser menor de idade.",
+     "at": "2026-12-08T07:37:05.000Z"
     },
     {
-     "t": "ONU Mulheres pede casamento infantil em África tratado como crime e não união",
-     "url": "https://www.rtp.pt/noticias/mundo/onu-mulheres-pede-casamento-infantil-em-africa-tratado-como-crime-e-nao-uniao_n1783876",
-     "txt": "A diretora-executiva adjunta da ONU Mulheres, defendeu hoje, em Maputo, que o casamento infantil em África deve ser encarado como um crime e não como uma união legítima, considerando a prática uma forma de violação dos direitos das raparigas.",
-     "at": "2026-12-07T10:52:46.000Z"
+     "t": "Donald Trump prevê mudança política em Cuba \"nos próximos dois anos\"",
+     "url": "https://www.rtp.pt/noticias/mundo/donald-trump-preve-mudanca-politica-em-cuba-nos-proximos-dois-anos_n1784014",
+     "txt": "O Presidente dos Estados Unidos, Donald Trump, afirmou esta segunda-feira que acredita que haverá uma mudança política em Cuba \"nos próximos dois anos\", antes do fim do seu mandato na Casa Branca.",
+     "at": "2026-12-08T07:36:41.000Z"
     },
     {
-     "t": "Metsola candidata-se a terceiro mandato na presidência do Parlamento Europeu",
-     "url": "https://www.rtp.pt/noticias/mundo/metsola-candidata-se-a-terceiro-mandato-na-presidencia-do-parlamento-europeu_n1783873",
-     "txt": "A presidente do Parlamento Europeu, Roberta Metsola, apresentou formalmente hoje a sua candidatura a um terceiro mandato à frente da instituição, procurando ser novamente escolhida pelo Partido Popular Europeu (PPE) como candidata.",
-     "at": "2026-12-07T10:52:11.000Z"
+     "t": "Violência no México é mais cruel 20 anos após o início da guerra contra o narcotráfico",
+     "url": "https://www.rtp.pt/noticias/mundo/violencia-no-mexico-e-mais-cruel-20-anos-apos-o-inicio-da-guerra-contra-o-narcotrafico_n1784012",
+     "txt": "A quatro dias de fazer 20 anos do início da guerra contra o narcotráfico no México, a violência mortal continua acima de 2006 e aumentaram as agressões não letais, especialmente contra mulheres e meninas, segundo a organização Data Cívica.",
+     "at": "2026-12-08T07:36:06.000Z"
     }
    ]
   },
