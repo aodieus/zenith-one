@@ -44,8 +44,11 @@ await job('cambios',async()=>{const a=new Date(Date.now()-10*864e5).toISOString(
 // ---- Euribor (BCE) ----
 await job('euribor',async()=>{for(const [m,k] of [['3','EURIBOR3MD_'],['6','EURIBOR6MD_'],['12','EURIBOR1YD_']]){const j=await get('https://data-api.ecb.europa.eu/service/data/FM/M.U2.EUR.RT.MM.'+k+'.HSTA?lastNObservations=2&format=jsondata');const o=Object.values(j.dataSets[0].series)[0].observations,ix=Object.keys(o).sort((a,b)=>a-b),tm=j.structure.dimensions.observation[0].values;out.euribor.push({m,v:o[ix.at(-1)][0],d:Math.round((o[ix.at(-1)][0]-o[ix[0]][0])*1000)/1000,at:tm.at(-1).id});}});
 // ---- inflação PT e dormidas (Eurostat) ----
-await job('inflacao',async()=>{const B='https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/';const C=['prc_hicp_manr?geo=PT&coicop=CP00','prc_hicp_manr?geo=PT&coicop=TOTAL','prc_hicp_minr?geo=PT&coicop18=TOTAL','prc_hicp_minr?geo=PT&coicop=TOTAL','prc_hicp_manr?geo=PT&coicop18=TOTAL'];let best=null;
- for(const c of C){try{const j=await get(B+c+'&lastTimePeriod=1&format=JSON&lang=EN');const at=Object.keys(j.dimension.time.category.index)[0],v=Object.values(j.value)[0];console.log('hicp',c,at,v);if(v!=null&&(!best||at>best.at))best={v,at,src:c.split('?')[0]};}catch(e){console.log('hicp falhou',c,e.message);}}
+await job('inflacao',async()=>{const B='https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/';let best=null;
+ // índice novo (COICOP 2018): taxa anual = índice do mês ÷ índice de há 12 meses
+ try{const j=await get(B+'prc_hicp_minr?geo=PT&coicop18=TOTAL&lastTimePeriod=13&format=JSON&lang=EN');const idx=j.dimension.time.category.index,tm=Object.keys(idx).sort();const a=j.value[idx[tm.at(-1)]],b=j.value[idx[tm[0]]];console.log('hicp minr',tm[0],b,tm.at(-1),a);if(a&&b&&tm.length>=13)best={v:Math.round((a/b-1)*1000)/10,at:tm.at(-1),src:'prc_hicp_minr'};}catch(e){console.log('hicp minr falhou',e.message);}
+ const C=['prc_hicp_manr?geo=PT&coicop=CP00'];
+ for(const c of C){try{const j=await get(B+c+'&lastTimePeriod=1&format=JSON&lang=EN');const at=Object.keys(j.dimension.time.category.index)[0],v=Object.values(j.value)[0];console.log('hicp',c,at,v);if(v!=null&&typeof v==='number'&&(!best||at>best.at))best={v,at,src:c.split('?')[0]};}catch(e){console.log('hicp falhou',c,e.message);}}
  if(!best)throw new Error('sem inflação');out.inflacao=best;});
 await job('dormidas',async()=>{const j=await get('https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/tour_occ_nim?geo=PT&unit=NR&c_resid=TOTAL&nace_r2=I551-I553&lastTimePeriod=13&format=JSON&lang=EN');const idx=j.dimension.time.category.index,tm=Object.keys(idx).sort();out.dormidas={v:j.value[idx[tm.at(-1)]],ano:j.value[idx[tm[0]]]||null,at:tm.at(-1)};});
 // ---- notícias (RSS) ----
