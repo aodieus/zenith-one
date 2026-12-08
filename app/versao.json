@@ -1,36 +1,58 @@
 {
- "versao": "1.4.70",
+ "versao": "1.4.71",
  "ficheiro": "index.html",
- "sha256": "c8f167c78a37c251962a7a50eece1589d21cb985abc5b9df528071ecf6bce9d8",
- "novidades": "Ligar o computador, widget com 4 modos, Definições arrumadas e Puff explicado.",
+ "sha256": "be6167fc155dfe3fcc9d0c6f11aa1c64edfe4455848463663c7db2d6c7a6f6be",
+ "novidades": "Sincronizar volta a aparecer, widget mais claro e manual em inglês completo.",
  "itens": [
   {
    "ic": "💻",
-   "t": "Ligar o computador",
-   "d": "Link + código de 6 números: abres no computador, escreves o código e os dados vêm."
+   "t": "Sincronizar e Ligar o computador voltam a aparecer",
+   "d": "Em Automação e GitHub (ficavam escondidos em alguns telemóveis)."
   },
   {
    "ic": "📲",
-   "t": "Widget com 4 modos",
-   "d": "Dia, Dinheiro, Hábitos e Puff, ou Automático. KWGT passou para «Avançado»."
+   "t": "Widget: texto do Automático e contagem",
+   "d": "«Automático (muda com a hora)» com explicação; «Widgets no ecrã» mostra o número."
   },
   {
-   "ic": "🗂",
-   "t": "Definições arrumadas",
-   "d": "Cada opção no tema certo, nomes claros e sem o tema «Outras»."
+   "ic": "🔤",
+   "t": "Maiúsculas certas nos temas",
+   "d": "As descrições dos temas começam com maiúscula."
   },
   {
-   "ic": "🐹",
-   "t": "Cartão do Puff explicado",
-   "d": "Diz porque está feliz ou preocupado, quantos pontos faltam e de onde vêm."
-  },
-  {
-   "ic": "⬆️",
-   "t": "Procura de versão ao voltar",
-   "d": "Com «sempre que abro», procura ao voltar à app (a partir de 2 minutos)."
+   "ic": "🇬🇧",
+   "t": "Manual «i» em inglês completo",
+   "d": "112 secções que estavam resumidas passaram a ter o texto completo em inglês."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.71",
+   "data": "08/12/2026",
+   "t": "Sincronizar volta a aparecer, widget mais claro e manual em inglês completo.",
+   "itens": [
+    {
+     "ic": "💻",
+     "t": "Sincronizar e Ligar o computador voltam a aparecer",
+     "d": "Em Automação e GitHub (ficavam escondidos em alguns telemóveis)."
+    },
+    {
+     "ic": "📲",
+     "t": "Widget: texto do Automático e contagem",
+     "d": "«Automático (muda com a hora)» com explicação; «Widgets no ecrã» mostra o número."
+    },
+    {
+     "ic": "🔤",
+     "t": "Maiúsculas certas nos temas",
+     "d": "As descrições dos temas começam com maiúscula."
+    },
+    {
+     "ic": "🇬🇧",
+     "t": "Manual «i» em inglês completo",
+     "d": "112 secções que estavam resumidas passaram a ter o texto completo em inglês."
+    }
+   ]
+  },
   {
    "v": "1.4.70",
    "data": "08/12/2026",
