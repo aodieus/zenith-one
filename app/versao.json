@@ -1,26 +1,28 @@
 {
- "versao": "1.4.73",
+ "versao": "1.4.74",
  "ficheiro": "index.html",
- "sha256": "f1f6c806c9993db4183285f7cd8c5e75b1db96dda9a315d16587ceda9ec93321",
- "novidades": "App web mais fácil, aparelhos ligados e widget mais limpo.",
+ "sha256": "ffe798ce6bd19e0c2a30d8871f88968302557018472f359338b79858af65b7d1",
+ "novidades": "Ligar o computador mais rápido.",
  "itens": [
   {
-   "ic": "🌐",
-   "t": "App web mais fácil",
-   "d": "Na primeira vez explica onde está o link do telemóvel e deixa colá-lo; a chave à mão fica em «Escrever a chave à mão»."
-  },
-  {
-   "ic": "💻",
-   "t": "Aparelhos ligados",
-   "d": "Mostra cada aparelho e há quanto tempo sincronizou."
-  },
-  {
-   "ic": "📲",
-   "t": "Widget mais limpo",
-   "d": "«🔄 Automático» sem texto cortado e letras do mesmo tamanho."
+   "ic": "⚡",
+   "t": "Ligar o computador mais rápido",
+   "d": "O pedido do código aparece logo ao abrir o link, mesmo com a app web já aberta."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.74",
+   "data": "08/12/2026",
+   "t": "Ligar o computador mais rápido.",
+   "itens": [
+    {
+     "ic": "⚡",
+     "t": "Ligar o computador mais rápido",
+     "d": "O pedido do código aparece logo ao abrir o link, mesmo com a app web já aberta."
+    }
+   ]
+  },
   {
    "v": "1.4.73",
    "data": "08/12/2026",
