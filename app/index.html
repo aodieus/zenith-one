@@ -5,7 +5,7 @@
 <script>
 /* Zenith One — arranque com atualização automática (v1.4.49). Se houver uma versão mais nova guardada no telemóvel, entra nela; se falhar, volta à versão instalada. */
 (function(){try{
- var BV='1.4.77';
+ var BV='1.4.78';
  if(window.__zuInner){return;}
  window.__zuBase=BV;
  var ls=window.localStorage;if(!ls||!window.indexedDB)return;
@@ -471,7 +471,7 @@ footer{text-align:center;color:var(--muted);font-size:11px;line-height:1.4;paddi
 </section>
 <section class="tab" id="credito"></section>
 </main>
-<footer>Dados só neste dispositivo. Faz backups regularmente.<br>© 2026 Diego Pires Silva · Zenith One · v1.4.77<br><em>A vida muda. Atualiza.</em></footer>
+<footer>Dados só neste dispositivo. Faz backups regularmente.<br>© 2026 Diego Pires Silva · Zenith One · v1.4.78<br><em>A vida muda. Atualiza.</em></footer>
 
 <script>
 try{if(localStorage.getItem("sp_theme")==="dark")document.documentElement.dataset.theme="dark";}catch(e){}const LK='sistema_pessoal_lang';let LANG='pt';try{LANG=localStorage.getItem(LK)==='en'?'en':'pt';}catch(e){}
@@ -3928,7 +3928,7 @@ document.addEventListener('click',e=>{const p=e.target.closest&&e.target.closest
 
 // ================= 4) Voltar ao mesmo sítio =================
 const PK='sp_pos57';let POS={};try{POS=JSON.parse(localStorage.getItem(PK)||'{}')||{};}catch(e){POS={};}
-const MEMV='1.4.77';if(POS.v!==MEMV)POS={v:MEMV};POS.y=POS.y||{};POS.g=POS.g||{};POS.t=POS.t||{};POS.gt=POS.gt||{};
+const MEMV='1.4.78';if(POS.v!==MEMV)POS={v:MEMV};POS.y=POS.y||{};POS.g=POS.g||{};POS.t=POS.t||{};POS.gt=POS.gt||{};
 const fresh=t=>{let m=35;try{const q=localStorage.getItem('sp_memmin');if(q!==null)m=+q;}catch(e){}return m<0||(m>0&&!!t&&Date.now()-t<m*60000);};
 const savePos=()=>{try{localStorage.setItem(PK,JSON.stringify(POS));}catch(e){}};
 const grpOf=n=>{const g=GROUPS.find(g=>g[2].some(t=>t[0]===n));return g?g[0]:null;};
@@ -7246,7 +7246,7 @@ window.ord92.open=open;window.ord92.close=close;
 
 // ---------- v1.4.26: sino, empréstimos, Zeni, gastos frequentes, páginas, atualizações ----------
 try{(function(){
-const T=(p,e)=>LANG==='en'?e:p;const $=id=>document.getElementById(id);const APPV='1.4.77';
+const T=(p,e)=>LANG==='en'?e:p;const $=id=>document.getElementById(id);const APPV='1.4.78';
 const st=document.createElement('style');st.textContent=`
 #bp77 .g93{margin:12px 2px 2px;font-size:13px;font-weight:700;letter-spacing:.02em}
 #bp77 .bi77.t1 b{color:#c0392b}html[data-theme="dark"] #bp77 .bi77.t1 b{color:#ff8a7a}
@@ -9591,7 +9591,7 @@ const CSS=`#perfil .cv115{background:linear-gradient(135deg,#1b3b2b,#2f7a52);col
 #lt115{border-left:4px solid #c9a24a}`;
 try{const st=document.createElement('style');st.textContent=CSS;document.head.appendChild(st);}catch(e){}
 const nm=()=>{const s=S();return s.name||(window.S100?window.S100().sig:'')||((d.profile||{}).name||'');};
-function page(){const sec=$('perfil');if(!sec)return;const s=S(),X=xp(),st=streak();const n=nm();const ini=String(n||'?').trim().split(/\s+/).filter(Boolean);const I=(ini[0]||'?')[0]+((ini.length>1?ini[ini.length-1]:'')[0]||'');
+function page(){const sec=$('perfil');if(!sec)return;const s=S(),X=(window.xp115||xp)(),st=streak();const n=nm();const ini=String(n||'?').trim().split(/\s+/).filter(Boolean);const I=(ini[0]||'?')[0]+((ini.length>1?ini[ini.length-1]:'')[0]||'');
  let h=`<div class="card"><div class="cv115"><label class="ph" title="${T('Mudar foto','Change photo')}">${s.photo?`<img src=${JSON.stringify(String(s.photo))} alt="">`:esc(I.toUpperCase())}<input type="file" accept="image/*" id="pp115" hidden></label><div style="flex:1;min-width:0"><h2>${esc(n||T('O teu nome','Your name'))}</h2><div class="q">«${esc(s.phrase)}»</div><span class="pill115">🔥 ${st} ${T('dias bons seguidos','good days in a row')}</span><span class="pill115">⭐ ${T('Nível','Level')} ${X.lv} · ${X.p}%</span></div></div>
  <div style="display:flex;gap:6px;margin-top:8px"><button type="button" class="small secondary" data-e115="cover" style="width:auto;margin:0">✏️ ${T('Nome e frase','Name and quote')}</button>${s.photo?`<button type="button" class="small secondary" data-e115="nophoto" style="width:auto;margin:0">${T('Tirar foto','Remove photo')}</button>`:''}</div>
  <p class="hint" style="margin:6px 0 0">${T('Dia bom = gasto variável dentro do limite e pelo menos um hábito feito. O nível sobe com tarefas, hábitos, foco, dias bons e vezes que resististe.','Good day = within limit + one habit done.')}</p></div>`;
@@ -10009,7 +10009,7 @@ function enhance(){const el=$('helloCard'),s=S();if(!el)return;if(!s.hello){el.c
  let sky=el.querySelector(':scope > .sky119');if(!sky){sky=document.createElement('div');sky.className='sky119';el.insertBefore(sky,el.firstChild);}sky.innerHTML=s.anim?sc.sky:'';
  const hi=el.querySelector(':scope > .hi');if(!hi||el.querySelector('.pf119'))return;
  let st=0,X={lv:1,p:0};try{st=window.streak115?window.streak115():0;X=window.xp115?window.xp115():X;}catch(e){}let ct='';try{const a=window.S113&&window.S113().act;if(a&&window.stats113){const q=window.stats113();if(q)ct=`<span>🛡 ${T('Contenção','Containment')} ${q.n}/${q.N}</span>`;}}catch(e){}
- const wrap=document.createElement('div');wrap.className='pf119x';wrap.innerHTML=`<div class="pf119">${avatar()}<div style="flex:1;min-width:0"><div class="hi" style="margin:0">${hi.innerHTML}</div><div class="q">«${esc(P115().phrase||'')}»</div></div></div>${s.chips?`<div class="ch119"><span>🔥 ${st} ${st===1?T('dia bom','good day'):T('dias bons','good days')}</span><span>⭐ ${T('Nível','Level')} ${X.lv}</span>${ct}</div><div class="lv119"><i style="width:${X.p}%"></i></div><small style="display:block;margin-top:3px">${X.p}% ${T('até ao nível ','to level ')}${X.lv+1} · ${T('+10 se hoje fechares bem','+10 if today ends well')}</small>`:''}`;
+ const wrap=document.createElement('div');wrap.className='pf119x';wrap.innerHTML=`<div class="pf119">${avatar()}<div style="flex:1;min-width:0"><div class="hi" style="margin:0">${hi.innerHTML}</div><div class="q">«${esc(P115().phrase||'')}»</div></div></div>${s.chips?`<div class="ch119"><span>🔥 ${st} ${st===1?T('dia bom','good day'):T('dias bons','good days')}</span><span>⭐ ${T('Nível','Level')} ${X.lv}</span>${ct}</div><div class="lv119"><i style="width:${X.p}%"></i></div><small style="display:block;margin-top:3px">${T('faltam ','')}${X.left!=null?X.left:(100-X.p)} ${T('pontos para o nível ','points to level ')}${X.lv+1} · ${T('cada hábito +10','each habit +10')}</small>`:''}`;
  hi.replaceWith(wrap);const b=el.querySelector('#pfOpen');if(b)b.textContent=T('Perfil','Profile');}
 const _rh=renderHello;renderHello=function(){const r=_rh.apply(this,arguments);try{enhance();}catch(e){console.error(e);}return r;};
 try{renderHello(true);}catch(e){}setInterval(()=>{try{if(curTab==='inicio')renderHello(true);}catch(e){}},300000);
@@ -10049,7 +10049,7 @@ document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest
 try{const _wo=window.open;window.open=function(){ext();return _wo.apply(this,arguments);};}catch(e){}
 window.lockGrace119=()=>{const s=S();return{ext:(+s.grace||0)*60000,idle:(+s.idle||1)*60000};};
 // ===================== ATUALIZAÇÕES AUTOMÁTICAS =====================
-const BASE=window.__zuBase||'1.4.77',RUN=window.__zuRun||'1.4.77';const URLJ=()=>String((S().upUrl||'https://raw.githubusercontent.com/aodieus/zenith-one/main/app/')).replace(/\/?$/,'/');
+const BASE=window.__zuBase||'1.4.78',RUN=window.__zuRun||'1.4.78';const URLJ=()=>String((S().upUrl||'https://raw.githubusercontent.com/aodieus/zenith-one/main/app/')).replace(/\/?$/,'/');
 const cmpV=(a,b)=>{const A=String(a).split('.').map(n=>+n||0),B=String(b).split('.').map(n=>+n||0);for(let i=0;i<Math.max(A.length,B.length);i++){if((A[i]||0)!==(B[i]||0))return(A[i]||0)>(B[i]||0)?1:-1;}return 0;};
 const LS={g:k=>{try{return localStorage.getItem(k);}catch(e){return null;}},s:(k,v)=>{try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v);}catch(e){}}};
 function idb(fn){return new Promise((res,rej)=>{const rq=indexedDB.open('zu',1);rq.onupgradeneeded=()=>rq.result.createObjectStore('f');rq.onerror=()=>rej(rq.error);rq.onsuccess=()=>{try{fn(rq.result,res,rej);}catch(e){rej(e);}};});}
@@ -11375,18 +11375,19 @@ function merge(L,R,BASE){if(!R||typeof R!=='object')return {M:L,n:0};const fresh
   if(k==='set133'||k==='set122'){M[k]=Object.assign({},b,a);if(k==='set133')M[k].devs=Object.assign({},(b&&b.devs)||{},(a&&a.devs)||{});return;}
   if(a&&b&&typeof a==='object'&&typeof b==='object'){const ra=RICH(a),rb=RICH(b);if(!BASE){M[k]=SIZE(R)>SIZE(L)?(rb>=ra*0.5?b:a):(ra>=rb*0.5?a:b);return;}if(newer&&rb<ra*0.5){M[k]=a;return;}if(!newer&&ra<rb*0.5){M[k]=b;return;}M[k]=newer?b:a;return;}
   if(!BASE){M[k]=SIZE(R)>SIZE(L)?b:a;return;}M[k]=newer?b:a;});
+ keys.forEach(k=>{if(k==='set122'||k==='set133'||k==='updatedAt'||k==='version')return;const a=L[k],b=R[k];if(a===undefined||b===undefined||Array.isArray(a)||Array.isArray(b))return;const o=M[k]===a?b:a;if(M[k]&&o&&typeof M[k]==='object'&&typeof o==='object'){const x=fill139(M[k],o,0);if(x.n){M[k]=x.v;n+=x.n;}}else if(EMP139(M[k])&&!EMP139(o)){M[k]=o;n++;}});
  if(Array.isArray(M.log)&&M.log.length>400)M.log=M.log.slice(-400);M.updatedAt=newer?R.updatedAt:L.updatedAt;return {M,n};}
 window.merge133=merge;
 // ---------- sincronizar ----------
 const PATH='sync/zenith.json.enc';let BUSY=false;
 async function sync(manual){const s=S();if(BUSY)return;if(!s.sync&&!manual)return;const g=G122();if(!g.ghRepo||!g.ghTok||!PW()){if(manual)msg(T('Falta ligar o GitHub privado (repositório, chave e palavra-passe do backup).','Connect the private GitHub first.'),0);return;}
- if(!window.crypt122){if(manual)msg('crypto',0);return;}BUSY=true;msg(T('A sincronizar…','Syncing…'),2);
+ if(!window.crypt122){if(manual)msg('crypto',0);return;}BUSY=true;if(manual)msg(T('A sincronizar…','Syncing…'),2);else MSG='⏳ '+T('A sincronizar…','Syncing…');
  try{const f=await gh(PATH);let R=null;if(f&&f.content){try{R=JSON.parse(await window.crypt122.decrypt(b64d(f.content),PW()));}catch(e){throw new Error(T('palavra-passe diferente da do outro aparelho','password differs from the other device'));}}
   const before=JSON.stringify(d);let BASE=null;try{BASE=JSON.parse(localStorage.getItem('sy133base')||'null');}catch(_){}const {M,n}=merge(JSON.parse(before),R,R?BASE:null);const changed=JSON.stringify(M)!==before;
   if(changed){Object.keys(d).forEach(k=>{if(!(k in M))delete d[k];});Object.assign(d,M);}
   S().last=new Date().toISOString();S().lastDev=s.dev;S().devs=Object.assign({},(R&&R.set133&&R.set133.devs)||{},S().devs||{});S().devs[s.dev||'tel']=S().last;save();
   const enc=await window.crypt122.encrypt(JSON.stringify(d),PW());let sha=f&&f.sha;await gh(PATH,{method:'PUT',body:{message:'sync '+s.dev+' '+new Date().toISOString().slice(0,16),content:b64e(enc),sha}});
-  msg((changed?T('Sincronizado: ','Synced: ')+(n||1)+T(' alteração(ões) trazidas do outro aparelho.',' change(s) from the other device.'):T('Sincronizado. Já estava tudo igual.','Synced. Already up to date.')),1);
+  {const tx=(changed?T('Sincronizado: ','Synced: ')+(n||1)+T(' alteração(ões) trazidas do outro aparelho.',' change(s) from the other device.'):T('Sincronizado. Já estava tudo igual.','Synced. Already up to date.'));if(manual||changed)msg(tx,1);else{MSG='✅ '+tx;const e=$('sym133');if(e)e.textContent=MSG;}}
   try{const B={};Object.keys(d).forEach(k=>{const v=d[k];if(Array.isArray(v)&&v.some(x=>x&&typeof x==='object'))B[k]=v.map(KEYF);});localStorage.setItem('sy133base',JSON.stringify(B));}catch(_){}
   if(changed){try{tab(curTab);}catch(_){}}if(broken139())setTimeout(()=>fix139(false),800);}
  catch(e){msg(T('Não consegui sincronizar: ','Sync failed: ')+(e.message||e),0);}BUSY=false;drawSet();}
@@ -11428,7 +11429,7 @@ async function fix139(manual){if(RUN139)return;if(!manual&&!broken139())return;R
   RUN139=false;if(S().sync)setTimeout(()=>sync(false),1500);return;}
  catch(e){if(manual)msg(T('Não consegui recuperar: ','Recovery failed: ')+(e.message||e),0);}RUN139=false;}
 window.fix139=fix139;
-setTimeout(()=>{fix139(false);},9000);
+
 
 let MSG='';function msg(m,ok){MSG=(ok===1?'✅ ':ok===2?'⏳ ':'⚠️ ')+m;try{toast(m);}catch(_){}const e=$('sym133');if(e)e.textContent=MSG;}
 // ---------- widget (KWGT) ----------
@@ -11495,7 +11496,7 @@ window.addEventListener('pagehide',()=>{if(document.visibilityState==='visible')
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&window.__rl133){window.__rl133=0;setTimeout(()=>{const ls=$('lockScreen');if(ls&&!ls.hidden)return;unl();location.reload();},400);}});
 // ---------- arranque ----------
 setTimeout(()=>{try{deep();}catch(_){}},600);
-setTimeout(()=>{try{let r=0;try{r=sessionStorage.getItem('sy133r');sessionStorage.removeItem('sy133r');}catch(_){}if(r){msg(T('Sincronizado ✔','Synced ✔'),1);}else if(S().sync&&S().auto)sync(false);webFirst();wgPush(false);}catch(e){console.error(e);}},5000);
+setTimeout(()=>{try{let r=0;try{r=sessionStorage.getItem('sy133r');sessionStorage.removeItem('sy133r');}catch(_){}if(r){msg(T('Sincronizado ✔','Synced ✔'),1);}else if(S().sync&&S().auto)sync(false).then(()=>fix139(false));else fix139(false);webFirst();wgPush(false);}catch(e){console.error(e);}},1200);
 let lastHide=0;document.addEventListener('visibilitychange',()=>{if(document.visibilityState!=='hidden')return;if(Date.now()-lastHide<60000)return;lastHide=Date.now();try{if(S().sync&&S().auto)sync(false);wgPush(false);}catch(_){}});
 setInterval(()=>{try{wgPush(false);}catch(_){}},15*60000);
 })();}catch(e){console.error(e);}
@@ -11689,6 +11690,26 @@ function fix(){document.querySelectorAll('#subnav button,#an124 button,.mg126 bu
 const _t=tab;tab=function(){const r=_t.apply(this,arguments);try{fix();setTimeout(fix,300);setTimeout(fix,900);}catch(_){}return r;};
 let FT=0;new MutationObserver(()=>{if(FT)return;FT=setTimeout(()=>{FT=0;try{fix();}catch(_){}},200);}).observe(document.body,{childList:true,subtree:true});
 setTimeout(fix,1200);
+})();}catch(e){console.error(e);}
+
+// ===== v1.4.78: tema do sistema + nível único =====
+try{(function(){
+const T=(p,e)=>LANG==='en'?e:p;const $=id=>document.getElementById(id);
+const WEB=/github\.io$/.test(location.hostname);
+// ---- tema: seguir o sistema ----
+const LSg=k=>{try{return localStorage.getItem(k);}catch(_){return null;}},LSs=(k,v)=>{try{if(v==null)localStorage.removeItem(k);else localStorage.setItem(k,v);}catch(_){}};
+const mq=window.matchMedia?matchMedia('(prefers-color-scheme: dark)'):null;
+const sysOn=()=>{const v=LSg('sp_thsys139');return v==null?WEB:v==='1';};
+function applySys(){if(!sysOn()||!mq)return;const want=mq.matches?'dark':'light';const cur=document.documentElement.dataset.theme==='dark'?'dark':'light';if(want!==cur){const b=$('themeBtn');if(b){b.dataset.sys139='1';b.click();delete b.dataset.sys139;}}}
+if(mq){try{mq.addEventListener('change',applySys);}catch(_){try{mq.addListener(applySys);}catch(__){}}}
+// carregar no botão do tema = escolha manual (desliga «seguir o sistema»)
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('#themeBtn');if(!b||b.dataset.sys139)return;if(sysOn()){LSs('sp_thsys139','0');drawRow();}},true);
+function drawRow(){const h=$('setHide');if(!h)return;let r=$('thsys139');if(!r){r=document.createElement('label');r.id='thsys139';r.className='ck';r.style.cssText='display:flex;gap:10px;align-items:center;margin-top:10px';h.insertAdjacentElement('afterend',r);}
+ r.innerHTML=`<input type="checkbox" ${sysOn()?'checked':''}><span>🌗 ${T('Seguir o tema do sistema','Follow system theme')}<br><small class="hint">${T('Claro ou escuro conforme o telemóvel/computador. Ao tocar no ☀️/🌙 passa a ser escolha tua.','Light or dark like your device. Tapping ☀️/🌙 makes it your choice.')}</small></span>`;
+ r.querySelector('input').onchange=ev=>{LSs('sp_thsys139',ev.target.checked?'1':'0');applySys();};}
+drawRow();setTimeout(applySys,50);setTimeout(drawRow,1500);
+// ---- nível único (o do Puff) ----
+if(window.lvl129){window.xp115=()=>{const L=window.lvl129();return{X:L.xp,lv:L.lv,p:Math.round(L.cur/L.need*100),left:L.need-L.cur};};}
 })();}catch(e){console.error(e);}
 
 </script>

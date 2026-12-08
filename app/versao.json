@@ -1,21 +1,58 @@
 {
- "versao": "1.4.77",
+ "versao": "1.4.78",
  "ficheiro": "index.html",
- "sha256": "44f7d112e68b66f7e79614f07ad2c0e66c8a651c575e1ec8bed5b1011d70cd31",
- "novidades": "Recuperação automática do perfil e das definições",
+ "sha256": "f393ec6d64ca760293d3c0e7480a5b7db96f938c67864d652b40baa2ee3117ed",
+ "novidades": "Sincronização imediata e silenciosa · foto completa-se · um só nível · tema do sistema",
  "itens": [
   {
-   "ic": "🩹",
-   "t": "Recuperação automática do perfil",
-   "d": "Se o nome e a foto desaparecerem, a app procura sozinha a última cópia boa (local, sincronização ou backup) e devolve só o perfil e as definições. Os registos não são tocados e podes desfazer."
+   "ic": "⚡",
+   "t": "Sincronização logo ao abrir, sem avisos",
+   "d": "Começa ao fim de 1 segundo e só mostra mensagem quando traz alterações ou dá erro."
   },
   {
-   "ic": "🔄",
-   "t": "Botão «Recuperar perfil e definições»",
-   "d": "Em Definições → Sincronizar entre aparelhos, para correr a recuperação à mão."
+   "ic": "🖼️",
+   "t": "Foto e campos vazios completam-se",
+   "d": "Se um aparelho tem a foto (ou outro campo) e o outro está vazio, a sincronização preenche o vazio."
+  },
+  {
+   "ic": "⭐",
+   "t": "Um só nível",
+   "d": "O nível do perfil e o do Puff passam a ser o mesmo (pontos dos últimos 30 dias, explicados no cartão do Puff)."
+  },
+  {
+   "ic": "🌗",
+   "t": "Tema do sistema",
+   "d": "Na web segue o claro/escuro do aparelho. Definições → Aparência: «Seguir o tema do sistema» (também no telemóvel)."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.78",
+   "data": "08/12/2026",
+   "t": "Sincronização imediata, um só nível, tema do sistema.",
+   "itens": [
+    {
+     "ic": "⚡",
+     "t": "Sincronização logo ao abrir, sem avisos",
+     "d": "Começa ao fim de 1 segundo e só mostra mensagem quando traz alterações ou dá erro."
+    },
+    {
+     "ic": "🖼️",
+     "t": "Foto e campos vazios completam-se",
+     "d": "Se um aparelho tem a foto (ou outro campo) e o outro está vazio, a sincronização preenche o vazio."
+    },
+    {
+     "ic": "⭐",
+     "t": "Um só nível",
+     "d": "O nível do perfil e o do Puff passam a ser o mesmo (pontos dos últimos 30 dias, explicados no cartão do Puff)."
+    },
+    {
+     "ic": "🌗",
+     "t": "Tema do sistema",
+     "d": "Na web segue o claro/escuro do aparelho. Definições → Aparência: «Seguir o tema do sistema» (também no telemóvel)."
+    }
+   ]
+  },
   {
    "v": "1.4.77",
    "data": "08/12/2026",
