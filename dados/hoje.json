@@ -1,0 +1,330 @@
+{
+ "v": 1,
+ "at": "2026-12-08T02:07:52.343Z",
+ "fontes": {
+  "combustiveis": {
+   "ok": true,
+   "ms": 912
+  },
+  "previsao": {
+   "ok": true,
+   "ms": 395
+  },
+  "mercados": {
+   "ok": true,
+   "ms": 354
+  },
+  "cambios": {
+   "ok": true,
+   "ms": 373
+  },
+  "euribor": {
+   "ok": true,
+   "ms": 28806
+  },
+  "inflacao": {
+   "ok": true,
+   "ms": 409
+  },
+  "dormidas": {
+   "ok": true,
+   "ms": 331
+  },
+  "rss:portugal": {
+   "ok": true,
+   "ms": 61
+  },
+  "rss:economia": {
+   "ok": true,
+   "ms": 393
+  },
+  "rss:mundo": {
+   "ok": true,
+   "ms": 338
+  },
+  "rss:hotelaria": {
+   "ok": true,
+   "ms": 588
+  }
+ },
+ "combustiveis": {
+  "concelho": "Setúbal",
+  "postos": 89,
+  "fonte": "DGEG",
+  "gasoleo": {
+   "media": 2.05,
+   "min": 1.989,
+   "max": 2.074,
+   "n": 20,
+   "baratos": [
+    {
+     "nome": "AUCHAN Setúbal (Alegro)",
+     "marca": "AUCHAN",
+     "local": "Setúbal",
+     "preco": 1.989,
+     "at": "2026-12-07 09:45"
+    },
+    {
+     "nome": "AUCHAN Setúbal - (EN 10)",
+     "marca": "AUCHAN",
+     "local": "Setúbal",
+     "preco": 1.989,
+     "at": "2026-12-07 09:45"
+    },
+    {
+     "nome": "Intermarché Setúbal",
+     "marca": "INTERMARCHÉ",
+     "local": "Setúbal - Alto da Guerra - Poço Mouro",
+     "preco": 1.999,
+     "at": "2026-12-07 11:10"
+    }
+   ]
+  },
+  "gasolina": {
+   "media": 1.896,
+   "min": 1.819,
+   "max": 1.924,
+   "n": 22,
+   "baratos": [
+    {
+     "nome": "AUCHAN Setúbal - (EN 10)",
+     "marca": "AUCHAN",
+     "local": "Setúbal",
+     "preco": 1.819,
+     "at": "2026-12-07 09:45"
+    },
+    {
+     "nome": "AUCHAN Setúbal (Alegro)",
+     "marca": "AUCHAN",
+     "local": "Setúbal",
+     "preco": 1.819,
+     "at": "2026-12-07 09:45"
+    },
+    {
+     "nome": "Intermarché Setúbal",
+     "marca": "INTERMARCHÉ",
+     "local": "Setúbal - Alto da Guerra - Poço Mouro",
+     "preco": 1.829,
+     "at": "2026-12-07 11:10"
+    }
+   ]
+  }
+ },
+ "mercados": [
+  {
+   "s": "PSI20.LS",
+   "n": "PSI",
+   "v": 9688.43,
+   "d": 0.44,
+   "moeda": "EUR",
+   "at": "2026-12-07T17:05:02.000Z"
+  },
+  {
+   "s": "^GSPC",
+   "n": "S&P 500",
+   "v": 7222.54,
+   "d": -1.02,
+   "moeda": "USD",
+   "at": "2026-12-07T21:37:39.000Z"
+  },
+  {
+   "s": "^STOXX50E",
+   "n": "Euro Stoxx 50",
+   "v": 6188.39,
+   "d": -0.52,
+   "moeda": null,
+   "at": "2026-12-07T17:00:00.000Z"
+  },
+  {
+   "s": "BZ=F",
+   "n": "Brent",
+   "v": 89.53,
+   "d": -0.4,
+   "moeda": "USD",
+   "at": "2026-12-08T01:57:29.000Z"
+  },
+  {
+   "s": "GC=F",
+   "n": "Ouro",
+   "v": 3805.8,
+   "d": 0.55,
+   "moeda": "USD",
+   "at": "2026-12-08T01:57:50.000Z"
+  },
+  {
+   "s": "BTC-EUR",
+   "n": "Bitcoin",
+   "v": 43184.56,
+   "d": 0.7,
+   "moeda": "EUR",
+   "at": "2026-12-08T02:07:24.000Z"
+  }
+ ],
+ "cambios": [
+  {
+   "c": "BRL",
+   "v": 6.1798,
+   "d": 0.31,
+   "at": "2026-12-07"
+  },
+  {
+   "c": "CHF",
+   "v": 0.9259,
+   "d": 0.39,
+   "at": "2026-12-07"
+  },
+  {
+   "c": "GBP",
+   "v": 0.8367,
+   "d": 0.31,
+   "at": "2026-12-07"
+  },
+  {
+   "c": "USD",
+   "v": 1.0865,
+   "d": 0.59,
+   "at": "2026-12-07"
+  }
+ ],
+ "euribor": [
+  {
+   "m": "3",
+   "v": 2.7874762,
+   "d": 0.153,
+   "at": "2026-11"
+  },
+  {
+   "m": "6",
+   "v": 3.032619,
+   "d": 0.058,
+   "at": "2026-11"
+  },
+  {
+   "m": "12",
+   "v": 3.3139048,
+   "d": 0.075,
+   "at": "2026-11"
+  }
+ ],
+ "inflacao": {
+  "v": 2.4,
+  "at": "2025-12"
+ },
+ "dormidas": {
+  "v": 9463481,
+  "ano": 9277395,
+  "at": "2026-09"
+ },
+ "noticias": {
+  "portugal": {
+   "src": "Observador - Últimas",
+   "itens": [
+    {
+     "t": "1h. TAP. Antigo Presidente apela a que não se perca tempo",
+     "url": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2468/"
+    },
+    {
+     "t": "NASA publica primeiras imagens de telescópio espacial",
+     "url": "https://observador.pt/2026/12/08/isto-e-pura-magia-nasa-publica-as-primeiras-imagens-captadas-pelo-telescopio-nancy-grace-roman/"
+    },
+    {
+     "t": "Municípios com novas taxas verdes e sobre cruzeiros",
+     "url": "https://observador.pt/2026/12/08/lei-das-financas-locais-quer-taxas-sobre-carros-poluentes-agua-desperdicada-e-comercio-online/"
+    },
+    {
+     "t": "O regresso ao consenso cultural?",
+     "url": "https://observador.pt/opiniao/o-regresso-ao-consenso-cultural/"
+    },
+    {
+     "t": "O Mamdani de São João da Madeira",
+     "url": "https://observador.pt/opiniao/o-mamdani-de-sao-joao-da-madeira/"
+    }
+   ]
+  },
+  "economia": {
+   "src": "ECO",
+   "itens": [
+    {
+     "t": "Mau tempo. Presidente do Governo dos Açores vai escrever à Comissão Europeia",
+     "url": "https://eco.sapo.pt/2026/12/07/mau-tempo-presidente-do-governo-dos-acores-vai-escrever-a-comissao-europeia/"
+    },
+    {
+     "t": "Brasil anuncia novo pacote com cortes na despesa e impostos sobre banca e ‘big techs’",
+     "url": "https://eco.sapo.pt/2026/12/07/brasil-anuncia-novo-pacote-com-cortes-na-despesa-e-impostos-sobre-banca-e-big-techs/"
+    },
+    {
+     "t": "Trump ameaça retirar tropas da Europa e suspender ajuda externa à Ucrânia se Governo paralisar",
+     "url": "https://eco.sapo.pt/2026/12/07/trump-ameaca-retirar-tropas-da-europa-e-suspender-ajuda-externa-a-ucrania-se-governo-paralisar/"
+    },
+    {
+     "t": "Dos juros à IA, o que defende o próximo presidente do BCE",
+     "url": "https://eco.sapo.pt/especiais/dos-juros-a-ia-o-que-defende-o-proximo-presidente-do-bce/"
+    },
+    {
+     "t": "Empresa de Singapura vai investir cinco mil milhões em centro de dados em Abrantes",
+     "url": "https://eco.sapo.pt/2026/12/07/empresa-de-singapura-vai-investir-cinco-mil-milhoes-em-centro-de-dados-em-abrantes/"
+    }
+   ]
+  },
+  "mundo": {
+   "src": "Observador - Últimas",
+   "itens": [
+    {
+     "t": "1h. TAP. Antigo Presidente apela a que não se perca tempo",
+     "url": "https://observador.pt/programas/noticiario/as-noticias-da-1h-2468/"
+    },
+    {
+     "t": "NASA publica primeiras imagens de telescópio espacial",
+     "url": "https://observador.pt/2026/12/08/isto-e-pura-magia-nasa-publica-as-primeiras-imagens-captadas-pelo-telescopio-nancy-grace-roman/"
+    },
+    {
+     "t": "Municípios com novas taxas verdes e sobre cruzeiros",
+     "url": "https://observador.pt/2026/12/08/lei-das-financas-locais-quer-taxas-sobre-carros-poluentes-agua-desperdicada-e-comercio-online/"
+    },
+    {
+     "t": "O regresso ao consenso cultural?",
+     "url": "https://observador.pt/opiniao/o-regresso-ao-consenso-cultural/"
+    },
+    {
+     "t": "O Mamdani de São João da Madeira",
+     "url": "https://observador.pt/opiniao/o-mamdani-de-sao-joao-da-madeira/"
+    }
+   ]
+  },
+  "hotelaria": {
+   "src": "Ambitur",
+   "itens": [
+    {
+     "t": "Estratégia Turismo 2035 será apresentada a 15 de dezembro, às 17h30, na Fundação Champalimaud",
+     "url": "https://www.ambitur.pt/estrategia-turismo-2035-sera-apresentada-a-15-de-dezembro-as-17h30-na-fundacao-champalimaud/"
+    },
+    {
+     "t": "Carlos Abade: Estratégia 2035 vai medir turismo por receitas, riqueza e produtividade",
+     "url": "https://www.ambitur.pt/carlos-abade-estrategia-2035-vai-medir-turismo-por-receitas-riqueza-e-produtividade/"
+    },
+    {
+     "t": "Lei 33: Governo prepara nova entidade regional e admite transferir competências do Turismo de Portugal",
+     "url": "https://www.ambitur.pt/lei-33-governo-prepara-nova-entidade-regional-e-admite-transferir-competencias-do-turismo-de-portugal/"
+    },
+    {
+     "t": "Turismo de Portugal vai reforçar rede externa com México e Austrália em 2027",
+     "url": "https://www.ambitur.pt/turismo-de-portugal-vai-reforcar-rede-externa-com-mexico-e-australia-em-2027/"
+    },
+    {
+     "t": "Turismo de Portugal prepara rede de escolas na CPLP para reforçar formação e talento",
+     "url": "https://www.ambitur.pt/turismo-de-portugal-prepara-rede-de-escolas-na-cplp-para-reforcar-formacao-e-talento/"
+    }
+   ]
+  }
+ },
+ "previsao": {
+  "gasoleo": {
+   "var": 0.015,
+   "txt": "Para a semana de 7 a 13 dezembro , a previsão aponta para subida no gasóleo simples de +0,015 €/L , confirmação habitual à segunda-feira."
+  },
+  "gasolina": {
+   "var": 0.04,
+   "txt": "Gasolina deverá subir +0,04 €/L segundo os sinais monitorizados."
+  }
+ }
+}
