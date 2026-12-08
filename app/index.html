@@ -5,7 +5,7 @@
 <script>
 /* Zenith One — arranque com atualização automática (v1.4.49). Se houver uma versão mais nova guardada no telemóvel, entra nela; se falhar, volta à versão instalada. */
 (function(){try{
- var BV='1.4.72';
+ var BV='1.4.73';
  if(window.__zuInner){return;}
  window.__zuBase=BV;
  var ls=window.localStorage;if(!ls||!window.indexedDB)return;
@@ -471,7 +471,7 @@ footer{text-align:center;color:var(--muted);font-size:11px;line-height:1.4;paddi
 </section>
 <section class="tab" id="credito"></section>
 </main>
-<footer>Dados só neste dispositivo. Faz backups regularmente.<br>© 2026 Diego Pires Silva · Zenith One · v1.4.72<br><em>A vida muda. Atualiza.</em></footer>
+<footer>Dados só neste dispositivo. Faz backups regularmente.<br>© 2026 Diego Pires Silva · Zenith One · v1.4.73<br><em>A vida muda. Atualiza.</em></footer>
 
 <script>
 try{if(localStorage.getItem("sp_theme")==="dark")document.documentElement.dataset.theme="dark";}catch(e){}const LK='sistema_pessoal_lang';let LANG='pt';try{LANG=localStorage.getItem(LK)==='en'?'en':'pt';}catch(e){}
@@ -3928,7 +3928,7 @@ document.addEventListener('click',e=>{const p=e.target.closest&&e.target.closest
 
 // ================= 4) Voltar ao mesmo sítio =================
 const PK='sp_pos57';let POS={};try{POS=JSON.parse(localStorage.getItem(PK)||'{}')||{};}catch(e){POS={};}
-const MEMV='1.4.72';if(POS.v!==MEMV)POS={v:MEMV};POS.y=POS.y||{};POS.g=POS.g||{};POS.t=POS.t||{};POS.gt=POS.gt||{};
+const MEMV='1.4.73';if(POS.v!==MEMV)POS={v:MEMV};POS.y=POS.y||{};POS.g=POS.g||{};POS.t=POS.t||{};POS.gt=POS.gt||{};
 const fresh=t=>{let m=35;try{const q=localStorage.getItem('sp_memmin');if(q!==null)m=+q;}catch(e){}return m<0||(m>0&&!!t&&Date.now()-t<m*60000);};
 const savePos=()=>{try{localStorage.setItem(PK,JSON.stringify(POS));}catch(e){}};
 const grpOf=n=>{const g=GROUPS.find(g=>g[2].some(t=>t[0]===n));return g?g[0]:null;};
@@ -7246,7 +7246,7 @@ window.ord92.open=open;window.ord92.close=close;
 
 // ---------- v1.4.26: sino, empréstimos, Zeni, gastos frequentes, páginas, atualizações ----------
 try{(function(){
-const T=(p,e)=>LANG==='en'?e:p;const $=id=>document.getElementById(id);const APPV='1.4.72';
+const T=(p,e)=>LANG==='en'?e:p;const $=id=>document.getElementById(id);const APPV='1.4.73';
 const st=document.createElement('style');st.textContent=`
 #bp77 .g93{margin:12px 2px 2px;font-size:13px;font-weight:700;letter-spacing:.02em}
 #bp77 .bi77.t1 b{color:#c0392b}html[data-theme="dark"] #bp77 .bi77.t1 b{color:#ff8a7a}
@@ -10049,7 +10049,7 @@ document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest
 try{const _wo=window.open;window.open=function(){ext();return _wo.apply(this,arguments);};}catch(e){}
 window.lockGrace119=()=>{const s=S();return{ext:(+s.grace||0)*60000,idle:(+s.idle||1)*60000};};
 // ===================== ATUALIZAÇÕES AUTOMÁTICAS =====================
-const BASE=window.__zuBase||'1.4.72',RUN=window.__zuRun||'1.4.72';const URLJ=()=>String((S().upUrl||'https://raw.githubusercontent.com/aodieus/zenith-one/main/app/')).replace(/\/?$/,'/');
+const BASE=window.__zuBase||'1.4.73',RUN=window.__zuRun||'1.4.73';const URLJ=()=>String((S().upUrl||'https://raw.githubusercontent.com/aodieus/zenith-one/main/app/')).replace(/\/?$/,'/');
 const cmpV=(a,b)=>{const A=String(a).split('.').map(n=>+n||0),B=String(b).split('.').map(n=>+n||0);for(let i=0;i<Math.max(A.length,B.length);i++){if((A[i]||0)!==(B[i]||0))return(A[i]||0)>(B[i]||0)?1:-1;}return 0;};
 const LS={g:k=>{try{return localStorage.getItem(k);}catch(e){return null;}},s:(k,v)=>{try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v);}catch(e){}}};
 function idb(fn){return new Promise((res,rej)=>{const rq=indexedDB.open('zu',1);rq.onupgradeneeded=()=>rq.result.createObjectStore('f');rq.onerror=()=>rej(rq.error);rq.onsuccess=()=>{try{fn(rq.result,res,rej);}catch(e){rej(e);}};});}
@@ -11380,7 +11380,7 @@ async function sync(manual){const s=S();if(BUSY)return;if(!s.sync&&!manual)retur
  try{const f=await gh(PATH);let R=null;if(f&&f.content){try{R=JSON.parse(await window.crypt122.decrypt(b64d(f.content),PW()));}catch(e){throw new Error(T('palavra-passe diferente da do outro aparelho','password differs from the other device'));}}
   const before=JSON.stringify(d);let BASE=null;try{BASE=JSON.parse(localStorage.getItem('sy133base')||'null');}catch(_){}const {M,n}=merge(JSON.parse(before),R,R?BASE:null);const changed=JSON.stringify(M)!==before;
   if(changed){Object.keys(d).forEach(k=>{if(!(k in M))delete d[k];});Object.assign(d,M);}
-  S().last=new Date().toISOString();S().lastDev=s.dev;save();
+  S().last=new Date().toISOString();S().lastDev=s.dev;S().devs=Object.assign({},(R&&R.set133&&R.set133.devs)||{},S().devs||{});S().devs[s.dev||'tel']=S().last;save();
   const enc=await window.crypt122.encrypt(JSON.stringify(d),PW());let sha=f&&f.sha;await gh(PATH,{method:'PUT',body:{message:'sync '+s.dev+' '+new Date().toISOString().slice(0,16),content:b64e(enc),sha}});
   msg((changed?T('Sincronizado: ','Synced: ')+(n||1)+T(' alteração(ões) trazidas do outro aparelho.',' change(s) from the other device.'):T('Sincronizado. Já estava tudo igual.','Synced. Already up to date.')),1);
   try{const B={};Object.keys(d).forEach(k=>{const v=d[k];if(Array.isArray(v)&&v.some(x=>x&&typeof x==='object'))B[k]=v.map(KEYF);});localStorage.setItem('sy133base',JSON.stringify(B));}catch(_){}
@@ -11431,10 +11431,10 @@ document.addEventListener('change',e=>{const el=e.target;if(!el||!el.dataset)ret
 document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-y133]');if(!b)return;const k=b.dataset.y133;if(k==='sync')sync(true);else if(k==='wg')wgPush(true);else if(k==='web')window.open(WEBURL,'_blank');else if(k==='copy'){try{navigator.clipboard.writeText(rawUrl());toast(T('Link copiado.','Link copied.'));}catch(_){}}});
 const _t=tab;tab=function(){const r=_t.apply(this,arguments);try{if(curTab==='definicoes')setTimeout(mount,200);}catch(_){}return r;};
 // ---------- web: primeira vez ----------
-function webFirst(){if(!WEB)return;const g=G122();if(g.ghTok&&PW())return;if(!window.sheet125)return;const el=document.createElement('div');el.innerHTML=`<p>${T('Esta é a app web. Para ver os teus dados do telemóvel, liga o mesmo GitHub privado:','This is the web app. To see your phone data, connect the same private GitHub:')}</p>
- <label class="fl">${T('Repositório privado','Private repo')}<input type="text" id="w133r" value="${esc(g.ghRepo||'aodieus/zenith-privado')}"></label><label class="fl">${T('Chave (token)','Token')}<input type="password" id="w133t" placeholder="github_pat_…"></label><label class="fl">${T('Palavra-passe do backup (a mesma do telemóvel)','Backup password (same as phone)')}<input type="password" id="w133p"></label>
- <button type="button" data-w133="go" style="margin-top:10px">🔄 ${T('Trazer os meus dados','Bring my data')}</button><p class="hint">${T('A chave e a palavra-passe ficam só neste navegador.','Token and password stay in this browser only.')}</p>`;
- el.addEventListener('click',ev=>{if(!ev.target.closest('[data-w133]'))return;d.set122=d.set122||{};d.set122.ghRepo=$('w133r').value.trim();d.set122.ghTok=$('w133t').value.trim();try{localStorage.setItem('sp_bkpw122',$('w133p').value);}catch(_){}S().sync=1;S().dev='web';save();try{sheet125.close();}catch(_){}sync(true);});
+function webFirst(){if(!WEB)return;if(/ligar=/.test(location.hash))return;const g=G122();if(g.ghTok&&PW())return;if(!window.sheet125)return;const el=document.createElement('div');el.innerHTML=`<p style="margin-top:0">${T('Esta é a app web. Para trazer os teus dados do telemóvel:','This is the web app. To bring your phone data:')}</p><p class="hint">📱 ${T('No telemóvel: Definições → Automação e GitHub → Sincronizar → «💻 Ligar o computador» → «📤 Partilhar link». Abre esse link aqui, ou cola-o:','On the phone: Settings → Automation & GitHub → Sync → «💻 Connect your computer» → «📤 Share link». Open that link here, or paste it:')}</p><input id="w133l" placeholder="https://aodieus.github.io/zenith-one/app/#ligar=…"><button type="button" data-w133l="1" style="margin-top:8px;width:100%">🔗 ${T('Continuar','Continue')}</button>
+ <details style="margin-top:14px"><summary>${T('Escrever a chave à mão','Type the token by hand')}</summary><label class="fl">${T('Repositório privado','Private repo')}<input type="text" id="w133r" value="${esc(g.ghRepo||'aodieus/zenith-privado')}"></label><label class="fl">${T('Chave (token)','Token')}<input type="password" id="w133t" placeholder="github_pat_…"></label><label class="fl">${T('Palavra-passe do backup (a mesma do telemóvel)','Backup password (same as phone)')}<input type="password" id="w133p"></label>
+ <button type="button" data-w133="go" style="margin-top:10px">🔄 ${T('Trazer os meus dados','Bring my data')}</button><p class="hint">${T('A chave e a palavra-passe ficam só neste navegador.','Token and password stay in this browser only.')}</p></details>`;
+ el.addEventListener('click',ev=>{if(ev.target.closest('[data-w133l]')){const v=($('w133l').value||'').trim();const m=v.match(/#(ligar=[A-Za-z0-9_-]+)/);if(!m){toast(T('Esse não é o link do telemóvel.','That is not the phone link.'));return;}location.hash=m[1];try{sheet125.close();}catch(_){}setTimeout(()=>{window.fromLink136&&fromLink136();},300);return;}if(!ev.target.closest('[data-w133]'))return;d.set122=d.set122||{};d.set122.ghRepo=$('w133r').value.trim();d.set122.ghTok=$('w133t').value.trim();try{localStorage.setItem('sp_bkpw122',$('w133p').value);}catch(_){}S().sync=1;S().dev='web';save();try{sheet125.close();}catch(_){}sync(true);});
  try{sheet125.open([{t:'🌐 '+T('Zenith One na web','Zenith One on the web'),mode:'tmp',el}],0);}catch(_){}}
 // ---------- recarregar sem voltar a pedir o desbloqueio ----------
 const unl=()=>{try{const ls=$('lockScreen');if(!ls||ls.hidden)sessionStorage.setItem('sp_unl',String(Date.now()));}catch(_){}};
@@ -11565,7 +11565,7 @@ function org(){const sec=$('definicoes');if(!sec||!$('fn97'))return;
 }
 window.org136=org;
 // ---------------- 2) widget do AppMint com 4 modos ----------------
-const MODES=[['dia','📅 '+T('Dia','Day')],['din','💶 '+T('Dinheiro','Money')],['hab','🐹 '+T('Hábitos e Puff','Habits & Puff')],['auto','🔄 '+T('Automático (muda com a hora)','Automatic (changes by time)')]];
+const MODES=[['dia','📅 '+T('Dia','Day')],['din','💶 '+T('Dinheiro','Money')],['hab','🐹 '+T('Hábitos e Puff','Habits & Puff')],['auto','🔄 '+T('Automático','Automatic')]];
 const eur=v=>(Math.round((+v||0)*100)/100).toFixed(2).replace('.',',')+' €';
 function base(){try{return window.widgetCard?window.widgetCard():{title:'',value:'',lines:[]};}catch(e){return {title:'',value:'',lines:[]};}}
 function cardDin(){const b=base(),t=today(),v=(d.set69||d.wc||{}).vals;const vals=(()=>{try{return !!(window.WC?WC().vals:v);}catch(_){return false;}})();let L=null;try{L=window.lim106&&lim106();}catch(_){}const lines=[];
@@ -11593,7 +11593,7 @@ const WEB=/^https?:$/.test(location.protocol)&&/github\.io$/.test(location.hostn
 const b64u=s=>btoa(unescape(encodeURIComponent(s))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');const ub64u=s=>decodeURIComponent(escape(atob(s.replace(/-/g,'+').replace(/_/g,'/'))));
 async function makeLink(){const g=d.set122||{};let pw='';try{pw=localStorage.getItem('sp_bkpw122')||'';}catch(_){}if(!g.ghRepo||!g.ghTok||!pw)return {err:T('Primeiro liga o GitHub privado (repositório, chave e palavra-passe do backup).','Connect the private GitHub first.')};
  const code=String(Math.floor(100000+Math.random()*900000));const pay=JSON.stringify({r:g.ghRepo,t:g.ghTok,p:pw,x:Date.now()+10*60000});const enc=await window.crypt122.encrypt(pay,code);return {code,link:WEBURL+'#ligar='+b64u(enc)};}
-function devList(){const D=(d.set133&&d.set133.devs)||{};const N={tel:'📱 '+T('Telemóvel','Phone'),web:'💻 '+T('Computador','Computer'),tab:'📲 Tablet'};const me=(d.set133||{}).dev;const ago=iso=>{const m=Math.round((Date.now()-new Date(iso))/60000);return m<1?T('agora','now'):m<60?m+' min':m<1440?Math.round(m/60)+' h':Math.round(m/1440)+T(' dias',' days');};const k=Object.keys(D);return k.length?k.map(x=>`${N[x]||x}${x===me?T(' (este)',' (this)'):''} · ${T('sincronizado há ','synced ')}${ago(D[x])}`).join('<br>'):T('Ainda nenhum — liga a sincronização.','None yet — turn sync on.');}
+function devList(){const D=(d.set133&&d.set133.devs)||{};const N={tel:'📱 '+T('Telemóvel','Phone'),web:'💻 '+T('Computador','Computer'),tab:'📲 Tablet'};const me=(d.set133||{}).dev;const ago=iso=>{const m=Math.round((Date.now()-new Date(iso))/60000);const v=m<60?m+' min':m<1440?Math.round(m/60)+' h':Math.round(m/1440)+T(' dias',' days');return m<1?T('sincronizado agora','synced just now'):T('sincronizado há ','synced ')+v+T('',' ago');};const k=Object.keys(D);return k.length?k.map(x=>`${N[x]||x}${x===me?T(' (este)',' (this)'):''} · ${ago(D[x])}`).join('<br>'):T('Ainda nenhum — liga a sincronização.','None yet — turn sync on.');}
 async function ligarSheet(){const el=document.createElement('div');el.innerHTML=`<p class="hint" style="margin:0">${T('A preparar…','Preparing…')}</p>`;try{sheet125.open([{t:'💻 '+T('Ligar o computador','Connect your computer'),mode:'tmp',el}],0);}catch(_){}
  const r=await makeLink();if(r.err){el.innerHTML=`<p>${esc(r.err)}</p>`;return;}
  el.innerHTML=`<div class="st136"><span class="n">1</span>${T('Envia este link para ti (WhatsApp, e-mail…) e abre-o no computador.','Send this link to yourself and open it on the computer.')}</div><div class="lk136">${esc(r.link.slice(0,64))}…</div>
@@ -11617,7 +11617,7 @@ window.fromLink136=fromLink;
 function run(){try{org();ligarBtn();wUI();if(window.applyDef123)applyDef123();if(window.defTiles127)defTiles127();}catch(e){console.error(e);}}
 const _t=tab;tab=function(){const r=_t.apply(this,arguments);try{if(curTab==='definicoes'){run();setTimeout(run,300);setTimeout(run,700);}}catch(_){}return r;};
 let RT=0;new MutationObserver(()=>{if(RT||curTab!=='definicoes')return;RT=setTimeout(()=>{RT=0;try{wUI();pc();ligarBtn();org();}catch(_){}},150);}).observe(document.body,{childList:true,subtree:true});
-const st=document.createElement('style');st.textContent=`#fn97 .g.emp136{display:none!important}#dt123 [data-dc123="ou"]{display:none!important}#dt123 .tl124 .x small{display:block}#dt123 .tl124 .x small::first-letter{text-transform:uppercase}
+const st=document.createElement('style');st.textContent=`#fn97 .g.emp136{display:none!important}#dt123 [data-dc123="ou"]{display:none!important}#dt123 .tl124 .x small{display:block}#widgetCard label.fl{font-size:inherit!important;font-weight:400!important;color:inherit!important;justify-content:space-between}#dt123 .tl124 .x small::first-letter{text-transform:uppercase}
 .st136{display:flex;gap:10px;align-items:flex-start;font-size:14px}.st136 .n{width:22px;height:22px;border-radius:50%;background:var(--green,#2f7a52);color:#fff;display:grid;place-items:center;font-size:12px;font-weight:800;flex:none}
 .lk136{font-size:12px;background:var(--soft,#eaf1eb);border-radius:10px;padding:8px 10px;word-break:break-all;margin:8px 0}.r2{display:grid;grid-template-columns:1fr 1fr;gap:8px}.r2 button{margin:0}
 .cd136{font-size:40px;font-weight:800;letter-spacing:6px;text-align:center;margin:6px 0}.dv136{margin-top:14px;padding-top:10px;border-top:1px solid var(--line,#e5eae4)}`;document.head.appendChild(st);

@@ -1,16 +1,48 @@
 {
- "versao": "1.4.72",
+ "versao": "1.4.73",
  "ficheiro": "index.html",
- "sha256": "ea0bf224d5b753ec35d16249c9d5b8b2913ed1dae3c3a24b5092170d863fbf87",
- "novidades": "Separadores em inglês (Contacts, World…).",
+ "sha256": "f1f6c806c9993db4183285f7cd8c5e75b1db96dda9a315d16587ceda9ec93321",
+ "novidades": "App web mais fácil, aparelhos ligados e widget mais limpo.",
  "itens": [
   {
-   "ic": "🇬🇧",
-   "t": "Inglês nos separadores",
-   "d": "Contacts, World e os outros separadores já aparecem em inglês; «ponte» passou a «long weekend»."
+   "ic": "🌐",
+   "t": "App web mais fácil",
+   "d": "Na primeira vez explica onde está o link do telemóvel e deixa colá-lo; a chave à mão fica em «Escrever a chave à mão»."
+  },
+  {
+   "ic": "💻",
+   "t": "Aparelhos ligados",
+   "d": "Mostra cada aparelho e há quanto tempo sincronizou."
+  },
+  {
+   "ic": "📲",
+   "t": "Widget mais limpo",
+   "d": "«🔄 Automático» sem texto cortado e letras do mesmo tamanho."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.73",
+   "data": "08/12/2026",
+   "t": "App web mais fácil, aparelhos ligados e widget mais limpo.",
+   "itens": [
+    {
+     "ic": "🌐",
+     "t": "App web mais fácil",
+     "d": "Na primeira vez explica onde está o link do telemóvel e deixa colá-lo; a chave à mão fica em «Escrever a chave à mão»."
+    },
+    {
+     "ic": "💻",
+     "t": "Aparelhos ligados",
+     "d": "Mostra cada aparelho e há quanto tempo sincronizou."
+    },
+    {
+     "ic": "📲",
+     "t": "Widget mais limpo",
+     "d": "«🔄 Automático» sem texto cortado e letras do mesmo tamanho."
+    }
+   ]
+  },
   {
    "v": "1.4.72",
    "data": "08/12/2026",
