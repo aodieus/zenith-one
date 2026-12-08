@@ -1,16 +1,38 @@
 {
- "versao": "1.4.74",
+ "versao": "1.4.75",
  "ficheiro": "index.html",
- "sha256": "ffe798ce6bd19e0c2a30d8871f88968302557018472f359338b79858af65b7d1",
- "novidades": "Ligar o computador mais rápido.",
+ "sha256": "351b1f6f57a1a7a01d6b3bcc39b8353cf5d0dd1de286bef6867afbd5d99168f6",
+ "novidades": "Ligar ao telemóvel numa só janela.",
  "itens": [
   {
-   "ic": "⚡",
-   "t": "Ligar o computador mais rápido",
-   "d": "O pedido do código aparece logo ao abrir o link, mesmo com a app web já aberta."
+   "ic": "🔗",
+   "t": "Ligar ao telemóvel numa só janela",
+   "d": "Na app web: cola o link e escreve o código no mesmo sítio, um só botão."
+  },
+  {
+   "ic": "🌐",
+   "t": "App web sempre na versão do site",
+   "d": "A app web já não guarda versões antigas; recarregar traz a mais recente."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.75",
+   "data": "08/12/2026",
+   "t": "Ligar ao telemóvel numa só janela.",
+   "itens": [
+    {
+     "ic": "🔗",
+     "t": "Ligar ao telemóvel numa só janela",
+     "d": "Na app web: cola o link e escreve o código no mesmo sítio, um só botão."
+    },
+    {
+     "ic": "🌐",
+     "t": "App web sempre na versão do site",
+     "d": "A app web já não guarda versões antigas; recarregar traz a mais recente."
+    }
+   ]
+  },
   {
    "v": "1.4.74",
    "data": "08/12/2026",

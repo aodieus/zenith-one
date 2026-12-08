@@ -5,7 +5,7 @@
 <script>
 /* Zenith One — arranque com atualização automática (v1.4.49). Se houver uma versão mais nova guardada no telemóvel, entra nela; se falhar, volta à versão instalada. */
 (function(){try{
- var BV='1.4.74';
+ var BV='1.4.75';
  if(window.__zuInner){return;}
  window.__zuBase=BV;
  var ls=window.localStorage;if(!ls||!window.indexedDB)return;
@@ -471,7 +471,7 @@ footer{text-align:center;color:var(--muted);font-size:11px;line-height:1.4;paddi
 </section>
 <section class="tab" id="credito"></section>
 </main>
-<footer>Dados só neste dispositivo. Faz backups regularmente.<br>© 2026 Diego Pires Silva · Zenith One · v1.4.74<br><em>A vida muda. Atualiza.</em></footer>
+<footer>Dados só neste dispositivo. Faz backups regularmente.<br>© 2026 Diego Pires Silva · Zenith One · v1.4.75<br><em>A vida muda. Atualiza.</em></footer>
 
 <script>
 try{if(localStorage.getItem("sp_theme")==="dark")document.documentElement.dataset.theme="dark";}catch(e){}const LK='sistema_pessoal_lang';let LANG='pt';try{LANG=localStorage.getItem(LK)==='en'?'en':'pt';}catch(e){}
@@ -3928,7 +3928,7 @@ document.addEventListener('click',e=>{const p=e.target.closest&&e.target.closest
 
 // ================= 4) Voltar ao mesmo sítio =================
 const PK='sp_pos57';let POS={};try{POS=JSON.parse(localStorage.getItem(PK)||'{}')||{};}catch(e){POS={};}
-const MEMV='1.4.74';if(POS.v!==MEMV)POS={v:MEMV};POS.y=POS.y||{};POS.g=POS.g||{};POS.t=POS.t||{};POS.gt=POS.gt||{};
+const MEMV='1.4.75';if(POS.v!==MEMV)POS={v:MEMV};POS.y=POS.y||{};POS.g=POS.g||{};POS.t=POS.t||{};POS.gt=POS.gt||{};
 const fresh=t=>{let m=35;try{const q=localStorage.getItem('sp_memmin');if(q!==null)m=+q;}catch(e){}return m<0||(m>0&&!!t&&Date.now()-t<m*60000);};
 const savePos=()=>{try{localStorage.setItem(PK,JSON.stringify(POS));}catch(e){}};
 const grpOf=n=>{const g=GROUPS.find(g=>g[2].some(t=>t[0]===n));return g?g[0]:null;};
@@ -7246,7 +7246,7 @@ window.ord92.open=open;window.ord92.close=close;
 
 // ---------- v1.4.26: sino, empréstimos, Zeni, gastos frequentes, páginas, atualizações ----------
 try{(function(){
-const T=(p,e)=>LANG==='en'?e:p;const $=id=>document.getElementById(id);const APPV='1.4.74';
+const T=(p,e)=>LANG==='en'?e:p;const $=id=>document.getElementById(id);const APPV='1.4.75';
 const st=document.createElement('style');st.textContent=`
 #bp77 .g93{margin:12px 2px 2px;font-size:13px;font-weight:700;letter-spacing:.02em}
 #bp77 .bi77.t1 b{color:#c0392b}html[data-theme="dark"] #bp77 .bi77.t1 b{color:#ff8a7a}
@@ -10049,7 +10049,7 @@ document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest
 try{const _wo=window.open;window.open=function(){ext();return _wo.apply(this,arguments);};}catch(e){}
 window.lockGrace119=()=>{const s=S();return{ext:(+s.grace||0)*60000,idle:(+s.idle||1)*60000};};
 // ===================== ATUALIZAÇÕES AUTOMÁTICAS =====================
-const BASE=window.__zuBase||'1.4.74',RUN=window.__zuRun||'1.4.74';const URLJ=()=>String((S().upUrl||'https://raw.githubusercontent.com/aodieus/zenith-one/main/app/')).replace(/\/?$/,'/');
+const BASE=window.__zuBase||'1.4.75',RUN=window.__zuRun||'1.4.75';const URLJ=()=>String((S().upUrl||'https://raw.githubusercontent.com/aodieus/zenith-one/main/app/')).replace(/\/?$/,'/');
 const cmpV=(a,b)=>{const A=String(a).split('.').map(n=>+n||0),B=String(b).split('.').map(n=>+n||0);for(let i=0;i<Math.max(A.length,B.length);i++){if((A[i]||0)!==(B[i]||0))return(A[i]||0)>(B[i]||0)?1:-1;}return 0;};
 const LS={g:k=>{try{return localStorage.getItem(k);}catch(e){return null;}},s:(k,v)=>{try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v);}catch(e){}}};
 function idb(fn){return new Promise((res,rej)=>{const rq=indexedDB.open('zu',1);rq.onupgradeneeded=()=>rq.result.createObjectStore('f');rq.onerror=()=>rej(rq.error);rq.onsuccess=()=>{try{fn(rq.result,res,rej);}catch(e){rej(e);}};});}
@@ -10058,7 +10058,7 @@ const delH=()=>idb((db,res)=>{const tx=db.transaction('f','readwrite');tx.object
 async function sha(t){try{const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t));return[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('');}catch(e){return null;}}
 let upBusy=false;
 let MSG='';const say=(m,ok)=>{MSG=(ok?'✅ ':'⚠️ ')+m+' · '+hhmm(Date.now());toast(m);};
-async function check(manual){if(manual)MSG='';if(upBusy){if(manual)toast(T('Já estou a procurar… um instante.','Already checking…'));return;}if(LS.g('zu_on')==='0'&&!manual)return;const last=+LS.g('zu_last')||0;const ev=LS.g('zu_every');const hh=ev==null?6:+ev;if(!manual&&hh>0&&Date.now()-last<hh*36e5)return;if(!navigator.onLine&&!manual)return;upBusy=true;LS.s('zu_last',String(Date.now()));
+async function check(manual){if(manual)MSG='';if(/github\.io$/.test(location.hostname)){if(manual){say(T('Na app web, a versão nova entra sozinha ao recarregar a página.','On the web app, reload the page for the new version.'),1);}return;}if(upBusy){if(manual)toast(T('Já estou a procurar… um instante.','Already checking…'));return;}if(LS.g('zu_on')==='0'&&!manual)return;const last=+LS.g('zu_last')||0;const ev=LS.g('zu_every');const hh=ev==null?6:+ev;if(!manual&&hh>0&&Date.now()-last<hh*36e5)return;if(!navigator.onLine&&!manual)return;upBusy=true;LS.s('zu_last',String(Date.now()));
  try{const r=await fetch(URLJ()+'versao.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error('HTTP '+r.status);const j=await r.json();const v=String(j.versao||'');const have=LS.g('zu_ver')||RUN;
   try{LS.s('zu_hist',JSON.stringify(j.historico||[]));}catch(_){}if(!v||cmpV(v,RUN)<=0||cmpV(v,have)<0||v===LS.g('zu_bad')){if(manual)say(T('Já tens a versão mais recente (','You have the latest version (')+RUN+').',1);upBusy=false;drawSet();return;}
   if(v===LS.g('zu_ver')){if(manual){say(T('Versão ','Version ')+v+T(' pronta a instalar.',' ready to install.'),1);ready(v,j.novidades);}upBusy=false;return;}
@@ -11186,7 +11186,7 @@ details.od129{margin-top:12px}details.od129>summary{cursor:pointer;color:var(--m
 svg.pet129{overflow:visible}
 details.vh129{margin-top:8px}details.vh129>summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:14px 16px;border:1px solid var(--line,#e5eae4);border-radius:16px;background:var(--panel,#fff);font-weight:600;cursor:pointer}details.vh129>summary::-webkit-details-marker{display:none}details.vh129>summary::marker{content:''}details.vh129>summary:after{content:'›';font-size:22px;color:var(--muted,#5c685e);transition:transform .15s}details.vh129[open]>summary:after{transform:rotate(90deg)}details.vh129[open]>summary{border-bottom-left-radius:6px;border-bottom-right-radius:6px}`;document.head.appendChild(st);
 // primeira vez: apresentar o mascote
-let FT=0;function first(){const m=M();bub();if(m.seen)return;if(!window.sheet125)return;if(window.SHEET125&&FT++<6){setTimeout(first,2500);return;}m.seen=true;save();const el=document.createElement('div');el.innerHTML=`<div style="text-align:center;padding:6px 0">${pet('feliz',120)}<h3 style="margin:6px 0">${T('Olá! Agora sou o','Hi! I am now')} ${esc(m.name)} 🐹</h3><p class="hint">${T('O Ze\u200bni deu lugar ao teu mascote. Escolhe o animal, o nome, a cor e um acessório — ou usa uma foto tua. Sobe de nível com os hábitos, o humor, os dias sem gastar e o limite do mês.','Ze\u200bni became your mascot. Pick the animal, name, colour and an accessory — or use your own photo. Levels up with habits, mood, no-spend days and the monthly limit.')}</p><button type="button" data-pz129="1">🐾 ${T('Personalizar','Customise')}</button></div>`;try{sheet125.open([{t:T('O teu mascote','Your mascot'),mode:'tmp',el}],0);}catch(e){}}
+let FT=0;function first(){const m=M();bub();if(m.seen)return;if(/github\.io$/.test(location.hostname)&&!(d.set122&&d.set122.ghTok))return;if(!window.sheet125)return;if(window.SHEET125&&FT++<6){setTimeout(first,2500);return;}m.seen=true;save();const el=document.createElement('div');el.innerHTML=`<div style="text-align:center;padding:6px 0">${pet('feliz',120)}<h3 style="margin:6px 0">${T('Olá! Agora sou o','Hi! I am now')} ${esc(m.name)} 🐹</h3><p class="hint">${T('O Ze\u200bni deu lugar ao teu mascote. Escolhe o animal, o nome, a cor e um acessório — ou usa uma foto tua. Sobe de nível com os hábitos, o humor, os dias sem gastar e o limite do mês.','Ze\u200bni became your mascot. Pick the animal, name, colour and an accessory — or use your own photo. Levels up with habits, mood, no-spend days and the monthly limit.')}</p><button type="button" data-pz129="1">🐾 ${T('Personalizar','Customise')}</button></div>`;try{sheet125.open([{t:T('O teu mascote','Your mascot'),mode:'tmp',el}],0);}catch(e){}}
 setTimeout(()=>{try{first();FZK();names(document.body);repaint();}catch(e){console.error(e);}},3200);try{repaint();}catch(_){}
 bub();
 })();
@@ -11431,11 +11431,21 @@ document.addEventListener('change',e=>{const el=e.target;if(!el||!el.dataset)ret
 document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-y133]');if(!b)return;const k=b.dataset.y133;if(k==='sync')sync(true);else if(k==='wg')wgPush(true);else if(k==='web')window.open(WEBURL,'_blank');else if(k==='copy'){try{navigator.clipboard.writeText(rawUrl());toast(T('Link copiado.','Link copied.'));}catch(_){}}});
 const _t=tab;tab=function(){const r=_t.apply(this,arguments);try{if(curTab==='definicoes')setTimeout(mount,200);}catch(_){}return r;};
 // ---------- web: primeira vez ----------
-function webFirst(){if(!WEB)return;if(/ligar=/.test(location.hash))return;const g=G122();if(g.ghTok&&PW())return;if(!window.sheet125)return;const el=document.createElement('div');el.innerHTML=`<p style="margin-top:0">${T('Esta é a app web. Para trazer os teus dados do telemóvel:','This is the web app. To bring your phone data:')}</p><p class="hint">📱 ${T('No telemóvel: Definições → Automação e GitHub → Sincronizar → «💻 Ligar o computador» → «📤 Partilhar link». Abre esse link aqui, ou cola-o:','On the phone: Settings → Automation & GitHub → Sync → «💻 Connect your computer» → «📤 Share link». Open that link here, or paste it:')}</p><input id="w133l" placeholder="https://aodieus.github.io/zenith-one/app/#ligar=…"><button type="button" data-w133l="1" style="margin-top:8px;width:100%">🔗 ${T('Continuar','Continue')}</button>
- <details style="margin-top:14px"><summary>${T('Escrever a chave à mão','Type the token by hand')}</summary><label class="fl">${T('Repositório privado','Private repo')}<input type="text" id="w133r" value="${esc(g.ghRepo||'aodieus/zenith-privado')}"></label><label class="fl">${T('Chave (token)','Token')}<input type="password" id="w133t" placeholder="github_pat_…"></label><label class="fl">${T('Palavra-passe do backup (a mesma do telemóvel)','Backup password (same as phone)')}<input type="password" id="w133p"></label>
+function webFirst(force){if(!WEB&&!force)return;const g=G122();if(g.ghTok&&PW()&&!force)return;if(!window.sheet125)return;const hm=String(location.hash||'').match(/(ligar=[A-Za-z0-9_-]{20,})/);const el=document.createElement('div');
+ el.innerHTML=`<p style="margin-top:0">${T('Para trazer os teus dados do telemóvel:','To bring your phone data:')}</p>
+ <div class="st136"><span class="n">1</span>${T('No telemóvel: Definições → Automação e GitHub → Sincronizar → «💻 Ligar o computador» → «📋 Copiar».','On the phone: Settings → Automation & GitHub → Sync → «💻 Connect your computer» → «📋 Copy».')}</div>
+ <label class="fl" style="margin-top:10px">${T('Link do telemóvel','Phone link')}<input id="w133l" autocomplete="off" placeholder="${T('Cola aqui o link','Paste the link here')}" value="${hm?esc(location.origin+location.pathname+'#'+hm[1]):''}"></label>
+ <div class="st136" style="margin-top:12px"><span class="n">2</span>${T('Escreve o código de 6 números que aparece no telemóvel:','Type the 6-digit code shown on the phone:')}</div>
+ <input id="w133c" inputmode="numeric" autocomplete="off" maxlength="7" placeholder="000000" style="font-size:26px;letter-spacing:8px;text-align:center;margin-top:8px">
+ <button type="button" data-w133l="1" style="margin-top:10px;width:100%">🔗 ${T('Ligar e trazer os meus dados','Connect and bring my data')}</button><p class="hint" id="w133m"></p>
+ <details style="margin-top:14px"><summary>${T('Escrever a chave à mão','Type the token by hand')}</summary><label class="fl">${T('Repositório privado','Private repo')}<input type="text" id="w133r" autocomplete="off" value="${esc(g.ghRepo||'aodieus/zenith-privado')}"></label><label class="fl">${T('Chave (token)','Token')}<input type="password" id="w133t" autocomplete="new-password" placeholder="github_pat_…"></label><label class="fl">${T('Palavra-passe do backup (a mesma do telemóvel)','Backup password (same as phone)')}<input type="password" id="w133p" autocomplete="new-password"></label>
  <button type="button" data-w133="go" style="margin-top:10px">🔄 ${T('Trazer os meus dados','Bring my data')}</button><p class="hint">${T('A chave e a palavra-passe ficam só neste navegador.','Token and password stay in this browser only.')}</p></details>`;
- el.addEventListener('click',ev=>{if(ev.target.closest('[data-w133l]')){const v=($('w133l').value||'').trim();if(!v){toast(T('Cola primeiro o link que copiaste no telemóvel.','Paste the link from your phone first.'));$('w133l').focus();return;}const m=v.match(/(ligar=[A-Za-z0-9_-]{20,})/);if(!m){toast(T('Esse não é o link do telemóvel.','That is not the phone link.'));return;}try{history.replaceState(null,'','#'+m[1]);}catch(_){location.hash=m[1];}try{sheet125.close();}catch(_){}setTimeout(()=>{window.fromLink136&&fromLink136();},300);return;}if(!ev.target.closest('[data-w133]'))return;d.set122=d.set122||{};d.set122.ghRepo=$('w133r').value.trim();d.set122.ghTok=$('w133t').value.trim();try{localStorage.setItem('sp_bkpw122',$('w133p').value);}catch(_){}S().sync=1;S().dev='web';save();try{sheet125.close();}catch(_){}sync(true);});
- try{sheet125.open([{t:'🌐 '+T('Zenith One na web','Zenith One on the web'),mode:'tmp',el}],0);}catch(_){}}
+ el.addEventListener('click',async ev=>{const ms=$('w133m');if(ev.target.closest('[data-w133l]')){const v=($('w133l').value||'').trim();const code=($('w133c').value||'').replace(/\D/g,'');const m=v.match(/ligar=([A-Za-z0-9_-]{20,})/);if(!m){ms.textContent=v?T('Esse não é o link do telemóvel.','That is not the phone link.'):T('Cola primeiro o link que copiaste no telemóvel.','Paste the link from your phone first.');return;}if(code.length!==6){ms.textContent=T('Escreve os 6 números do código.','Type the 6 digits.');$('w133c').focus();return;}
+   ms.textContent=T('A verificar…','Checking…');try{const enc=decodeURIComponent(escape(atob(m[1].replace(/-/g,'+').replace(/_/g,'/'))));const o=JSON.parse(await window.crypt122.decrypt(enc,code));if(Date.now()>o.x){ms.textContent=T('Este código já passou os 10 minutos. No telemóvel carrega «↻ Gerar outro código» e copia o link outra vez.','Code expired. Make a new one on the phone.');return;}
+    d.set122=Object.assign(d.set122||{},{ghRepo:o.r,ghTok:o.t});try{localStorage.setItem('sp_bkpw122',o.p);}catch(_){}S().sync=1;S().auto=1;S().dev='web';save();try{history.replaceState(null,'',location.pathname);}catch(_){}ms.textContent=T('Ligado! A trazer os teus dados…','Connected! Bringing your data…');setTimeout(()=>{try{sheet125.close();}catch(_){}sync(true);},500);}catch(e){ms.textContent=T('Código errado (ou link de outro código). Confirma os 6 números no telemóvel.','Wrong code (or link from another code).');}return;}
+  if(!ev.target.closest('[data-w133]'))return;d.set122=d.set122||{};d.set122.ghRepo=$('w133r').value.trim();d.set122.ghTok=$('w133t').value.trim();try{localStorage.setItem('sp_bkpw122',$('w133p').value);}catch(_){}S().sync=1;S().dev='web';save();try{sheet125.close();}catch(_){}sync(true);});
+ try{sheet125.open([{t:'🌐 '+T('Ligar ao teu telemóvel','Connect to your phone'),mode:'tmp',el}],0);}catch(_){}setTimeout(()=>{const f=$(hm?'w133c':'w133l');if(f)f.focus();},350);}
+window.webFirst133=webFirst;
 // ---------- recarregar sem voltar a pedir o desbloqueio ----------
 const unl=()=>{try{const ls=$('lockScreen');if(!ls||ls.hidden)sessionStorage.setItem('sp_unl',String(Date.now()));}catch(_){}};
 window.addEventListener('pagehide',()=>{if(document.visibilityState==='visible')unl();});
@@ -11607,7 +11617,7 @@ window.ligar136=ligarSheet;window.mk136=makeLink;
 function ligarBtn(){const g=$('fn133');if(!g||g.querySelector('[data-lgo136]'))return;const h=g.querySelector('b');const html=`<button type="button" class="small" data-lgo136="1" style="width:auto;margin:6px 0 4px">💻 ${T('Ligar o computador','Connect your computer')}</button>`;if(h)h.insertAdjacentHTML('afterend',html);}
 document.addEventListener('click',e=>{if(e.target.closest&&e.target.closest('[data-lgo136]'))ligarSheet();});
 // no computador: abrir o link
-async function fromLink(){const m=String(location.hash||'').match(/ligar=([A-Za-z0-9_-]+)/);if(!m||!window.sheet125)return;const enc=ub64u(m[1]);const el=document.createElement('div');
+async function fromLink(){const m=String(location.hash||'').match(/ligar=([A-Za-z0-9_-]+)/);if(!m||!window.sheet125)return;if(window.webFirst133){webFirst133(true);return;}const enc=ub64u(m[1]);const el=document.createElement('div');
  el.innerHTML=`<p style="margin:0">${T('Escreve o código de 6 números que aparece no telemóvel:','Type the 6-digit code shown on your phone:')}</p><input id="lc136" inputmode="numeric" maxlength="7" autocomplete="one-time-code" style="font-size:28px;letter-spacing:8px;text-align:center;margin:12px 0"><button type="button" data-lc136="go" style="width:100%">🔗 ${T('Ligar e trazer os meus dados','Connect and bring my data')}</button><p class="hint" id="lm136">${T('Depois disto, este navegador fica ligado: não voltas a escrever nada.','After this, this browser stays connected.')}</p>`;
  el.addEventListener('click',async ev=>{if(!ev.target.closest('[data-lc136]'))return;const code=($('lc136').value||'').replace(/\D/g,'');const msg=$('lm136');try{const o=JSON.parse(await window.crypt122.decrypt(enc,code));if(Date.now()>o.x){msg.textContent=T('Este link já passou os 10 minutos. Gera outro no telemóvel.','This link expired. Make a new one on the phone.');return;}
   d.set122=Object.assign(d.set122||{},{ghRepo:o.r,ghTok:o.t});try{localStorage.setItem('sp_bkpw122',o.p);}catch(_){}d.set133=d.set133||{};d.set133.sync=1;d.set133.auto=1;d.set133.dev='web';save();try{history.replaceState(null,'',location.pathname);}catch(_){}msg.textContent=T('Ligado! A trazer os teus dados…','Connected! Bringing your data…');setTimeout(()=>{try{sheet125.close();}catch(_){}window.sync133&&sync133(true);},600);}catch(e){msg.textContent=T('Código errado. Confirma os 6 números no telemóvel.','Wrong code. Check the 6 digits on your phone.');}});
