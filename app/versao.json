@@ -1,16 +1,68 @@
 {
- "versao": "1.4.69",
+ "versao": "1.4.70",
  "ficheiro": "index.html",
- "sha256": "acea56c0f842d40f6876e9262e3e258cabc77a60d29fc1be44466944aba46357",
- "novidades": "Avisos no telemóvel com as opções de volta.",
+ "sha256": "c8f167c78a37c251962a7a50eece1589d21cb985abc5b9df528071ecf6bce9d8",
+ "novidades": "Ligar o computador, widget com 4 modos, Definições arrumadas e Puff explicado.",
  "itens": [
   {
-   "ic": "🔔",
-   "t": "«Avisos no telemóvel» volta a mostrar as opções",
-   "d": "O cartão estava vazio dentro dos quadrados das Definições; agora mostra Ligar/Desligar, hora, véspera e aviso de teste."
+   "ic": "💻",
+   "t": "Ligar o computador",
+   "d": "Link + código de 6 números: abres no computador, escreves o código e os dados vêm."
+  },
+  {
+   "ic": "📲",
+   "t": "Widget com 4 modos",
+   "d": "Dia, Dinheiro, Hábitos e Puff, ou Automático. KWGT passou para «Avançado»."
+  },
+  {
+   "ic": "🗂",
+   "t": "Definições arrumadas",
+   "d": "Cada opção no tema certo, nomes claros e sem o tema «Outras»."
+  },
+  {
+   "ic": "🐹",
+   "t": "Cartão do Puff explicado",
+   "d": "Diz porque está feliz ou preocupado, quantos pontos faltam e de onde vêm."
+  },
+  {
+   "ic": "⬆️",
+   "t": "Procura de versão ao voltar",
+   "d": "Com «sempre que abro», procura ao voltar à app (a partir de 2 minutos)."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.70",
+   "data": "08/12/2026",
+   "t": "Ligar o computador, widget com 4 modos, Definições arrumadas e Puff explicado.",
+   "itens": [
+    {
+     "ic": "💻",
+     "t": "Ligar o computador",
+     "d": "Link + código de 6 números: abres no computador, escreves o código e os dados vêm."
+    },
+    {
+     "ic": "📲",
+     "t": "Widget com 4 modos",
+     "d": "Dia, Dinheiro, Hábitos e Puff, ou Automático. KWGT passou para «Avançado»."
+    },
+    {
+     "ic": "🗂",
+     "t": "Definições arrumadas",
+     "d": "Cada opção no tema certo, nomes claros e sem o tema «Outras»."
+    },
+    {
+     "ic": "🐹",
+     "t": "Cartão do Puff explicado",
+     "d": "Diz porque está feliz ou preocupado, quantos pontos faltam e de onde vêm."
+    },
+    {
+     "ic": "⬆️",
+     "t": "Procura de versão ao voltar",
+     "d": "Com «sempre que abro», procura ao voltar à app (a partir de 2 minutos)."
+    }
+   ]
+  },
   {
    "v": "1.4.69",
    "data": "08/12/2026",
