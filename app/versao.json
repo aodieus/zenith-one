@@ -1,6 +1,6 @@
 {
- "versao": "1.4.55",
+ "versao": "1.4.56",
  "ficheiro": "index.html",
- "sha256": "d2a1097341e0553c39968a456c0fd8c80b27c75941833878ff9dd2a2ba4d7404",
- "novidades": "Início: as linhas dobradas (Cofre, A receber, A seguir e «Mais no Início») abrem o cartão logo por baixo da linha tocada."
+ "sha256": "746b62dacd8c71e0450004bfef5763946113376c0f72129e78b8197a328dd064",
+ "novidades": "Quadrados que abrem numa folha em toda a app, capa do Perfil à escolha, frequência das atualizações, Zeni sem tapar, receitas por confirmar, datas curtas, botões maiores, separadores juntos e Matriz automática."
 }
