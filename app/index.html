@@ -5,7 +5,7 @@
 <script>
 /* Zenith One — arranque com atualização automática (v1.4.49). Se houver uma versão mais nova guardada no telemóvel, entra nela; se falhar, volta à versão instalada. */
 (function(){try{
- var BV='1.4.54';
+ var BV='1.4.55';
  if(window.__zuInner){return;}
  window.__zuBase=BV;
  var ls=window.localStorage;if(!ls||!window.indexedDB)return;
@@ -471,7 +471,7 @@ footer{text-align:center;color:var(--muted);font-size:11px;line-height:1.4;paddi
 </section>
 <section class="tab" id="credito"></section>
 </main>
-<footer>Dados só neste dispositivo. Faz backups regularmente.<br>© 2026 Diego Pires Silva · Zenith One · v1.4.54<br><em>A vida muda. Atualiza.</em></footer>
+<footer>Dados só neste dispositivo. Faz backups regularmente.<br>© 2026 Diego Pires Silva · Zenith One · v1.4.55<br><em>A vida muda. Atualiza.</em></footer>
 
 <script>
 try{if(localStorage.getItem("sp_theme")==="dark")document.documentElement.dataset.theme="dark";}catch(e){}const LK='sistema_pessoal_lang';let LANG='pt';try{LANG=localStorage.getItem(LK)==='en'?'en':'pt';}catch(e){}
@@ -3928,7 +3928,7 @@ document.addEventListener('click',e=>{const p=e.target.closest&&e.target.closest
 
 // ================= 4) Voltar ao mesmo sítio =================
 const PK='sp_pos57';let POS={};try{POS=JSON.parse(localStorage.getItem(PK)||'{}')||{};}catch(e){POS={};}
-const MEMV='1.4.54';if(POS.v!==MEMV)POS={v:MEMV};POS.y=POS.y||{};POS.g=POS.g||{};POS.t=POS.t||{};POS.gt=POS.gt||{};
+const MEMV='1.4.55';if(POS.v!==MEMV)POS={v:MEMV};POS.y=POS.y||{};POS.g=POS.g||{};POS.t=POS.t||{};POS.gt=POS.gt||{};
 const fresh=t=>{let m=35;try{const q=localStorage.getItem('sp_memmin');if(q!==null)m=+q;}catch(e){}return m<0||(m>0&&!!t&&Date.now()-t<m*60000);};
 const savePos=()=>{try{localStorage.setItem(PK,JSON.stringify(POS));}catch(e){}};
 const grpOf=n=>{const g=GROUPS.find(g=>g[2].some(t=>t[0]===n));return g?g[0]:null;};
@@ -5648,7 +5648,7 @@ emprestimos:['Empréstimos','Loans',[
 ['Perfil elegante 👤','Capa no topo com a foto grande por cima. Toca na foto (ou no ✏️) para: editar dados, mudar a foto, mudar a frase ou tirar a foto. Por baixo do nome: dias bons, nível e conquistas — toca em cada um para saber o que é. «✨ O teu ano» em quadrados: o teu ano, dívidas a zero, loja do ano e o mês passado. Medalhas: ao ganhares uma (ou ao tocares nela) aparece o porquê — por exemplo, a quem pagaste e quando o empréstimo fechou.','Elegant profile 👤','Cover, photo menu, stats, year tiles, why of medals.'],
 ['Definições por temas ⚙️','Definições abre com uma pesquisa e 12 quadrados: Aparência e idioma, Início e cartões, Dinheiro/cofre/limites, Contenção e desafios, Perfil e Eu, Contactos e aniversários, Avisos no telemóvel, Mundo e «Hoje», Automação, Backup/GitHub/atualizações, Bloqueio e privacidade, Módulos e ordem. Toca num quadrado para ver só essas definições; «← Temas» volta. «Ver tudo de seguida» mostra a página toda como antes. Nada foi apagado, só arrumado. Para voltar ao modo antigo, desliga «Definições por temas».','Settings by topic ⚙️','Search + 12 topics; nothing removed.'],
 ['Ordenar separadores ⇅','Definições → Módulos → «⇅ Ordenar separadores (arrastar)». Abre uma janela com todos os separadores por grupo: arrasta pela pega ⠿, ou usa ↑ ↓; o 👁 mostra ou esconde. Guarda logo. As setas e as caixas que já existiam continuam lá, e agora a página não salta quando mudas a ordem.','Order tabs ⇅','Drag window.'],
-['Início arrumado 🧭','O Início segue uma ordem fixa por perguntas: 1) Como estou — o cartão Olá (foto, frase, céu, dias bons, nível) com o humor e o tempo lado a lado; 2) ⚡ Agora — os números que deslizas e, por baixo, as ações do «Hoje (automático)» (＋ passa para tarefas, ✓ feito, ✕ não mostrar mais esse tipo); 3) Dinheiro — o «Pode gastar» e, dobrados por baixo, o Cofre e limite do mês, o «A receber» e o «A seguir» (toca numa linha para abrir); 4) 🗓 O teu dia — «Agora» e as 3 tarefas seguintes («ver todas» mostra o resto) e a linha 🎯 das três prioridades (leva ao Foco); 5) «Mais no Início» — todos os outros cartões, cada um numa linha que abres com um toque. Nada saiu: o «Personalizar ordem» continua a mandar dentro de cada parte. Desliga em Definições → Início → Arrumação para voltar ao Início antigo. O 🙈 esconde agora também os valores do Agora e do «Hoje (automático)».','Tidy Home 🧭','Fixed order by questions; nothing removed.'],
+['Início arrumado 🧭','O Início segue uma ordem fixa por perguntas: 1) Como estou — o cartão Olá (foto, frase, céu, dias bons, nível) com o humor e o tempo lado a lado; 2) ⚡ Agora — os números que deslizas e, por baixo, as ações do «Hoje (automático)» (＋ passa para tarefas, ✓ feito, ✕ não mostrar mais esse tipo); 3) Dinheiro — o «Pode gastar» e, dobrados por baixo, o Cofre e limite do mês, o «A receber» e o «A seguir» (toca numa linha e o cartão abre logo por baixo dela; toca outra vez para fechar); 4) 🗓 O teu dia — «Agora» e as 3 tarefas seguintes («ver todas» mostra o resto) e a linha 🎯 das três prioridades (leva ao Foco); 5) «Mais no Início» — todos os outros cartões, cada um numa linha que abres com um toque. Nada saiu: o «Personalizar ordem» continua a mandar dentro de cada parte. Desliga em Definições → Início → Arrumação para voltar ao Início antigo. O 🙈 esconde agora também os valores do Agora e do «Hoje (automático)».','Tidy Home 🧭','Fixed order by questions; nothing removed.'],
 ['Definições v2 ⚙️','Definições abre com: 🔍 pesquisa; «Rápido» (esconder valores, tema escuro, bloqueio, backup agora); e 10 temas em lista, cada um a dizer o que tem dentro: Aspeto e Zeni, Início, Dinheiro, Pessoas e empréstimos, Eu e Perfil, Mundo e Hoje, Avisos, Automação e GitHub, Privacidade, Separadores. Dentro de um tema, cada grupo está dobrado com um resumo («3 de 5 ligadas») — toca para abrir. Os interruptores ficam à direita. «Ver tudo de seguida» mostra a página toda como antes. O cartão antigo «Atualizações» fica escondido (repões em Início → Arrumação); as atualizações automáticas estão em Automação.','Settings v2 ⚙️','Quick toggles, 10 topics, folded groups.'],
 ['Análise num separador 📊','Em Análise, Estatísticas, Gastos, Saldo, Previsão, Fluxo, Crédito e Património passam a ser um só separador «Análise» com filtros no topo (Resumo, Gastos, Saldo…). O separador lembra-se do último filtro. Os separadores antigos continuam a existir (podes voltar ao modo antigo em Definições → Início → Arrumação).','One Analysis tab 📊','Filters instead of 7 tabs.'],
 ['Páginas longas ↕️','Orçamentos, Empréstimos e Planeamento têm no topo filtros «saltar para» com o nome de cada cartão: toca e vais direto. Os dois primeiros cartões ficam abertos; os outros mostram só o título — toca no título para abrir. Em Orçamentos, as «Subscrições e recorrentes» aparecem como atalho para o Planeamento (onde está a lista completa); «ver aqui» mostra o cartão original. O cartão «Para que serve» no fim das páginas fica escondido (a explicação está no «i»); repões em Definições.','Long pages ↕️','Jump chips, folded cards, shortcuts.'],
@@ -7221,7 +7221,7 @@ window.ord92.open=open;window.ord92.close=close;
 
 // ---------- v1.4.26: sino, empréstimos, Zeni, gastos frequentes, páginas, atualizações ----------
 try{(function(){
-const T=(p,e)=>LANG==='en'?e:p;const $=id=>document.getElementById(id);const APPV='1.4.54';
+const T=(p,e)=>LANG==='en'?e:p;const $=id=>document.getElementById(id);const APPV='1.4.55';
 const st=document.createElement('style');st.textContent=`
 #bp77 .g93{margin:12px 2px 2px;font-size:13px;font-weight:700;letter-spacing:.02em}
 #bp77 .bi77.t1 b{color:#c0392b}html[data-theme="dark"] #bp77 .bi77.t1 b{color:#ff8a7a}
@@ -9973,7 +9973,7 @@ document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest
 try{const _wo=window.open;window.open=function(){ext();return _wo.apply(this,arguments);};}catch(e){}
 window.lockGrace119=()=>{const s=S();return{ext:(+s.grace||0)*60000,idle:(+s.idle||1)*60000};};
 // ===================== ATUALIZAÇÕES AUTOMÁTICAS =====================
-const BASE=window.__zuBase||'1.4.54',RUN=window.__zuRun||'1.4.54';const URLJ=()=>String((S().upUrl||'https://raw.githubusercontent.com/aodieus/zenith-one/main/app/')).replace(/\/?$/,'/');
+const BASE=window.__zuBase||'1.4.55',RUN=window.__zuRun||'1.4.55';const URLJ=()=>String((S().upUrl||'https://raw.githubusercontent.com/aodieus/zenith-one/main/app/')).replace(/\/?$/,'/');
 const cmpV=(a,b)=>{const A=String(a).split('.').map(n=>+n||0),B=String(b).split('.').map(n=>+n||0);for(let i=0;i<Math.max(A.length,B.length);i++){if((A[i]||0)!==(B[i]||0))return(A[i]||0)>(B[i]||0)?1:-1;}return 0;};
 const LS={g:k=>{try{return localStorage.getItem(k);}catch(e){return null;}},s:(k,v)=>{try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v);}catch(e){}}};
 function idb(fn){return new Promise((res,rej)=>{const rq=indexedDB.open('zu',1);rq.onupgradeneeded=()=>rq.result.createObjectStore('f');rq.onerror=()=>rej(rq.error);rq.onsuccess=()=>{try{fn(rq.result,res,rej);}catch(e){rej(e);}};});}
@@ -10545,6 +10545,12 @@ function S(){let s=d.set124;if(!s||typeof s!=='object')s=d.set124={};const D={ar
 window.S124=S;
 const LS={g:k=>{try{return JSON.parse(localStorage.getItem(k)||'null');}catch(e){return null;}},s:(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}};
 const CSS124=`#inicio.ar124.active{display:flex;flex-direction:column}#inicio.ar124>*{width:auto}
+.ixh124 h2{margin:14px 4px 6px!important;font-size:12px!important;letter-spacing:.08em;text-transform:uppercase;color:var(--muted,#5c685e)}
+#inicio.ar124 > .ixr124{display:flex;justify-content:space-between;align-items:center;width:auto;margin:0!important;padding:14px 16px;background:var(--panel,#fff);color:var(--ink,#202820);border:1px solid var(--line,#e5eae4);border-top-width:0;border-radius:0;text-align:left;font-size:15px;font-weight:600;box-shadow:none}
+#inicio.ar124 > .ixr124.f{border-top-width:1px;border-top-left-radius:18px;border-top-right-radius:18px;margin-top:2px!important}#inicio.ar124 > .ixr124.l{border-bottom-left-radius:18px;border-bottom-right-radius:18px;margin-bottom:12px!important}
+#inicio.ar124 > .ixr124 i{font-style:normal;color:var(--muted,#5c685e);transition:transform .2s}#inicio.ar124 > .ixr124.op{background:var(--soft,#eaf1eb);border-bottom-left-radius:0!important;border-bottom-right-radius:0!important;margin-bottom:0!important}#inicio.ar124 > .ixr124.op i{transform:rotate(180deg)}
+#inicio.ar124 > .opn124{margin-top:0!important;margin-bottom:12px!important;border-top-left-radius:0!important;border-top-right-radius:0!important;border-top:0!important;animation:in124 .25s ease}#inicio.ar124 > .opn124 > .fold70b{display:none!important}
+@keyframes in124{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
 #inicio.ar124 #ag123 #au122{border:0!important;box-shadow:none!important;background:none!important;padding:0!important;margin:10px 0 0!important}#inicio.ar124 #ag123 #au122>h2,#inicio.ar124 #ag123 #au122>.fold70b,#inicio.ar124 #ag123 #au122>.hmove{display:none!important}#inicio.ar124 #ag123 #au122.fold70c>*{display:flex!important}
 .hd124{display:none!important}
 .ix124 h2{margin:0 0 2px}.ix124 button.r{display:flex;justify-content:space-between;align-items:center;width:100%;margin:0;padding:11px 2px;background:none;border:0;border-top:1px solid var(--line,#e5eae4);color:var(--ink,#202820);text-align:left;border-radius:0;font-size:14.5px}.ix124 button.r:first-of-type{border-top:0}.ix124 button.r i{font-style:normal;color:var(--muted,#5c685e)}.ix124 button.r.op i{transform:rotate(180deg)}
@@ -10566,23 +10572,25 @@ const titleOf=el=>{const M={per47:'📊 '+T('Resumo: dia, semana e mês','Summar
 const visible=el=>!el.classList.contains('off92')&&getComputedStyle(el).display!=='none'&&(el.textContent||'').trim().length>2;
 function bucket(el){const id=el.id;if(el.classList.contains('zs64'))return 1;if(/^(zs64|helloCard)$/.test(id))return 1;if(id==='backupAlert')return 1;if(id==='ag123'||id==='au122')return 2;if(id==='heroCard')return 3;if(id==='dm124')return 3;if(/^(cf106|rc110)$/.test(id))return 3.5;const h=(el.querySelector(':scope > h2')||{}).textContent||'';if(/A seguir/.test(h))return 3.5;if(id==='dy123')return 4;if(id==='rs124')return 5;if(el.classList.contains('homeTools')||id==='evoBox')return 9;if(el.querySelector(':scope > #homePriorities')&&S().prio)return 8;return 5.5;}
 let busy=false;
+function rowEl(sec,k,t,ord,open){let r=[...sec.querySelectorAll(':scope > .ixr124')].find(x=>x.dataset.ix124===k);if(!r){r=document.createElement('button');r.type='button';r.className='ixr124';r.dataset.ix124=k;sec.appendChild(r);}r.innerHTML=`<span>${esc(t)}</span><i>▾</i>`;r.classList.toggle('op',open);r.style.order=String(ord);r._seen=1;return r;}
 function arrange(){const sec=$('inicio');if(!sec)return;const s=S();if(busy)return;busy=true;try{
- if(!s.arr){sec.classList.remove('ar124');[...sec.children].forEach(c=>{c.style.order='';c.classList.remove('hd124');});['dm124','rs124'].forEach(i=>{const x=$(i);if(x)x.remove();});const au=$('au122'),hc=$('heroCard');if(au&&hc&&au.parentElement!==sec)hc.insertAdjacentElement('afterend',au);return;}
+ if(!s.arr){sec.classList.remove('ar124');sec.querySelectorAll(':scope > .ixr124').forEach(x=>x.remove());[...sec.children].forEach(c=>{c.style.order='';c.classList.remove('hd124','opn124');});['dm124','rs124'].forEach(i=>{const x=$(i);if(x)x.remove();});const au=$('au122'),hc=$('heroCard');if(au&&hc&&au.parentElement!==sec)hc.insertAdjacentElement('afterend',au);return;}
  sec.classList.add('ar124');
  const ag=$('ag123'),au=$('au122');if(ag&&au&&au.parentElement!==ag)ag.appendChild(au);
- let dm=$('dm124');if(!dm){dm=document.createElement('div');dm.id='dm124';dm.className='card ix124';sec.appendChild(dm);}
- let rs=$('rs124');if(!rs){rs=document.createElement('div');rs.id='rs124';rs.className='card ix124';sec.appendChild(rs);}
- const K=[...sec.children];const F3=[],F5=[];
- K.forEach((c,i)=>{const b=bucket(c);c.style.order=String(Math.round(b*100)+i);if(c===dm||c===rs)return;
-  if(b===3.5||b===5.5){const k=keyOf(c);const vis=!c.classList.contains('off92')&&(c.textContent||'').trim().length>2;c.classList.toggle('hd124',!OPEN.has(k));if(vis)(b===3.5?F3:F5).push([k,titleOf(c)]);}
-  else if(b===8)c.classList.add('hd124');else c.classList.remove('hd124');});
- dm.style.order='350';rs.style.order='550';
- const row=([k,t])=>`<button type="button" class="r${OPEN.has(k)?' op':''}" data-ix124="${esc(k)}"><span>${esc(t)}</span><i>▾</i></button>`;
- dm.innerHTML=F3.map(row).join('');dm.classList.toggle('hd124',!F3.length);
- rs.innerHTML=`<h2>${T('Mais no Início','More on Home')}</h2>`+F5.map(row).join('');rs.classList.toggle('hd124',!F5.length);
+ const old=$('dm124');if(old)old.remove();
+ let rs=$('rs124');if(!rs){rs=document.createElement('div');rs.id='rs124';rs.className='ixh124';sec.appendChild(rs);}rs.innerHTML=`<h2>${T('Mais no Início','More on Home')}</h2>`;
+ sec.querySelectorAll(':scope > .ixr124').forEach(x=>x._seen=0);
+ const K=[...sec.children].filter(c=>!c.classList.contains('ixr124')&&c!==rs);let n3=0,n5=0;
+ K.forEach((c,i)=>{const b=bucket(c);c.style.order=String(Math.round(b*100)+i);
+  if(b===3.5||b===5.5){const k=keyOf(c);const vis=!c.classList.contains('off92')&&(c.textContent||'').trim().length>2;const op=OPEN.has(k)&&vis;c.classList.toggle('hd124',!op);c.classList.toggle('opn124',op);if(op)c.classList.remove('fold70c');
+   if(vis){const base=b===3.5?352+2*(n3++):552+2*(n5++);rowEl(sec,k,titleOf(c),base,op);c.style.order=String(base+1);}}
+  else if(b===8)c.classList.add('hd124');else c.classList.remove('hd124','opn124');});
+ sec.querySelectorAll(':scope > .ixr124').forEach(x=>{if(!x._seen)x.remove();});
+ rs.style.order='550';rs.classList.toggle('hd124',!n5);
+ const R=[...sec.querySelectorAll(':scope > .ixr124')].sort((a,b)=>(+a.style.order)-(+b.style.order));R.forEach((r,i)=>{const o=+r.style.order,po=i?+R[i-1].style.order:-9,no=i<R.length-1?+R[i+1].style.order:-9;const grp=o<500?'d':'r';const pg=i&&(po<500?'d':'r')===grp,ng=i<R.length-1&&(no<500?'d':'r')===grp;r.classList.toggle('f',!pg||R[i-1].classList.contains('op'));r.classList.toggle('l',!ng||r.classList.contains('op'));});
 }catch(e){console.error(e);}finally{setTimeout(()=>{busy=false;},0);}}
 window.arrange124=arrange;
-document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-ix124]');if(!b)return;const k=b.dataset.ix124;if(OPEN.has(k))OPEN.delete(k);else OPEN.add(k);LS.s('sp_open124',[...OPEN]);arrange();});
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-ix124]');if(!b)return;const k=b.dataset.ix124;const was=OPEN.has(k);if(was)OPEN.delete(k);else OPEN.add(k);LS.s('sp_open124',[...OPEN]);const y=b.getBoundingClientRect().top;arrange();if(!was){const r=[...document.querySelectorAll('#inicio > .ixr124')].find(x=>x.dataset.ix124===k);if(r){const dy=r.getBoundingClientRect().top-y;if(Math.abs(dy)>2)window.scrollBy(0,dy);}}});
 let tA=null;const moI=new MutationObserver(()=>{if(busy)return;clearTimeout(tA);tA=setTimeout(()=>{try{if(curTab==='inicio')arrange();}catch(e){}},60);});
 setTimeout(()=>{const i=$('inicio');if(i)moI.observe(i,{childList:true});},700);
 // cartão Olá: humor e tempo lado a lado
