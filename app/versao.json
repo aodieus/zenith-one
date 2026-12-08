@@ -1,6 +1,126 @@
 {
- "versao": "1.4.56",
+ "versao": "1.4.57",
  "ficheiro": "index.html",
- "sha256": "746b62dacd8c71e0450004bfef5763946113376c0f72129e78b8197a328dd064",
- "novidades": "Quadrados que abrem numa folha em toda a app, capa do Perfil à escolha, frequência das atualizações, Zeni sem tapar, receitas por confirmar, datas curtas, botões maiores, separadores juntos e Matriz automática."
+ "sha256": "7548105f81ea25199ce648f797fb3f05f592b3d5fbee44130d00cf3e9e3c38cf",
+ "novidades": "Botões na mesma linha, atualizações mais claras, capa a toda a altura, relatório «Eu», Definições em quadrados.",
+ "itens": [
+  {
+   "ic": "⋯",
+   "t": "Botões na mesma linha",
+   "d": "ícones redondos e um menu «⋯», listas mais curtas"
+  },
+  {
+   "ic": "⬆️",
+   "t": "Atualizações mais claras",
+   "d": "esta folha, linha do tempo e histórico de versões"
+  },
+  {
+   "ic": "🖼",
+   "t": "Capa a toda a altura",
+   "d": "enquadrar, zoom, altura e escurecer"
+  },
+  {
+   "ic": "🌱",
+   "t": "Relatório «Eu»",
+   "d": "humor, energia, metas, conquistas e 3 ações"
+  },
+  {
+   "ic": "⚙️",
+   "t": "Definições em quadrados",
+   "d": "cada parte abre numa folha, sem descer"
+  },
+  {
+   "ic": "📐",
+   "t": "Separadores sem cortes",
+   "d": "o último já não fica apagado"
+  }
+ ],
+ "historico": [
+  {
+   "v": "1.4.57",
+   "data": "08/12/2026",
+   "t": "Botões na linha, capa, relatório «Eu», Definições em quadrados",
+   "itens": [
+    {
+     "ic": "⋯",
+     "t": "Botões na mesma linha",
+     "d": "ícones redondos e um menu «⋯», listas mais curtas"
+    },
+    {
+     "ic": "⬆️",
+     "t": "Atualizações mais claras",
+     "d": "esta folha, linha do tempo e histórico de versões"
+    },
+    {
+     "ic": "🖼",
+     "t": "Capa a toda a altura",
+     "d": "enquadrar, zoom, altura e escurecer"
+    },
+    {
+     "ic": "🌱",
+     "t": "Relatório «Eu»",
+     "d": "humor, energia, metas, conquistas e 3 ações"
+    },
+    {
+     "ic": "⚙️",
+     "t": "Definições em quadrados",
+     "d": "cada parte abre numa folha, sem descer"
+    },
+    {
+     "ic": "📐",
+     "t": "Separadores sem cortes",
+     "d": "o último já não fica apagado"
+    }
+   ]
+  },
+  {
+   "v": "1.4.56",
+   "data": "08/12/2026",
+   "t": "Quadrados e folha, capa, limpeza da crítica",
+   "itens": [
+    {
+     "ic": "▦",
+     "t": "Quadrados que abrem numa folha"
+    },
+    {
+     "ic": "🖼",
+     "t": "Capa do Perfil"
+    },
+    {
+     "ic": "💶",
+     "t": "Receitas por confirmar"
+    },
+    {
+     "ic": "📅",
+     "t": "Datas curtas"
+    },
+    {
+     "ic": "🧩",
+     "t": "Separadores juntos"
+    },
+    {
+     "ic": "🤖",
+     "t": "Matriz automática"
+    }
+   ]
+  },
+  {
+   "v": "1.4.55",
+   "data": "08/12/2026",
+   "t": "Cartões abrem por baixo da linha",
+   "itens": []
+  },
+  {
+   "v": "1.4.54",
+   "data": "08/12/2026",
+   "t": "Início arrumado, Definições v2, Análise num separador",
+   "itens": []
+  },
+  {
+   "v": "1.4.53",
+   "data": "08/12/2026",
+   "t": "Mundo, Início dinâmico, Perfil elegante",
+   "itens": []
+  }
+ ]
 }
