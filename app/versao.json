@@ -1,21 +1,28 @@
 {
- "versao": "1.4.81",
+ "versao": "1.4.82",
  "ficheiro": "index.html",
- "sha256": "1bf7a98ad6d65fe4ffafb311b8e93098f14aa36596576b845c12774cc0f03441",
- "novidades": "Abertura com o logo azul e bloqueio sem repetir o vídeo",
+ "sha256": "3e71b7d0c4870d9c7d5ac216b1dcf03e311b184f77e5a95a03fd74b8c0443376",
+ "novidades": "Impressão digital na web sem erro falso",
  "itens": [
   {
-   "ic": "🔵",
-   "t": "Abertura sem cortes",
-   "d": "O ecrã de carregamento passa a ser o logo azul (bola no topo) e desvanece para a app, em vez do verde com o círculo."
-  },
-  {
-   "ic": "🔒",
-   "t": "Bloqueio sem repetir o vídeo",
-   "d": "Ao abrir a app o bloqueio mostra o logo parado (continua o splash); ao voltar depois de sair, toca a animação."
+   "ic": "👆",
+   "t": "Impressão digital na web sem erro falso",
+   "d": "Se o navegador não deixar pedir o dedo sozinho, já não aparece erro: tocas em «👆 Impressão digital» e confirma."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.82",
+   "data": "08/12/2026",
+   "t": "Impressão digital na web sem erro falso.",
+   "itens": [
+    {
+     "ic": "👆",
+     "t": "Impressão digital na web sem erro falso",
+     "d": "Se o navegador não deixar pedir o dedo sozinho, já não aparece erro: tocas em «👆 Impressão digital» e confirma."
+    }
+   ]
+  },
   {
    "v": "1.4.81",
    "data": "08/12/2026",
