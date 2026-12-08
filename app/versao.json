@@ -1,26 +1,28 @@
 {
- "versao": "1.4.68",
+ "versao": "1.4.69",
  "ficheiro": "index.html",
- "sha256": "44fee72235ca5cfd7d26f19a1e549f9338777f4bc97b62cd8d513aede532e2b6",
- "novidades": "Atualização ao voltar à app e sincronizar sem recarregar.",
+ "sha256": "acea56c0f842d40f6876e9262e3e258cabc77a60d29fc1be44466944aba46357",
+ "novidades": "Avisos no telemóvel com as opções de volta.",
  "itens": [
   {
-   "ic": "⬆️",
-   "t": "Atualização também ao voltar à app",
-   "d": "Procura versão nova quando voltas à app (não só quando a abres de novo) e de 30 em 30 min com ela aberta."
-  },
-  {
-   "ic": "🔄",
-   "t": "Sincronizar sem recarregar",
-   "d": "A página já não recarrega; o que foi apagado num aparelho já não volta do outro."
-  },
-  {
-   "ic": "🧭",
-   "t": "Modo simples com 10",
-   "d": "Junta a Saúde financeira e o Backup (continua desligado por defeito)."
+   "ic": "🔔",
+   "t": "«Avisos no telemóvel» volta a mostrar as opções",
+   "d": "O cartão estava vazio dentro dos quadrados das Definições; agora mostra Ligar/Desligar, hora, véspera e aviso de teste."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.69",
+   "data": "08/12/2026",
+   "t": "Avisos no telemóvel com as opções de volta.",
+   "itens": [
+    {
+     "ic": "🔔",
+     "t": "«Avisos no telemóvel» volta a mostrar as opções",
+     "d": "O cartão estava vazio dentro dos quadrados das Definições; agora mostra Ligar/Desligar, hora, véspera e aviso de teste."
+    }
+   ]
+  },
   {
    "v": "1.4.68",
    "data": "08/12/2026",
