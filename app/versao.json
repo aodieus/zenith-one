@@ -1,16 +1,38 @@
 {
- "versao": "1.4.80",
+ "versao": "1.4.81",
  "ficheiro": "index.html",
- "sha256": "922e56466be5294cecb479ef17eda467b37c80edce95bec2b3def13bc0aca533",
- "novidades": "Novo ecrã de bloqueio com o logo animado",
+ "sha256": "1bf7a98ad6d65fe4ffafb311b8e93098f14aa36596576b845c12774cc0f03441",
+ "novidades": "Abertura com o logo azul e bloqueio sem repetir o vídeo",
  "itens": [
   {
+   "ic": "🔵",
+   "t": "Abertura sem cortes",
+   "d": "O ecrã de carregamento passa a ser o logo azul (bola no topo) e desvanece para a app, em vez do verde com o círculo."
+  },
+  {
    "ic": "🔒",
-   "t": "Novo ecrã de bloqueio da app",
-   "d": "O logo animado (a bola sobe a escada) ocupa o ecrã; por baixo, «Zenith One bloqueado» e o botão 👆 Desbloquear. Funciona sem internet."
+   "t": "Bloqueio sem repetir o vídeo",
+   "d": "Ao abrir a app o bloqueio mostra o logo parado (continua o splash); ao voltar depois de sair, toca a animação."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.81",
+   "data": "08/12/2026",
+   "t": "Abertura com o logo azul.",
+   "itens": [
+    {
+     "ic": "🔵",
+     "t": "Abertura sem cortes",
+     "d": "O ecrã de carregamento passa a ser o logo azul (bola no topo) e desvanece para a app, em vez do verde com o círculo."
+    },
+    {
+     "ic": "🔒",
+     "t": "Bloqueio sem repetir o vídeo",
+     "d": "Ao abrir a app o bloqueio mostra o logo parado (continua o splash); ao voltar depois de sair, toca a animação."
+    }
+   ]
+  },
   {
    "v": "1.4.80",
    "data": "08/12/2026",
