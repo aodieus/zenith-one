@@ -1,31 +1,28 @@
 {
- "versao": "1.4.71",
+ "versao": "1.4.72",
  "ficheiro": "index.html",
- "sha256": "be6167fc155dfe3fcc9d0c6f11aa1c64edfe4455848463663c7db2d6c7a6f6be",
- "novidades": "Sincronizar volta a aparecer, widget mais claro e manual em inglês completo.",
+ "sha256": "ea0bf224d5b753ec35d16249c9d5b8b2913ed1dae3c3a24b5092170d863fbf87",
+ "novidades": "Separadores em inglês (Contacts, World…).",
  "itens": [
   {
-   "ic": "💻",
-   "t": "Sincronizar e Ligar o computador voltam a aparecer",
-   "d": "Em Automação e GitHub (ficavam escondidos em alguns telemóveis)."
-  },
-  {
-   "ic": "📲",
-   "t": "Widget: texto do Automático e contagem",
-   "d": "«Automático (muda com a hora)» com explicação; «Widgets no ecrã» mostra o número."
-  },
-  {
-   "ic": "🔤",
-   "t": "Maiúsculas certas nos temas",
-   "d": "As descrições dos temas começam com maiúscula."
-  },
-  {
    "ic": "🇬🇧",
-   "t": "Manual «i» em inglês completo",
-   "d": "112 secções que estavam resumidas passaram a ter o texto completo em inglês."
+   "t": "Inglês nos separadores",
+   "d": "Contacts, World e os outros separadores já aparecem em inglês; «ponte» passou a «long weekend»."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.72",
+   "data": "08/12/2026",
+   "t": "Separadores em inglês (Contacts, World…).",
+   "itens": [
+    {
+     "ic": "🇬🇧",
+     "t": "Inglês nos separadores",
+     "d": "Contacts, World e os outros separadores já aparecem em inglês; «ponte» passou a «long weekend»."
+    }
+   ]
+  },
   {
    "v": "1.4.71",
    "data": "08/12/2026",
