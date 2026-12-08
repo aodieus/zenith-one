@@ -1,66 +1,66 @@
 {
  "v": 1,
- "at": "2026-12-08T07:40:04.247Z",
+ "at": "2026-12-08T17:41:28.111Z",
  "fontes": {
   "combustiveis": {
    "ok": true,
-   "ms": 1609
+   "ms": 1253
   },
   "previsao": {
    "ok": true,
-   "ms": 709
+   "ms": 671
   },
   "mercados": {
    "ok": true,
-   "ms": 295
+   "ms": 265
   },
   "cambios": {
    "ok": true,
-   "ms": 392
+   "ms": 439
   },
   "euribor": {
    "ok": false,
-   "erro": "This operation was aborted"
+   "erro": "HTTP 503"
   },
   "inflacao": {
    "ok": true,
-   "ms": 1193
+   "ms": 1167
   },
   "dormidas": {
    "ok": true,
-   "ms": 230
+   "ms": 225
   },
   "rss:portugal": {
    "ok": true,
-   "ms": 401
+   "ms": 1025
   },
   "rss:economia": {
    "ok": true,
-   "ms": 310
+   "ms": 1443
   },
   "rss:mundo": {
    "ok": true,
-   "ms": 177
+   "ms": 169
   },
   "rss:hotelaria": {
    "ok": true,
-   "ms": 773
+   "ms": 608
   },
   "emprego": {
    "ok": true,
-   "ms": 7291
+   "ms": 6192
   },
   "ipma": {
    "ok": true,
-   "ms": 869
+   "ms": 842
   },
   "renda": {
    "ok": true,
-   "ms": 1956
+   "ms": 1545
   },
   "eventos": {
    "ok": true,
-   "ms": 7107
+   "ms": 7534
   }
  },
  "combustiveis": {
@@ -130,76 +130,76 @@
   {
    "s": "PSI20.LS",
    "n": "PSI",
-   "v": 9688.43,
-   "d": 0.67,
+   "v": 9650.92,
+   "d": -0.39,
    "moeda": "EUR",
-   "at": "2026-12-07T17:05:02.000Z"
+   "at": "2026-12-08T17:05:02.000Z"
   },
   {
    "s": "^GSPC",
    "n": "S&P 500",
-   "v": 7222.54,
-   "d": -1.02,
+   "v": 7236.04,
+   "d": 0.19,
    "moeda": "USD",
-   "at": "2026-12-07T21:37:39.000Z"
+   "at": "2026-12-08T17:41:29.000Z"
   },
   {
    "s": "^STOXX50E",
    "n": "Euro Stoxx 50",
-   "v": 6188.39,
-   "d": -0.21,
+   "v": 6173.87,
+   "d": -0.23,
    "moeda": "EUR",
-   "at": "2026-12-07T17:00:00.000Z"
+   "at": "2026-12-08T17:00:00.000Z"
   },
   {
    "s": "BZ=F",
    "n": "Brent",
-   "v": 89.56,
-   "d": -0.37,
+   "v": 89.74,
+   "d": -0.17,
    "moeda": "USD",
-   "at": "2026-12-08T07:30:01.000Z"
+   "at": "2026-12-08T17:31:21.000Z"
   },
   {
    "s": "GC=F",
    "n": "Ouro",
-   "v": 3807.8,
-   "d": 0.61,
+   "v": 3799.7,
+   "d": 0.39,
    "moeda": "USD",
-   "at": "2026-12-08T07:30:01.000Z"
+   "at": "2026-12-08T17:31:23.000Z"
   },
   {
    "s": "BTC-EUR",
    "n": "Bitcoin",
-   "v": 43744.94,
-   "d": 0.33,
+   "v": 43133.1,
+   "d": -1.08,
    "moeda": "EUR",
-   "at": "2026-12-08T07:40:00.000Z"
+   "at": "2026-12-08T17:41:24.000Z"
   }
  ],
  "cambios": [
   {
    "c": "BRL",
-   "v": 6.1798,
-   "d": 0.31,
-   "at": "2026-12-07"
+   "v": 6.2513,
+   "d": 1.16,
+   "at": "2026-12-08"
   },
   {
    "c": "CHF",
-   "v": 0.9259,
-   "d": 0.39,
-   "at": "2026-12-07"
+   "v": 0.9278,
+   "d": 0.21,
+   "at": "2026-12-08"
   },
   {
    "c": "GBP",
-   "v": 0.8367,
-   "d": 0.31,
-   "at": "2026-12-07"
+   "v": 0.8349,
+   "d": -0.22,
+   "at": "2026-12-08"
   },
   {
    "c": "USD",
-   "v": 1.0865,
-   "d": 0.59,
-   "at": "2026-12-07"
+   "v": 1.0846,
+   "d": -0.17,
+   "at": "2026-12-08"
   }
  ],
  "euribor": [
@@ -207,6 +207,12 @@
    "m": "3",
    "v": 2.7874762,
    "d": 0.153,
+   "at": "2026-11"
+  },
+  {
+   "m": "6",
+   "v": 3.032619,
+   "d": 0.058,
    "at": "2026-11"
   }
  ],
@@ -226,34 +232,34 @@
    "url": "https://www.rtp.pt/noticias/rss/pais",
    "itens": [
     {
-     "t": "\"Incidente de cibersegurança\". Ataque informático paralisa portal do Ministério da Justiça",
-     "url": "https://www.rtp.pt/noticias/pais/incidente-de-ciberseguranca-ataque-informatico-paralisa-portal-do-ministerio-da-justica_n1784029",
-     "txt": "A Polícia Judiciária está a investigar o ataque ao portal do órgão do Governo, levado a cabo por uma entidade que se identifica como Gothic Panda Entreprises.",
-     "at": "2026-12-08T07:26:26.000Z"
+     "t": "Privatização da TAP. Ventura acusa Montenegro de \"amadorismo\" e de criar \"nova crise artificial\"",
+     "url": "https://www.rtp.pt/noticias/pais/privatizacao-da-tap-ventura-acusa-montenegro-de-amadorismo-e-de-criar-nova-crise-artificial_n1784139",
+     "txt": "Para André Ventura a declaração do secretário de Estado sobre a TAP mostra \"amadorismo e uma brutal irresponsabilidade na governação do país\". O líder do Chega acusa Luís Montenegro de se ter especializado em criar \"cortinas de fumo políticas para desviar atenções\".",
+     "at": "2026-12-08T17:05:57.000Z"
     },
     {
-     "t": "Entrevista RTP. Governo regional dos Açores prioriza apoio às famílias e recuperação do danos",
-     "url": "https://www.rtp.pt/noticias/pais/entrevista-rtp-governo-regional-dos-acores-prioriza-apoio-as-familias-e-recuperacao-do-danos_n1783999",
-     "txt": "José Manuel Bolieiro sublinha que a prioridade, neste momento, garantir apoios \"às famílias, às pessoas e à recuperação dos danos nos vários domínios\", depois do mau tempo que assolou a ilha de São Miguel, no sábado. Apesar dos novos alertas para terça-feira, o presidente do Governo Regional garante, em entrevista à RTP Notícias, que a população está habituada aos \"fenómenos extremos\", destacando a \"prestação do IPMA\" na prevenção.",
-     "at": "2026-12-07T22:14:20.000Z"
+     "t": "Portais \"muito desatualizados\" podem explicar ataques a sites do Estado português",
+     "url": "https://www.rtp.pt/noticias/pais/portais-muito-desatualizados-podem-explicar-ataques-a-sites-do-estado-portugues_n1784128",
+     "txt": "O Movimento Cidadãos pela Cibersurança tem atribuído o ataque a sites portugueses ao Panda Gótico, embora não se saiba se se trata de um indivíduo apenas ou de um grupo organizado. O especialista Rui Martins admitiu à RTP que uma das maiores suscetibilidades é a falta de atualização dos softwares.",
+     "at": "2026-12-08T16:32:18.000Z"
     },
     {
-     "t": "Mais de 80 famílias da Ribeira Grande formalizaram hoje pedidos de apoio",
-     "url": "https://www.rtp.pt/noticias/pais/mais-de-80-familias-da-ribeira-grande-formalizaram-hoje-pedidos-de-apoio_n1783965",
-     "txt": "Mais de 80 famílias do concelho açoriano da Ribeira formalizaram hoje pedidos de apoio junto da Câmara relativos a danos sofridos pelo mau tempo que assolou a ilha de São Miguel no sábado, disse o presidente do município.",
-     "at": "2026-12-07T22:08:08.000Z"
+     "t": "Ministra do Ambiente defende que partilha recursos de água entre países têm de ser melhor coordenados",
+     "url": "https://www.rtp.pt/noticias/mundo/ministra-do-ambiente-defende-que-partilha-recursos-de-agua-entre-paises-tem-de-ser-melhor-coordenados_n1784134",
+     "txt": "A ministra do Ambiente defende que os países que partilham recursos de água têm de coordenar melhor a gestão, preparar mais respostas conjuntas para situações de seca ou cheias.",
+     "at": "2026-12-08T16:30:42.000Z"
     },
     {
-     "t": "Tribunal reagenda para janeiro novo julgamento da derrocada de estrada em Borba",
-     "url": "https://www.rtp.pt/noticias/pais/tribunal-reagenda-para-janeiro-novo-julgamento-da-derrocada-de-estrada-em-borba_n1783940",
-     "txt": "O novo julgamento do processo da derrocada de uma estrada em Borba, no distrito de Évora, que provocou cinco mortos em 2018, começa no dia 11 de janeiro do próximo ano, revelou hoje fonte judicial.",
-     "at": "2026-12-07T22:06:32.000Z"
+     "t": "Ciberataque ao Ministério da Justiça. Portais estão \"muito desatualizados\"",
+     "url": "https://www.rtp.pt/noticias/pais/ciberataque-ao-ministerio-da-justica-portais-estao-muito-desatualizados_v1784100",
+     "txt": "\"Como é que o Estado português se permite ter tantos sites desatualizados quando recebeu tantos milhões do PRR e não os aproveitou para atualizar sistematicamente\", questionou Rui Martins, do Movimento Cidadãos pela Cibersegurança, em entrevista à RTP.",
+     "at": "2026-12-08T14:22:47.000Z"
     },
     {
-     "t": "Astérix e Obélix enfrentam uma nova aventura no Reino da Núbia",
-     "url": "https://www.rtp.pt/noticias/pais/asterix-e-obelix-enfrentam-uma-nova-aventura-no-reino-da-nubia_n1783997",
-     "txt": "Rui Unas e João Catarré são as novas vozes portuguesas dos heróis gauleses, numa história marcada por uma poção mágica que transforma os adultos em crianças.",
-     "at": "2026-12-07T21:56:13.000Z"
+     "t": "Portugal administrou mais de 3,3 milhões de vacinas contra a gripe e a covid-19",
+     "url": "https://www.rtp.pt/noticias/pais/portugal-administrou-mais-de-3-3-milhoes-de-vacinas-contra-a-gripe-e-a-covid-19_n1784089",
+     "txt": "Portugal administrou mais de 3,3 milhões de vacinas contra a gripe e contra a covid-19 desde o início da campanha de vacinação sazonal em 30 setembro, segundo dados da Direção-Geral da Saúde (DGS) hoje divulgados.",
+     "at": "2026-12-08T13:32:12.000Z"
     }
    ]
   },
@@ -262,34 +268,34 @@
    "url": "https://eco.sapo.pt/feed/",
    "itens": [
     {
-     "t": "Mau tempo. Presidente do Governo dos Açores vai escrever à Comissão Europeia",
-     "url": "https://eco.sapo.pt/2026/12/07/mau-tempo-presidente-do-governo-dos-acores-vai-escrever-a-comissao-europeia/",
-     "txt": "O presidente do Governo dos Açores, José Manuel Bolieiro, vai escrever ao vice-presidente da Comissão Europeia Raffaele Fitto para sinalizar as \"especificidades\" financeiras do mau tempo que atingiu a ilha de São Miguel, sábado. Questionado esta segunda-feira se, dado o volume financeiro dos prejuízos causados pela intempérie que atingiu no sábado a ilha de São […]",
-     "at": "2026-12-07T20:53:36.000Z"
+     "t": "Venda de 100% da TAP. Ventura acusa Governo de \"desespero\" por encaixar dinheiro",
+     "url": "https://eco.sapo.pt/2026/12/08/venda-de-100-da-tap-ventura-acusa-governo-de-desespero-por-encaixar-dinheiro/",
+     "txt": "O líder do Chega acusa o Governo de estar \"desesperado para encaixar dinheiro\" na sequência do anúncio de que o Executivo de Luís Montenegro pretende avançar rapidamente com a privação da TAP, na totalidade do seu capital. \"O Governo está ou desesperado para encaixar dinheiro – e por isso quer fazer uma venda da TAP […]",
+     "at": "2026-12-08T17:05:43.000Z"
     },
     {
-     "t": "Brasil anuncia novo pacote com cortes na despesa e impostos sobre banca e ‘big techs’",
-     "url": "https://eco.sapo.pt/2026/12/07/brasil-anuncia-novo-pacote-com-cortes-na-despesa-e-impostos-sobre-banca-e-big-techs/",
-     "txt": "O Governo brasileiro anunciou esta segunda-deira um segundo pacote de medidas para equilibrar as contas públicas em 2027, que inclui cortes na despesa, um aumento de impostos sobre a banca e uma contribuição sobre as grandes tecnológicas. O pacote foi apresentado em conferência de imprensa, em Brasília, pelos ministros da Fazenda (Finanças), Dario Durigan, e […]",
-     "at": "2026-12-07T20:44:45.000Z"
+     "t": "Alameda Turquesa volta a \"Emily in Paris\". \"Queremos demonstrar que é possível construir marca de luxo a partir de Portugal\"",
+     "url": "https://eco.sapo.pt/2026/12/08/alameda-turquesa-volta-a-emily-in-paris-queremos-demonstrar-que-e-possivel-construir-marca-de-luxo-a-partir-de-portugal/",
+     "txt": "Esta Consoada, quando a Netflix estrear a sexta e última temporada da série \"Emily in Paris\", a partir de Coimbra, onde está sedeada, a Alameda Turquesa estará de olhos postos nos pés das protagonistas. Ambas vão usar sapatos da marca de luxo portuguesa (mais uma vez). \"A Emily e a Mindy voltam a usar Alameda […]",
+     "at": "2026-12-08T15:38:25.000Z"
     },
     {
-     "t": "Trump ameaça retirar tropas da Europa e suspender ajuda externa à Ucrânia se Governo paralisar",
-     "url": "https://eco.sapo.pt/2026/12/07/trump-ameaca-retirar-tropas-da-europa-e-suspender-ajuda-externa-a-ucrania-se-governo-paralisar/",
-     "txt": "O Presidente norte-americano ameaçou esta segunda-feira retirar tropas dos Estados Unidos estacionadas em várias regiões do mundo, nomeadamente na Europa, e suspender a ajuda externa, incluindo à Ucrânia, caso o Congresso não consiga evitar uma paralisação da administração federal. \"Se os democratas provocarem uma paralisação do Governo, seremos obrigados a retirar as nossas tropas da […]",
-     "at": "2026-12-07T20:27:10.000Z"
+     "t": "Icónico blusão de Michael Jackson usado no videoclipe ‘Thriller’ foi vendido por 13,3 milhões de dólares",
+     "url": "https://eco.sapo.pt/2026/12/08/iconico-blusao-de-michael-jackson-usado-no-videoclipe-thriller-foi-vendido-por-133-milhoes-de-dolares/",
+     "txt": "O icónico blusão de cabedal vermelho que o cantor Michael Jackson usou no seu famoso videoclipe ‘Thriller’ foi vendido pelo valor recorde de 13,3 milhões de dólares (12,1 milhões de euros). O blusão, que é uma das peças de vestuário mais célebres da história da cultura ‘pop’, foi adquirido por um comprador anónimo através da […]",
+     "at": "2026-12-08T15:34:30.000Z"
     },
     {
-     "t": "Dos juros à IA, o que defende o próximo presidente do BCE",
-     "url": "https://eco.sapo.pt/especiais/dos-juros-a-ia-o-que-defende-o-proximo-presidente-do-bce/",
-     "txt": "Durante cerca de duas horas, Pablo Hernández de Cos foi testado (e com nota positiva) no Parlamento Europeu nos mais diversos temas, desde a política monetária aos desequilíbrios orçamentais na Zona Euro até ao impacto da Inteligência Artificial e do Euro Digital. Estas são as ideias do próximo presidente do Banco Central Europeu (BCE).Pablo Hernandéz […]",
-     "at": "2026-12-07T20:11:02.000Z"
+     "t": "Bruxelas aprova alargamento de apoios às empresas portuguesas pelos custos do carbono",
+     "url": "https://eco.sapo.pt/2026/12/08/bruxelas-aprova-alargamento-de-apoios-as-empresas-portuguesas-pelos-custos-do-carbono/",
+     "txt": "A Comissão Europeia aprovou esta terça-feira o alargamento de um apoio português de compensação às empresas com elevado consumo energético pelos custos indiretos das emissões de carbono, aumentando a dotação de 150 para 480 milhões de euros até 2030. \"A Comissão Europeia aprovou, ao abrigo das regras da União Europeia em matéria de auxílios estatais, […]",
+     "at": "2026-12-08T15:17:26.000Z"
     },
     {
-     "t": "Empresa de Singapura vai investir cinco mil milhões em centro de dados em Abrantes",
-     "url": "https://eco.sapo.pt/2026/12/07/empresa-de-singapura-vai-investir-cinco-mil-milhoes-em-centro-de-dados-em-abrantes/",
-     "txt": "A DayOne Data Centers planeia investir cerca de cinco mil milhões de euros em Portugal, juntando-se à vaga de investimentos no setor, impulsionada pelo aumento da procura de capacidade informática. O acordo com a Câmara Municipal de Abrantes para desenvolver o projeto no Pego, antiga zona de produção de energia a carvão no centro do […]",
-     "at": "2026-12-07T19:39:56.000Z"
+     "t": "IA, automação cognitiva, futuro do trabalho e do emprego",
+     "url": "https://eco.sapo.pt/especiais/ia-automacao-cognitiva-futuro-do-trabalho-e-do-emprego/",
+     "txt": "O debate público sobre a inteligência artificial oscila entre dois anúncios igualmente confortáveis. O primeiro promete uma abundância que dispensaria escolhas, porque a tecnologia pagaria tudo. O segundo anuncia o fim do trabalho e convida à resignação. Ambos partilham o mesmo erro: Tratam o emprego como uma consequência directa da técnica, quando ele depende, antes […]",
+     "at": "2026-12-08T15:00:05.000Z"
     }
    ]
   },
@@ -298,34 +304,34 @@
    "url": "https://www.rtp.pt/noticias/rss/mundo",
    "itens": [
     {
-     "t": "Congresso do MPLA com atenções centradas no candidato a Presidente de Angola",
-     "url": "https://www.rtp.pt/noticias/mundo/congresso-do-mpla-com-atencoes-centradas-no-candidato-a-presidente-de-angola_n1784026",
-     "txt": "O IX Congresso Ordinário do MPLA arranca, na quarta-feira com as atenções centradas no anúncio do nome do candidato do partido do poder em Angola a Presidente da República.",
-     "at": "2026-12-08T07:38:18.000Z"
+     "t": "Ulrich Siegmund reivindica mandato claro e promete mudanças na utilização dos dinheiros públicos",
+     "url": "https://www.rtp.pt/noticias/mundo/ulrich-siegmund-reivindica-mandato-claro-e-promete-mudancas-na-utilizacao-dos-dinheiros-publicos_n1784135",
+     "txt": "O novo chefe do governo regional alemão, Ulrich Siegmund, reivindica um mandato claro dos eleitores e promete mudanças na utilização dos dinheiros públicos. Pela primeira vez desde a fundação da República Federal da Alemanha, em 1949, um partido de extrema-direita vai liderar o Governo de um estado alemão.",
+     "at": "2026-12-08T16:36:26.000Z"
     },
     {
-     "t": "José Maria Neves inicia segundo mandato presidencial em Cabo Verde",
-     "url": "https://www.rtp.pt/noticias/mundo/jose-maria-neves-inicia-segundo-mandato-presidencial-em-cabo-verde_n1784025",
-     "txt": "José Maria Neves inicia hoje o segundo mandato como Presidente de Cabo Verde, com a tomada de posse marcada para as 10:00 (11:00 em Lisboa), perante a Assembleia Nacional, na cidade da Praia.",
-     "at": "2026-12-08T07:37:38.000Z"
+     "t": "Ministra do Ambiente defende que partilha recursos de água entre países têm de ser melhor coordenados",
+     "url": "https://www.rtp.pt/noticias/mundo/ministra-do-ambiente-defende-que-partilha-recursos-de-agua-entre-paises-tem-de-ser-melhor-coordenados_n1784134",
+     "txt": "A ministra do Ambiente defende que os países que partilham recursos de água têm de coordenar melhor a gestão, preparar mais respostas conjuntas para situações de seca ou cheias.",
+     "at": "2026-12-08T16:30:42.000Z"
     },
     {
-     "t": "Trump chama \"animal\" a menor acusado de matar um imigrante chinês e pede \"retaliações\"",
-     "url": "https://www.rtp.pt/noticias/mundo/trump-chama-animal-a-menor-acusado-de-matar-um-imigrante-chines-e-pede-retaliacoes_n1784021",
-     "txt": "O Presidente norte-americano, Donald Trump, classificou segunda-feira como \"animal\" um menor de 17 anos acusado de espancar até à morte um imigrante chinês no metro de Nova Iorque, pedindo \"retaliações\", independentemente de ser menor de idade.",
-     "at": "2026-12-08T07:37:05.000Z"
+     "t": "Chanceler alemão diz que vitória da extrema-direita é \"profunda rutura\" para o país",
+     "url": "https://www.rtp.pt/noticias/mundo/chanceler-alemao-diz-que-vitoria-da-extrema-direita-e-profunda-rutura-para-o-pais_n1784106",
+     "txt": "O chanceler alemão Friedrich Merz disse hoje que a vitória do partido de extrema-direita Alternativa para a Alemanha (AfD) é \"uma profunda rutura\" para o país e o Presidente alemão pediu respeito pela Constituição.",
+     "at": "2026-12-08T14:40:00.000Z"
     },
     {
-     "t": "Donald Trump prevê mudança política em Cuba \"nos próximos dois anos\"",
-     "url": "https://www.rtp.pt/noticias/mundo/donald-trump-preve-mudanca-politica-em-cuba-nos-proximos-dois-anos_n1784014",
-     "txt": "O Presidente dos Estados Unidos, Donald Trump, afirmou esta segunda-feira que acredita que haverá uma mudança política em Cuba \"nos próximos dois anos\", antes do fim do seu mandato na Casa Branca.",
-     "at": "2026-12-08T07:36:41.000Z"
+     "t": "NASA divulgou primeiras imagens de novo telescópio espacial",
+     "url": "https://www.rtp.pt/noticias/mundo/nasa-divulgou-primeiras-imagens-de-novo-telescopio-espacial_v1784098",
+     "txt": "Mostram Milhões de estrelas, galáxias distantes e grandes nuvens de gás e poeira cósmica.",
+     "at": "2026-12-08T14:00:48.000Z"
     },
     {
-     "t": "Violência no México é mais cruel 20 anos após o início da guerra contra o narcotráfico",
-     "url": "https://www.rtp.pt/noticias/mundo/violencia-no-mexico-e-mais-cruel-20-anos-apos-o-inicio-da-guerra-contra-o-narcotrafico_n1784012",
-     "txt": "A quatro dias de fazer 20 anos do início da guerra contra o narcotráfico no México, a violência mortal continua acima de 2006 e aumentaram as agressões não letais, especialmente contra mulheres e meninas, segundo a organização Data Cívica.",
-     "at": "2026-12-08T07:36:06.000Z"
+     "t": "Regime de Bashar al-Assad caiu há dois anos",
+     "url": "https://www.rtp.pt/noticias/mundo/regime-de-bashar-al-assad-caiu-ha-dois-anos_v1784093",
+     "txt": "Assad foi forçado a fugir da país e os rebeldes assumiram o poder em Damasco. Fechava-se assim o capítulo da guerra iniciada durante a chamada Primavera Árabe.",
+     "at": "2026-12-08T13:46:47.000Z"
     }
    ]
   },
@@ -773,6 +779,14 @@
     "at": "2026-12-07T16:39:37.000Z"
    },
    {
+    "t": "Contrata-se Assistente Dentária(o)",
+    "url": "https://www.net-empregos.com/16342632/contrata-se-assistente-dentaria-o/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;H B S -CLINICAS E OPTICAS LDA&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Saúde / Medicina / Enfermagem&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;8-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Contrata-se Assistente Dentária para Full Time :\n\nPré-Requisitos Obrigatórios - 12 ano \n\nPrivilegiamos : \n\n- Curso ou experiência na área",
+    "cat": "",
+    "loc": "Setubal",
+    "at": "2026-12-08T15:01:54.000Z"
+   },
+   {
     "t": "Fnac Montijo - Supervisor de Serviços",
     "url": "https://www.net-empregos.com/16342621/fnac-montijo-supervisor-de-servicos/",
     "txt": "&lt;b&gt;Empresa: &lt;/b&gt;FNAC DARTY Portugal&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Comercial / Vendas&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;7-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;TUA MISSÃO\nAbordar e acolher, atender e fidelizar o cliente, com isenção, na venda de produtos e serviços FNAC, operacionalizando os procedimentos da loja. Ef",
@@ -875,6 +889,14 @@
     "cat": "",
     "loc": "Sines",
     "at": "2026-12-07T15:00:21.000Z"
+   },
+   {
+    "t": "Precisa-se Funcionário(a) para Quiosque Centro Comercial Almada Fórum,",
+    "url": "https://www.net-empregos.com/16342214/precisa-se-funcionario-a-para-quiosque-centro-comercial-almada-forum/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;FRAGRANCEDREAM, LDA&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Lojas / Comércio / Balcão&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;7-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Procura-se vendedor para integrar a nossa equipa no quiosque de cortinas por medida. Se é apaixonado pelo atendimento ao público e procura um novo desa",
+    "cat": "",
+    "loc": "Almada",
+    "at": "2026-12-07T14:33:58.000Z"
    }
   ]
  },
