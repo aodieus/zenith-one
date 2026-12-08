@@ -1,9 +1,24 @@
 {
- "versao": "1.4.58",
+ "versao": "1.4.59",
  "ficheiro": "index.html",
- "sha256": "b09735f7deb56ac0abdec32622222219a008b2b1bea8bb1a6a73d6ca1d66a65c",
- "novidades": "Registo rápido, categorias que aprendem, resumo da manhã, relatórios arrumados.",
+ "sha256": "eb9ed7cdc9c20ea74a0e958f1f964ce36b2191f5802110d79a9859c8682fe529",
+ "novidades": "Correções nas folhas, no «Hoje» e nas Definições, mais as novidades da 1.4.58.",
  "itens": [
+  {
+   "ic": "🛠",
+   "t": "Folhas corrigidas",
+   "d": "os números do «Hoje» já não ficam em colunas estreitas"
+  },
+  {
+   "ic": "🧹",
+   "t": "Sem «robô do GitHub»",
+   "d": "só «Atualizado às…»"
+  },
+  {
+   "ic": "⚙️",
+   "t": "Definições",
+   "d": "ao voltar a um tema, os quadrados aparecem"
+  },
   {
    "ic": "⚡",
    "t": "Registo rápido",
@@ -41,6 +56,28 @@
   }
  ],
  "historico": [
+  {
+   "v": "1.4.59",
+   "data": "08/12/2026",
+   "t": "Correções nas folhas e nas Definições",
+   "itens": [
+    {
+     "ic": "🛠",
+     "t": "Folhas corrigidas",
+     "d": "os números do «Hoje» já não ficam em colunas estreitas"
+    },
+    {
+     "ic": "🧹",
+     "t": "Sem «robô do GitHub»",
+     "d": "só «Atualizado às…»"
+    },
+    {
+     "ic": "⚙️",
+     "t": "Definições",
+     "d": "ao voltar a um tema, os quadrados aparecem"
+    }
+   ]
+  },
   {
    "v": "1.4.58",
    "data": "08/12/2026",
