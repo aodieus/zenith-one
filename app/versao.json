@@ -1,16 +1,118 @@
 {
- "versao": "1.4.62",
+ "versao": "1.4.63",
  "ficheiro": "index.html",
- "sha256": "68f1f406487acca9f88aa662334885307905ba8d89a2fe0efd4777ef8c596105",
- "novidades": "Saúde financeira já não desaparece ao reorganizar.",
+ "sha256": "ddd45ac891d40d51e6f0c54dd262f33d4b879b5f9098020817860b3060f354af",
+ "novidades": "Subscrições, metas com data, dia em blocos, app web, widget, modo simples e desenho uniforme.",
  "itens": [
   {
-   "ic": "📊",
-   "t": "Saúde financeira não some",
-   "d": "Ao reorganizar ou esconder separadores, a Saúde financeira fica sempre em Análise."
+   "ic": "📈",
+   "t": "Subscrições que sobem",
+   "d": "Aviso quando o preço sobe, «Cancelar no site ↗» e lembrete 2 dias antes de cobrar."
+  },
+  {
+   "ic": "🎯",
+   "t": "Metas com data prevista",
+   "d": "«Ao ritmo atual chegas lá a…», quanto falta por mês e mudar o prazo."
+  },
+  {
+   "ic": "🕘",
+   "t": "O meu dia em blocos",
+   "d": "Na Rotina: Agenda, tarefas e rotinas numa linha do tempo, com «Encaixar» nos espaços livres."
+  },
+  {
+   "ic": "⋯",
+   "t": "Organizar separadores",
+   "d": "«⋯» no fim de cada barra: ordenar à mão ou aplicar a organização proposta (com repor)."
+  },
+  {
+   "ic": "🔄",
+   "t": "App web e sincronização",
+   "d": "A mesma app no computador, com os dados sincronizados e cifrados pelo teu GitHub."
+  },
+  {
+   "ic": "📱",
+   "t": "Widget no ecrã inicial",
+   "d": "Resumo para o KWGT num Gist secreto; atalhos #tab=…"
+  },
+  {
+   "ic": "🧭",
+   "t": "Modo simples e ajuda",
+   "d": "Só 8 separadores (opcional), «i» em 2 níveis e cartão «Primeiros passos»."
+  },
+  {
+   "ic": "📐",
+   "t": "Desenho uniforme",
+   "d": "Botões em 3 tamanhos, cartões e filas alinhados (desliga-se nas Definições)."
+  },
+  {
+   "ic": "🔎",
+   "t": "Pesquisa melhor",
+   "d": "A 🔍 procura também páginas, definições e o manual."
+  },
+  {
+   "ic": "🛠",
+   "t": "Correções",
+   "d": "«Procurar agora» diz sempre o resultado; janelas já não se fecham sozinhas; «Avisos e módulos» sem duplicado; «i» em todas as páginas; manual de cada novidade na página certa."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.63",
+   "data": "08/12/2026",
+   "t": "Subscrições, metas com data, dia em blocos, app web, widget, modo simples e desenho uniforme.",
+   "itens": [
+    {
+     "ic": "📈",
+     "t": "Subscrições que sobem",
+     "d": "Aviso quando o preço sobe, «Cancelar no site ↗» e lembrete 2 dias antes de cobrar."
+    },
+    {
+     "ic": "🎯",
+     "t": "Metas com data prevista",
+     "d": "«Ao ritmo atual chegas lá a…», quanto falta por mês e mudar o prazo."
+    },
+    {
+     "ic": "🕘",
+     "t": "O meu dia em blocos",
+     "d": "Na Rotina: Agenda, tarefas e rotinas numa linha do tempo, com «Encaixar» nos espaços livres."
+    },
+    {
+     "ic": "⋯",
+     "t": "Organizar separadores",
+     "d": "«⋯» no fim de cada barra: ordenar à mão ou aplicar a organização proposta (com repor)."
+    },
+    {
+     "ic": "🔄",
+     "t": "App web e sincronização",
+     "d": "A mesma app no computador, com os dados sincronizados e cifrados pelo teu GitHub."
+    },
+    {
+     "ic": "📱",
+     "t": "Widget no ecrã inicial",
+     "d": "Resumo para o KWGT num Gist secreto; atalhos #tab=…"
+    },
+    {
+     "ic": "🧭",
+     "t": "Modo simples e ajuda",
+     "d": "Só 8 separadores (opcional), «i» em 2 níveis e cartão «Primeiros passos»."
+    },
+    {
+     "ic": "📐",
+     "t": "Desenho uniforme",
+     "d": "Botões em 3 tamanhos, cartões e filas alinhados (desliga-se nas Definições)."
+    },
+    {
+     "ic": "🔎",
+     "t": "Pesquisa melhor",
+     "d": "A 🔍 procura também páginas, definições e o manual."
+    },
+    {
+     "ic": "🛠",
+     "t": "Correções",
+     "d": "«Procurar agora» diz sempre o resultado; janelas já não se fecham sozinhas; «Avisos e módulos» sem duplicado; «i» em todas as páginas; manual de cada novidade na página certa."
+    }
+   ]
+  },
   {
    "v": "1.4.62",
    "data": "08/12/2026",
