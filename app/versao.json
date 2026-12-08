@@ -1,26 +1,28 @@
 {
- "versao": "1.4.64",
+ "versao": "1.4.65",
  "ficheiro": "index.html",
- "sha256": "f9c5494eeeaa19cf2e150dfbb3adabc866c4959b2b2254a36ba8d7698d52f1bc",
- "novidades": "Pesquisa nas Definições a funcionar e menos botões a mais.",
+ "sha256": "90a3508bbad10e32e93fbef2a762547cdbd6db479a848e5e4f7f177e46c6c0d5",
+ "novidades": "Widget com chave própria.",
  "itens": [
   {
-   "ic": "🔎",
-   "t": "Pesquisa nas Definições",
-   "d": "A caixa fica aberta enquanto escreves e só mostra as linhas que batem certo."
-  },
-  {
-   "ic": "⇅",
-   "t": "Organizar separadores",
-   "d": "Saiu o «⋯» das barras; está em Definições → Separadores."
-  },
-  {
-   "ic": "🐾",
-   "t": "Cartão do mascote",
-   "d": "Sem o botão «Personalizar» no Perfil (fica nas Definições)."
+   "ic": "📱",
+   "t": "Chave só para o widget",
+   "d": "Campo próprio para uma chave «classic» só com «gist» (a «my backup» não tem essa opção)."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.65",
+   "data": "08/12/2026",
+   "t": "Widget com chave própria.",
+   "itens": [
+    {
+     "ic": "📱",
+     "t": "Chave só para o widget",
+     "d": "Campo próprio para uma chave «classic» só com «gist» (a «my backup» não tem essa opção)."
+    }
+   ]
+  },
   {
    "v": "1.4.64",
    "data": "08/12/2026",
