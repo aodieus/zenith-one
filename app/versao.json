@@ -1,16 +1,28 @@
 {
- "versao": "1.4.83",
+ "versao": "1.4.84",
  "ficheiro": "index.html",
- "sha256": "5a81398c49ae9128aeec724e52a3891d744d294732d8c9ab966f08d3f44141ef",
- "novidades": "Abertura animada (1,5 s)",
+ "sha256": "93d1260bd5871db105312873b7cf09b55f14c74f77a0e07c7b962bfce86afa86",
+ "novidades": "Animação de abertura visível e sem saltos",
  "itens": [
   {
    "ic": "✨",
-   "t": "Abertura animada",
-   "d": "Ao abrir, a bola sobe a escada (1,5 s) no ecrã azul e desvanece para a app. O bloqueio usa a mesma animação rápida."
+   "t": "Animação de abertura visível e sem saltos",
+   "d": "A bola só começa a subir quando a app acabou de carregar (já não fica escondida atrás do ecrã preto do AppMint). No bloqueio, a animação espera um instante para não saltar."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.84",
+   "data": "08/12/2026",
+   "t": "Animação de abertura visível e sem saltos.",
+   "itens": [
+    {
+     "ic": "✨",
+     "t": "Animação de abertura visível e sem saltos",
+     "d": "A bola só começa a subir quando a app acabou de carregar (já não fica escondida atrás do ecrã preto do AppMint). No bloqueio, a animação espera um instante para não saltar."
+    }
+   ]
+  },
   {
    "v": "1.4.83",
    "data": "08/12/2026",
