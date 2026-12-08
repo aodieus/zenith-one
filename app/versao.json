@@ -1,31 +1,38 @@
 {
- "versao": "1.4.78",
+ "versao": "1.4.79",
  "ficheiro": "index.html",
- "sha256": "f393ec6d64ca760293d3c0e7480a5b7db96f938c67864d652b40baa2ee3117ed",
- "novidades": "Sincronização imediata e silenciosa · foto completa-se · um só nível · tema do sistema",
+ "sha256": "2be3089aeafa17e18d0650c11ade47b1fe27050aecd5f6ea5cb858e0cae841cb",
+ "novidades": "Bloqueio na app web · nível certo logo ao abrir",
  "itens": [
   {
-   "ic": "⚡",
-   "t": "Sincronização logo ao abrir, sem avisos",
-   "d": "Começa ao fim de 1 segundo e só mostra mensagem quando traz alterações ou dá erro."
-  },
-  {
-   "ic": "🖼️",
-   "t": "Foto e campos vazios completam-se",
-   "d": "Se um aparelho tem a foto (ou outro campo) e o outro está vazio, a sincronização preenche o vazio."
+   "ic": "🔐",
+   "t": "Bloqueio na app web",
+   "d": "Ao abrir pede a palavra-passe do backup ou a impressão digital/Windows Hello; bloqueia após 5 min sem mexer ou 1 min fora do separador. Definições → 🔒 Privacidade."
   },
   {
    "ic": "⭐",
-   "t": "Um só nível",
-   "d": "O nível do perfil e o do Puff passam a ser o mesmo (pontos dos últimos 30 dias, explicados no cartão do Puff)."
-  },
-  {
-   "ic": "🌗",
-   "t": "Tema do sistema",
-   "d": "Na web segue o claro/escuro do aparelho. Definições → Aparência: «Seguir o tema do sistema» (também no telemóvel)."
+   "t": "Nível certo logo ao abrir",
+   "d": "Já não aparece primeiro o nível antigo e depois o novo."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.79",
+   "data": "08/12/2026",
+   "t": "Bloqueio na app web.",
+   "itens": [
+    {
+     "ic": "🔐",
+     "t": "Bloqueio na app web",
+     "d": "Ao abrir pede a palavra-passe do backup ou a impressão digital/Windows Hello; bloqueia após 5 min sem mexer ou 1 min fora do separador. Definições → 🔒 Privacidade."
+    },
+    {
+     "ic": "⭐",
+     "t": "Nível certo logo ao abrir",
+     "d": "Já não aparece primeiro o nível antigo e depois o novo."
+    }
+   ]
+  },
   {
    "v": "1.4.78",
    "data": "08/12/2026",

@@ -5,7 +5,7 @@
 <script>
 /* Zenith One — arranque com atualização automática (v1.4.49). Se houver uma versão mais nova guardada no telemóvel, entra nela; se falhar, volta à versão instalada. */
 (function(){try{
- var BV='1.4.78';
+ var BV='1.4.79';
  if(window.__zuInner){return;}
  window.__zuBase=BV;
  var ls=window.localStorage;if(!ls||!window.indexedDB)return;
@@ -471,7 +471,7 @@ footer{text-align:center;color:var(--muted);font-size:11px;line-height:1.4;paddi
 </section>
 <section class="tab" id="credito"></section>
 </main>
-<footer>Dados só neste dispositivo. Faz backups regularmente.<br>© 2026 Diego Pires Silva · Zenith One · v1.4.78<br><em>A vida muda. Atualiza.</em></footer>
+<footer>Dados só neste dispositivo. Faz backups regularmente.<br>© 2026 Diego Pires Silva · Zenith One · v1.4.79<br><em>A vida muda. Atualiza.</em></footer>
 
 <script>
 try{if(localStorage.getItem("sp_theme")==="dark")document.documentElement.dataset.theme="dark";}catch(e){}const LK='sistema_pessoal_lang';let LANG='pt';try{LANG=localStorage.getItem(LK)==='en'?'en':'pt';}catch(e){}
@@ -3928,7 +3928,7 @@ document.addEventListener('click',e=>{const p=e.target.closest&&e.target.closest
 
 // ================= 4) Voltar ao mesmo sítio =================
 const PK='sp_pos57';let POS={};try{POS=JSON.parse(localStorage.getItem(PK)||'{}')||{};}catch(e){POS={};}
-const MEMV='1.4.78';if(POS.v!==MEMV)POS={v:MEMV};POS.y=POS.y||{};POS.g=POS.g||{};POS.t=POS.t||{};POS.gt=POS.gt||{};
+const MEMV='1.4.79';if(POS.v!==MEMV)POS={v:MEMV};POS.y=POS.y||{};POS.g=POS.g||{};POS.t=POS.t||{};POS.gt=POS.gt||{};
 const fresh=t=>{let m=35;try{const q=localStorage.getItem('sp_memmin');if(q!==null)m=+q;}catch(e){}return m<0||(m>0&&!!t&&Date.now()-t<m*60000);};
 const savePos=()=>{try{localStorage.setItem(PK,JSON.stringify(POS));}catch(e){}};
 const grpOf=n=>{const g=GROUPS.find(g=>g[2].some(t=>t[0]===n));return g?g[0]:null;};
@@ -5674,6 +5674,7 @@ emprestimos:['Empréstimos','Loans',[
 ['Modo simples e ajuda 🧭','Em Definições → Aspeto e mascote → «Modo simples e ajuda». Modo simples (desligado por defeito): as barras de separadores mostram só 10 — Início, Rotina, Perfil, Hábitos, Movimentos, Orçamentos, Relatórios, Saúde financeira, Definições e Backup; os outros ficam escondidos (não apagados) e voltam ao desligar. «i» em 2 níveis: o manual abre com as 3 primeiras secções (o essencial) e o botão «📖 Ver o manual completo (+N)» mostra o resto. Primeiros passos: cartão no Início com 8 passos (nome e foto, conta, 1.º movimento, hábito, limite ou orçamento, backup cifrado, mascote, abrir um «i»), cada um com «Ir ›» para o sítio certo; risca sozinho o que já fizeste e desaparece quando está tudo feito. «Esconder este cartão» tira-o; volta a ligar nas Definições.','Simple mode & help 🧭','8 tabs, 2-level help, first steps.'],
 ['Organizar separadores ⇅','Em Definições → Separadores → «⇅ Organizar separadores» → Abrir. Tens duas formas: «⇅ Ordenar e esconder à mão» (arrastas pela pega ⠿ ou usas ↑ ↓ dentro de cada grupo; 👁 esconde ou mostra — esconder não apaga nada) e «💡 Organização proposta», que mostra a ordem que proponho para Dia, Eu, Dinheiro e Análise, a razão e a ordem que tens agora. «✓ Aplicar a proposta» pede confirmação; «↺ Repor a ordem anterior» volta ao que tinhas. Os botões dentro de Análise (Resumo, Gastos, Previsão, Fluxo, Saldo, Património, Crédito) seguem esta mesma ordem.','Organise tabs ⇅','By hand or apply my proposal.'],
 ['Ligar o computador 💻','Em Definições → Automação e GitHub → Sincronizar entre aparelhos → «💻 Ligar o computador». Aparece um link e um código de 6 números. 1) «📤 Partilhar link» (ou 📋 Copiar) e envia-o para ti (WhatsApp, e-mail). 2) Abre o link no computador, escreve o código e carrega «🔗 Ligar e trazer os meus dados». O código vale 10 minutos («↻ Gerar outro código» faz um novo). A chave do GitHub e a palavra-passe vão cifradas dentro do link com o código; sem o código o link não serve para nada, e nada passa por nenhum servidor. Depois disso esse navegador fica ligado e sincroniza sozinho. Em baixo vês os aparelhos ligados e há quanto tempo sincronizaram.','Connect your computer 💻','Link + 6-digit code.'],
+['Bloqueio na app web 🔐','Só no navegador (a app web). Ao abrir pede a impressão digital / Windows Hello (se ativares) ou a palavra-passe do backup. Também bloqueia sozinha quando ficas X minutos sem mexer (por defeito 5) e quando sais do separador mais de X minutos (por defeito 1). Enquanto está bloqueada, tudo fica escondido. Definições → 🔒 Privacidade → «👆 Impressão digital»: ligar/desligar, tempos, «Ativar» a impressão digital, alternativa com palavra-passe e «🔒 Bloquear agora». A impressão digital fica só neste navegador; noutro computador ativas outra vez. No telemóvel continua o bloqueio do AppMint.','Web app lock 🔐','Fingerprint/Windows Hello or password; idle lock.'],
 ['Widget com 4 modos 📲','Em Definições → Início → Widget do ecrã inicial → «O que o widget mostra»: 📅 Dia (tarefas, próximos pagamentos, hábitos, check-in), 💶 Dinheiro («Pode gastar» em grande, a receber, a pagar, gasto de hoje; os euros só aparecem se «Mostrar valores em euros» estiver ligado — senão diz «Dentro/Acima do limite»), 🐹 Hábitos e Puff (hábitos feitos, ✅/☐ de cada um, maior sequência 🔥, nível do mascote, humor) ou 🔄 Automático (manhã Dia, tarde Dinheiro, noite Hábitos). O widget é o do AppMint (grátis): mantém o dedo no ecrã inicial → Widgets → Zenith One. Atualiza quando usas a app. O widget KWGT passou para «🧪 Avançado» em Automação e GitHub (só serve com o KWGT Pro, pago).','Widget with 4 modes 📲','Day, Money, Habits, Auto.'],
 ['Definições arrumadas 🗂','Cada opção está agora no tema onde faz sentido: Subscrições e metas, Registo rápido e categorias e Contenção em 💶 Dinheiro; Dia em blocos e «Agora, O teu dia e Matriz» em 🏠 Início; Trabalho (Net-Empregos) e «Mundo e leitor» em 🌍 Mundo e Hoje; Resumo da manhã e receitas em 🔔 Avisos; Juntar separadores em 🧩 Separadores; Listas e botões e Detalhes de aspeto em 🎨 Aspeto e mascote; Perfil: capa e foto em 👤 Eu e Perfil. Nomes novos: «🪪 Os teus dados», «👤 Página Perfil», «🤝 Registar empréstimos», «📄 Empréstimos: contas e extratos». O tema «Outras» desapareceu. Nada foi apagado.','Settings sorted 🗂','Each option in its theme.'],
 ['Frequência das atualizações ⬆️','Definições → Automação e GitHub → Atualizações automáticas → «Procurar versão nova»: sempre que abro, de 1 em 1 hora, 3 em 3, 6 em 6 (padrão), 12 em 12 ou uma vez por dia. «Procurar agora» continua a procurar na hora.','Update frequency ⬆️','Choose how often.'],
@@ -7246,7 +7247,7 @@ window.ord92.open=open;window.ord92.close=close;
 
 // ---------- v1.4.26: sino, empréstimos, Zeni, gastos frequentes, páginas, atualizações ----------
 try{(function(){
-const T=(p,e)=>LANG==='en'?e:p;const $=id=>document.getElementById(id);const APPV='1.4.78';
+const T=(p,e)=>LANG==='en'?e:p;const $=id=>document.getElementById(id);const APPV='1.4.79';
 const st=document.createElement('style');st.textContent=`
 #bp77 .g93{margin:12px 2px 2px;font-size:13px;font-weight:700;letter-spacing:.02em}
 #bp77 .bi77.t1 b{color:#c0392b}html[data-theme="dark"] #bp77 .bi77.t1 b{color:#ff8a7a}
@@ -9620,7 +9621,7 @@ function setUI(){const g=$('fn97');if(!g||$('fn115'))return;const s=S();const ck
 document.addEventListener('change',e=>{const el=e.target;if(!el||!el.dataset||!el.dataset.s115)return;const s=S();s[el.dataset.s115]=el.checked?1:0;save();toast(el.checked?T('Ligado.','On.'):T('Desligado.','Off.'));if(el.dataset.s115==='on')navSync();home();});
 function navSync(){}
 navSync();
-window.alg115=alg;window.timeline115=timeline;window.letterHome115=home;window.fw115=fw;window.goals115=goals;window.xp115=xp;window.streak115=streak;
+window.alg115=alg;window.timeline115=timeline;window.letterHome115=home;window.fw115=fw;window.goals115=goals;window.xp115=()=>{if(window.lvl129){const L=window.lvl129();return{X:L.xp,lv:L.lv,p:Math.round(L.cur/L.need*100),left:L.need-L.cur};}return xp();};window.streak115=streak;
 const _t=tab;tab=function(name){const r=_t.apply(this,[name].concat([].slice.call(arguments,1)));try{if(curTab==='inicio')home();if(curTab==='definicoes')setUI();}catch(e){console.error(e);}return r;};
 try{home();if(curTab==='definicoes')setUI();}catch(e){}
 })();}catch(e){console.error(e);}
@@ -10049,7 +10050,7 @@ document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest
 try{const _wo=window.open;window.open=function(){ext();return _wo.apply(this,arguments);};}catch(e){}
 window.lockGrace119=()=>{const s=S();return{ext:(+s.grace||0)*60000,idle:(+s.idle||1)*60000};};
 // ===================== ATUALIZAÇÕES AUTOMÁTICAS =====================
-const BASE=window.__zuBase||'1.4.78',RUN=window.__zuRun||'1.4.78';const URLJ=()=>String((S().upUrl||'https://raw.githubusercontent.com/aodieus/zenith-one/main/app/')).replace(/\/?$/,'/');
+const BASE=window.__zuBase||'1.4.79',RUN=window.__zuRun||'1.4.79';const URLJ=()=>String((S().upUrl||'https://raw.githubusercontent.com/aodieus/zenith-one/main/app/')).replace(/\/?$/,'/');
 const cmpV=(a,b)=>{const A=String(a).split('.').map(n=>+n||0),B=String(b).split('.').map(n=>+n||0);for(let i=0;i<Math.max(A.length,B.length);i++){if((A[i]||0)!==(B[i]||0))return(A[i]||0)>(B[i]||0)?1:-1;}return 0;};
 const LS={g:k=>{try{return localStorage.getItem(k);}catch(e){return null;}},s:(k,v)=>{try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v);}catch(e){}}};
 function idb(fn){return new Promise((res,rej)=>{const rq=indexedDB.open('zu',1);rq.onupgradeneeded=()=>rq.result.createObjectStore('f');rq.onerror=()=>rej(rq.error);rq.onsuccess=()=>{try{fn(rq.result,res,rej);}catch(e){rej(e);}};});}
@@ -11710,6 +11711,56 @@ function drawRow(){const h=$('setHide');if(!h)return;let r=$('thsys139');if(!r){
 drawRow();setTimeout(applySys,50);setTimeout(drawRow,1500);
 // ---- nível único (o do Puff) ----
 if(window.lvl129){window.xp115=()=>{const L=window.lvl129();return{X:L.xp,lv:L.lv,p:Math.round(L.cur/L.need*100),left:L.need-L.cur};};}
+
+// ---- bloqueio na app web ----
+if(WEB){
+ const C=()=>{let o={};try{o=JSON.parse(LSg('sp_wl139')||'{}')||{};}catch(_){}return Object.assign({on:1,idle:5,hid:1,pw:1},o);};
+ const setC=o=>LSs('sp_wl139',JSON.stringify(Object.assign(C(),o)));
+ const PWD=()=>LSg('sp_bkpw122')||'';const CID=()=>LSg('sp_wlcid139')||'';
+ const b64=u=>btoa(String.fromCharCode(...new Uint8Array(u))),ub=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+ const canBio=()=>!!(window.PublicKeyCredential&&navigator.credentials&&window.isSecureContext);
+ const usable=()=>C().on&&((CID()&&canBio())||(C().pw&&PWD()));
+ let locked=false,last=Date.now(),hidAt=0;
+ const st=document.createElement('style');st.textContent=`#wl139{position:fixed;inset:0;z-index:2147483000;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:28px;text-align:center;background:radial-gradient(circle at 50% 30%,#1f4a35,#0f1511 72%);color:#e8efe9}#wl139[hidden]{display:none}#wl139 .bx{width:100%;max-width:360px}#wl139 .pf{font-size:60px}#wl139 h2{color:#fff;margin:8px 0 4px;font-size:22px}#wl139 p{opacity:.78;margin:0 0 18px;font-size:14px}#wl139 button{width:100%;padding:14px;border-radius:14px;border:0;font-size:16px;font-weight:600;margin:6px 0;cursor:pointer}#wl139 .g{background:#2f7a52;color:#fff}#wl139 .s{background:#ffffff1a;color:#e8efe9}#wl139 input{width:100%;box-sizing:border-box;padding:13px;border-radius:12px;border:1px solid #ffffff33;background:#ffffff10;color:#fff;font-size:16px;margin:6px 0}#wl139 .er{color:#f3b2a6;min-height:18px;font-size:13px;margin:4px 0}#wl139 .or{opacity:.55;font-size:13px;margin:8px 0}html.wl139 body>*:not(#wl139){visibility:hidden}`;document.head.appendChild(st);
+ const ov=document.createElement('div');ov.id='wl139';ov.hidden=true;document.body.appendChild(ov);
+ function draw(idle){const bio=CID()&&canBio(),pw=C().pw&&PWD();
+  ov.innerHTML=`<div class="bx"><div class="pf">${idle?'🔒':'🐹'}</div><h2>${idle?T('Bloqueado por inatividade','Locked (inactive)'):T('Zenith One bloqueado','Zenith One locked')}</h2><p>${idle?T('Os teus dados ficaram escondidos.','Your data is hidden.'):T('Confirma que és tu para ver os teus dados.','Confirm it is you to see your data.')}</p>
+  ${bio?`<button type="button" class="g" data-w139="bio">👆 ${T('Impressão digital / Windows Hello','Fingerprint / Windows Hello')}</button>`:''}${bio&&pw?`<div class="or">${T('ou','or')}</div>`:''}
+  ${pw?`<form data-w139f="1"><input type="password" autocomplete="current-password" placeholder="${T('Palavra-passe do backup','Backup password')}"><button type="submit" class="${bio?'s':'g'}">${T('Desbloquear','Unlock')}</button></form>`:''}<div class="er"></div></div>`;}
+ function lock(idle){if(locked||!usable())return;locked=true;draw(idle);ov.hidden=false;document.documentElement.classList.add('wl139');try{document.activeElement&&document.activeElement.blur();}catch(_){}
+  if(CID()&&canBio()&&!idle&&document.visibilityState==='visible')setTimeout(bio,350);else{const i=ov.querySelector('input');if(i&&!CID())setTimeout(()=>i.focus(),200);}}
+ function open(){locked=false;ov.hidden=true;document.documentElement.classList.remove('wl139');last=Date.now();}
+ const err=m=>{const e=ov.querySelector('.er');if(e)e.textContent=m;};
+ async function bio(){try{const r=await navigator.credentials.get({publicKey:{challenge:crypto.getRandomValues(new Uint8Array(32)),allowCredentials:[{type:'public-key',id:ub(CID())}],userVerification:'required',timeout:60000}});if(r)open();}catch(e){err(T('Não confirmou. Tenta outra vez ou usa a palavra-passe.','Not confirmed. Try again or use the password.'));}}
+ async function enroll(){if(!canBio()){toast(T('Este navegador não tem impressão digital nem Windows Hello.','No fingerprint/Windows Hello here.'));return false;}
+  try{const c=await navigator.credentials.create({publicKey:{challenge:crypto.getRandomValues(new Uint8Array(32)),rp:{name:'Zenith One',id:location.hostname},user:{id:crypto.getRandomValues(new Uint8Array(16)),name:'zenith',displayName:'Zenith One'},pubKeyCredParams:[{type:'public-key',alg:-7},{type:'public-key',alg:-257}],authenticatorSelection:{authenticatorAttachment:'platform',userVerification:'required',residentKey:'discouraged'},timeout:60000}});
+   if(c){LSs('sp_wlcid139',b64(c.rawId));toast(T('Impressão digital ativada ✔','Fingerprint enabled ✔'));drawSet();return true;}}catch(e){toast(T('Não foi possível ativar: ','Could not enable: ')+(e.message||e));}return false;}
+ ov.addEventListener('click',e=>{const b=e.target.closest('[data-w139]');if(b&&b.dataset.w139==='bio')bio();});
+ ov.addEventListener('submit',e=>{e.preventDefault();const i=ov.querySelector('input');if(i&&i.value&&i.value===PWD()){open();if(!CID()&&canBio()&&!LSg('sp_wlask139')){LSs('sp_wlask139','1');setTimeout(()=>{if(confirm(T('Queres desbloquear com a impressão digital / Windows Hello da próxima vez?','Use fingerprint / Windows Hello next time?')))enroll();},400);}}else{err(T('Palavra-passe errada.','Wrong password.'));if(i){i.value='';i.focus();}}});
+ ['pointerdown','keydown','scroll','touchstart','mousemove','wheel'].forEach(ev=>addEventListener(ev,()=>{if(!locked)last=Date.now();},{passive:true,capture:true}));
+ setInterval(()=>{const m=+C().idle||0;if(!locked&&m>0&&document.visibilityState==='visible'&&Date.now()-last>m*60000)lock(true);},15000);
+ document.addEventListener('visibilitychange',()=>{const m=+C().hid;if(document.visibilityState==='hidden'){hidAt=Date.now();if(m===0)lock(true);}else if(hidAt&&!locked&&Date.now()-hidAt>=(m||0)*60000)lock(false);else if(locked&&CID()&&canBio())setTimeout(bio,300);});
+ addEventListener('pagehide',()=>{if(!locked&&document.visibilityState==='visible'){try{sessionStorage.setItem('sp_wlok139',String(Date.now()));}catch(_){}}});
+ let ok=0;try{ok=+sessionStorage.getItem('sp_wlok139')||0;sessionStorage.removeItem('sp_wlok139');}catch(_){}
+ if(!(ok&&Date.now()-ok<10000))lock(false);
+ // definições
+ function drawSet(){const host=$('lockSet');if(!host)return;let c=$('wls139');if(!c){c=document.createElement('div');c.id='wls139';host.insertAdjacentElement('afterend',c);}host.hidden=true;const o=C();
+  const sel=(k,vals)=>`<select data-wl139="${k}" style="max-width:120px">${vals.map(([v,l])=>`<option value="${v}"${+o[k]===v?' selected':''}>${l}</option>`).join('')}</select>`;
+  const row=(l,ctl,sub)=>`<div style="display:flex;justify-content:space-between;gap:10px;align-items:center;padding:9px 0;border-top:1px solid var(--line)"><span>${l}${sub?`<small class="hint" style="display:block">${sub}</small>`:''}</span>${ctl}</div>`;
+  c.innerHTML=`<p class="hint" style="margin:0 0 6px">🔐 ${T('Bloqueio na app web (este navegador). No telemóvel continua o bloqueio do AppMint.','Web app lock (this browser).')}</p>
+  ${row(T('Pedir ao abrir','Ask on open'),`<input type="checkbox" data-wl139c="on"${o.on?' checked':''}>`,T('impressão digital, Windows Hello ou palavra-passe','fingerprint, Windows Hello or password'))}
+  ${row(T('Bloquear sem uso após','Lock when idle after'),sel('idle',[[0,T('Nunca','Never')],[2,'2 min'],[5,'5 min'],[10,'10 min'],[30,'30 min']]))}
+  ${row(T('Bloquear ao sair do separador após','Lock after leaving the tab'),sel('hid',[[0,T('Logo','At once')],[1,'1 min'],[5,'5 min'],[15,'15 min']]))}
+  ${row(T('Alternativa: palavra-passe','Fallback: password'),`<input type="checkbox" data-wl139c="pw"${o.pw?' checked':''}>`,PWD()?T('a mesma do backup','same as the backup'):T('⚠️ falta a palavra-passe do backup neste navegador','⚠️ no backup password here'))}
+  ${row(T('Impressão digital / Windows Hello','Fingerprint / Windows Hello'),CID()?`<button type="button" class="small secondary" data-wl139b="off" style="width:auto;margin:0">${T('Desativar','Disable')}</button>`:`<button type="button" class="small" data-wl139b="on" style="width:auto;margin:0">${T('Ativar','Enable')}</button>`,canBio()?(CID()?T('ativa','on'):T('desligada','off')):T('este navegador não suporta','not supported here'))}
+  <div style="margin-top:8px"><button type="button" class="small secondary" data-wl139b="now" style="width:auto;margin:0">🔒 ${T('Bloquear agora','Lock now')}</button></div>
+  ${!usable()&&o.on?`<p class="hint" style="color:var(--terra)">${T('Sem impressão digital nem palavra-passe, a web não consegue bloquear.','Without fingerprint or password the web cannot lock.')}</p>`:''}`;}
+ document.addEventListener('change',e=>{const t=e.target;if(t.dataset&&t.dataset.wl139){setC({[t.dataset.wl139]:+t.value});drawSet();}else if(t.dataset&&t.dataset.wl139c){if(t.dataset.wl139c==='pw'&&!t.checked&&!CID()){t.checked=true;toast(T('Ativa primeiro a impressão digital.','Enable fingerprint first.'));return;}setC({[t.dataset.wl139c]:t.checked?1:0});drawSet();}});
+ document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-wl139b]');if(!b)return;const k=b.dataset.wl139b;if(k==='on')enroll();else if(k==='off'){LSs('sp_wlcid139',null);if(!C().pw)setC({pw:1});drawSet();}else if(k==='now')lock(true);});
+ drawSet();setTimeout(drawSet,1500);window.wlock139={lock,open,enroll};
+}
+// redesenhar o separador atual já com tudo carregado (nível certo logo à primeira)
+setTimeout(()=>{try{if(typeof tab==='function'&&typeof curTab!=='undefined')tab(curTab);}catch(_){}},0);
 })();}catch(e){console.error(e);}
 
 </script>
