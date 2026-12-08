@@ -4,15 +4,44 @@
  "sha256": "3ce54fb8193d5b648f5d65e5964ecb8a7b67a2a4d523e00d2baaf7a7c227e25e",
  "novidades": "Sincronização protege os teus dados (perfil, foto e definições não são trocados por dados vazios) · Botão «Copiar código» no Ligar o computador · A app web atualiza-se sozinha",
  "itens": [
-  "Sincronização: um aparelho novo/vazio já não apaga o perfil, a foto e as definições dos outros",
-  "💻 Ligar o computador: botão «📋 Copiar código»",
-  "App web: vê sozinha se há versão nova e recarrega"
+  {
+   "ic": "🛡️",
+   "t": "Sincronização protege os teus dados",
+   "d": "Um aparelho novo ou vazio (como a web) já não apaga o nome, a foto, o nível e as definições dos outros."
+  },
+  {
+   "ic": "📋",
+   "t": "Copiar o código",
+   "d": "Em «💻 Ligar o computador» há um botão para copiar o código de 6 números, como o link."
+  },
+  {
+   "ic": "🌐",
+   "t": "A app web atualiza-se sozinha",
+   "d": "Ao abrir ou voltar ao separador, a web vê se há versão nova e recarrega."
+  }
  ],
  "historico": [
   {
-   "versao": "1.4.76",
+   "v": "1.4.76",
    "data": "08/12/2026",
-   "novidades": "Sincronização protege os teus dados (perfil, foto e definições não são trocados por dados vazios) · Botão «Copiar código» no Ligar o computador · A app web atualiza-se sozinha"
+   "t": "Sincronização protege os teus dados.",
+   "itens": [
+    {
+     "ic": "🛡️",
+     "t": "Sincronização protege os teus dados",
+     "d": "Um aparelho novo ou vazio (como a web) já não apaga o nome, a foto, o nível e as definições dos outros."
+    },
+    {
+     "ic": "📋",
+     "t": "Copiar o código",
+     "d": "Em «💻 Ligar o computador» há um botão para copiar o código de 6 números, como o link."
+    },
+    {
+     "ic": "🌐",
+     "t": "A app web atualiza-se sozinha",
+     "d": "Ao abrir ou voltar ao separador, a web vê se há versão nova e recarrega."
+    }
+   ]
   },
   {
    "v": "1.4.75",
