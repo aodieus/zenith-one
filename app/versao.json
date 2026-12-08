@@ -1,6 +1,6 @@
 {
- "versao": "1.4.49",
+ "versao": "1.4.50",
  "ficheiro": "index.html",
- "sha256": "ee12194823272f00bd0f0961a2861749cead4bc87d1d8484cf7e9b9e854e41b1",
- "novidades": "Perfil no cartão inicial, editor de foto, personalizar ordem em todas as páginas, bloqueio ao abrir links e atualizações automáticas."
+ "sha256": "d8b86dba3da89beaf6d91340ce74344112ef55637e1f4a6c321315da9c871356",
+ "novidades": "Perfil vivo: humor e energia num toque, etiquetas do dia, contagens, palavra de hoje, conquistas com imagem para partilhar, o teu ano em números, ano em pixels, foto do mês, Puff virtual e «Neste dia, há 1 ano»."
 }
