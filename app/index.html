@@ -5,7 +5,7 @@
 <script>
 /* Zenith One — arranque com atualização automática (v1.4.49). Se houver uma versão mais nova guardada no telemóvel, entra nela; se falhar, volta à versão instalada. */
 (function(){try{
- var BV='1.4.76';
+ var BV='1.4.77';
  if(window.__zuInner){return;}
  window.__zuBase=BV;
  var ls=window.localStorage;if(!ls||!window.indexedDB)return;
@@ -471,7 +471,7 @@ footer{text-align:center;color:var(--muted);font-size:11px;line-height:1.4;paddi
 </section>
 <section class="tab" id="credito"></section>
 </main>
-<footer>Dados só neste dispositivo. Faz backups regularmente.<br>© 2026 Diego Pires Silva · Zenith One · v1.4.76<br><em>A vida muda. Atualiza.</em></footer>
+<footer>Dados só neste dispositivo. Faz backups regularmente.<br>© 2026 Diego Pires Silva · Zenith One · v1.4.77<br><em>A vida muda. Atualiza.</em></footer>
 
 <script>
 try{if(localStorage.getItem("sp_theme")==="dark")document.documentElement.dataset.theme="dark";}catch(e){}const LK='sistema_pessoal_lang';let LANG='pt';try{LANG=localStorage.getItem(LK)==='en'?'en':'pt';}catch(e){}
@@ -3928,7 +3928,7 @@ document.addEventListener('click',e=>{const p=e.target.closest&&e.target.closest
 
 // ================= 4) Voltar ao mesmo sítio =================
 const PK='sp_pos57';let POS={};try{POS=JSON.parse(localStorage.getItem(PK)||'{}')||{};}catch(e){POS={};}
-const MEMV='1.4.76';if(POS.v!==MEMV)POS={v:MEMV};POS.y=POS.y||{};POS.g=POS.g||{};POS.t=POS.t||{};POS.gt=POS.gt||{};
+const MEMV='1.4.77';if(POS.v!==MEMV)POS={v:MEMV};POS.y=POS.y||{};POS.g=POS.g||{};POS.t=POS.t||{};POS.gt=POS.gt||{};
 const fresh=t=>{let m=35;try{const q=localStorage.getItem('sp_memmin');if(q!==null)m=+q;}catch(e){}return m<0||(m>0&&!!t&&Date.now()-t<m*60000);};
 const savePos=()=>{try{localStorage.setItem(PK,JSON.stringify(POS));}catch(e){}};
 const grpOf=n=>{const g=GROUPS.find(g=>g[2].some(t=>t[0]===n));return g?g[0]:null;};
@@ -7246,7 +7246,7 @@ window.ord92.open=open;window.ord92.close=close;
 
 // ---------- v1.4.26: sino, empréstimos, Zeni, gastos frequentes, páginas, atualizações ----------
 try{(function(){
-const T=(p,e)=>LANG==='en'?e:p;const $=id=>document.getElementById(id);const APPV='1.4.76';
+const T=(p,e)=>LANG==='en'?e:p;const $=id=>document.getElementById(id);const APPV='1.4.77';
 const st=document.createElement('style');st.textContent=`
 #bp77 .g93{margin:12px 2px 2px;font-size:13px;font-weight:700;letter-spacing:.02em}
 #bp77 .bi77.t1 b{color:#c0392b}html[data-theme="dark"] #bp77 .bi77.t1 b{color:#ff8a7a}
@@ -10049,7 +10049,7 @@ document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest
 try{const _wo=window.open;window.open=function(){ext();return _wo.apply(this,arguments);};}catch(e){}
 window.lockGrace119=()=>{const s=S();return{ext:(+s.grace||0)*60000,idle:(+s.idle||1)*60000};};
 // ===================== ATUALIZAÇÕES AUTOMÁTICAS =====================
-const BASE=window.__zuBase||'1.4.76',RUN=window.__zuRun||'1.4.76';const URLJ=()=>String((S().upUrl||'https://raw.githubusercontent.com/aodieus/zenith-one/main/app/')).replace(/\/?$/,'/');
+const BASE=window.__zuBase||'1.4.77',RUN=window.__zuRun||'1.4.77';const URLJ=()=>String((S().upUrl||'https://raw.githubusercontent.com/aodieus/zenith-one/main/app/')).replace(/\/?$/,'/');
 const cmpV=(a,b)=>{const A=String(a).split('.').map(n=>+n||0),B=String(b).split('.').map(n=>+n||0);for(let i=0;i<Math.max(A.length,B.length);i++){if((A[i]||0)!==(B[i]||0))return(A[i]||0)>(B[i]||0)?1:-1;}return 0;};
 const LS={g:k=>{try{return localStorage.getItem(k);}catch(e){return null;}},s:(k,v)=>{try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v);}catch(e){}}};
 function idb(fn){return new Promise((res,rej)=>{const rq=indexedDB.open('zu',1);rq.onupgradeneeded=()=>rq.result.createObjectStore('f');rq.onerror=()=>rej(rq.error);rq.onsuccess=()=>{try{fn(rq.result,res,rej);}catch(e){rej(e);}};});}
@@ -11388,9 +11388,48 @@ async function sync(manual){const s=S();if(BUSY)return;if(!s.sync&&!manual)retur
   const enc=await window.crypt122.encrypt(JSON.stringify(d),PW());let sha=f&&f.sha;await gh(PATH,{method:'PUT',body:{message:'sync '+s.dev+' '+new Date().toISOString().slice(0,16),content:b64e(enc),sha}});
   msg((changed?T('Sincronizado: ','Synced: ')+(n||1)+T(' alteração(ões) trazidas do outro aparelho.',' change(s) from the other device.'):T('Sincronizado. Já estava tudo igual.','Synced. Already up to date.')),1);
   try{const B={};Object.keys(d).forEach(k=>{const v=d[k];if(Array.isArray(v)&&v.some(x=>x&&typeof x==='object'))B[k]=v.map(KEYF);});localStorage.setItem('sy133base',JSON.stringify(B));}catch(_){}
-  if(changed){try{tab(curTab);}catch(_){}}}
+  if(changed){try{tab(curTab);}catch(_){}}if(broken139())setTimeout(()=>fix139(false),800);}
  catch(e){msg(T('Não consegui sincronizar: ','Sync failed: ')+(e.message||e),0);}BUSY=false;drawSet();}
 window.sync133=sync;
+// ---------- recuperar perfil e definições (v1.4.77) ----------
+const SKIP139=new Set(['set122','set133','updatedAt','bkAutoDay','lastBackup','version','routineDate','wzDraft','fix139']);
+const NAME139=k=>({profile:T('Perfil (nome, data, cidade)','Profile'),set115:T('Foto e frase do perfil','Photo and phrase'),set120:T('Conquistas','Achievements'),hab84:T('Hábitos (definições)','Habits settings'),set97:T('O meu dia','My day'),tabLay:T('Separadores','Tabs'),notif:T('Avisos','Notifications'),widgetCfg:T('Widget','Widget')}[k]||k);
+const good139=B=>!!(B&&B.profile&&B.profile.name);
+const broken139=()=>!(d.profile&&d.profile.name);
+const EMP139=v=>v==null||v===''||(Array.isArray(v)&&!v.length)||(typeof v==='object'&&!Array.isArray(v)&&!Object.keys(v).length);
+function fill139(a,b,dp){if(dp>5)return{v:a,n:0};if(EMP139(a)&&!EMP139(b))return{v:JSON.parse(JSON.stringify(b)),n:1};if(a&&b&&typeof a==='object'&&typeof b==='object'&&!Array.isArray(a)&&!Array.isArray(b)){let n=0;const o=Object.assign({},a);Object.keys(b).forEach(k=>{const r=fill139(a[k],b[k],dp+1);if(r.n){o[k]=r.v;n+=r.n;}});return{v:o,n};}return{v:a,n:0};}
+function plan139(B){const out=[];Object.keys(B||{}).forEach(k=>{if(SKIP139.has(k))return;const b=B[k],a=d[k];if(Array.isArray(b))return;if(b&&typeof b==='object'){const ra=RICH(a),rb=RICH(b);if(rb>=1&&ra<rb*0.5){out.push({k,v:JSON.parse(JSON.stringify(b))});return;}const r=fill139(a,b,0);if(r.n)out.push({k,v:r.v});}else if((a==null||a==='')&&b!=null&&b!=='')out.push({k,v:b});});return out;}
+async function raw139(path,ref){const g=G122();const r=await fetch('https://api.github.com/repos/'+g.ghRepo+'/contents/'+path+(ref?'?ref='+ref:''),{cache:'no-store',headers:{'Authorization':'Bearer '+g.ghTok,'Accept':'application/vnd.github.raw','X-GitHub-Api-Version':'2022-11-28'}});if(!r.ok)throw new Error('GitHub '+r.status);return r.text();}
+function idb139(){return new Promise(res=>{try{const r=indexedDB.open('sp_backups',1);r.onupgradeneeded=()=>{r.result.createObjectStore('b',{keyPath:'id'});};r.onsuccess=()=>{const db=r.result;try{const q=db.transaction('b').objectStore('b').getAll();q.onsuccess=()=>{db.close();res(q.result||[]);};q.onerror=()=>{db.close();res([]);};}catch(_){db.close();res([]);}};r.onerror=()=>res([]);}catch(_){res([]);}});}
+function idbPut139(rec){return new Promise(res=>{try{const r=indexedDB.open('sp_backups',1);r.onsuccess=()=>{const db=r.result;try{const tx=db.transaction('b','readwrite');tx.objectStore('b').put(rec);tx.oncomplete=()=>{db.close();res(1);};tx.onerror=()=>{db.close();res(0);};}catch(_){db.close();res(0);}};r.onerror=()=>res(0);}catch(_){res(0);}});}
+async function cands139(){const C=[];
+ (await idb139()).forEach(r=>{if(r&&r.json&&r.kind!=='pre139')C.push({at:r.at||'',src:T('cópia local','local copy'),get:async()=>JSON.parse(r.json)});});
+ const g=G122();if(g.ghRepo&&g.ghTok&&PW()&&window.crypt122){
+  try{const r=await fetch('https://api.github.com/repos/'+g.ghRepo+'/commits?path='+PATH+'&per_page=40',{cache:'no-store',headers:{'Authorization':'Bearer '+g.ghTok,'Accept':'application/vnd.github+json'}});if(r.ok){(await r.json()).forEach(c=>{const at=(c.commit&&c.commit.committer&&c.commit.committer.date)||'';C.push({at,src:T('sincronização','sync'),get:async()=>JSON.parse(await window.crypt122.decrypt(await raw139(PATH,c.sha),PW()))});});}}catch(_){}
+  try{const L=(await gh('backups'))||[];L.filter(x=>/^zenith-.*\.json\.enc$/.test(x.name)).forEach(x=>{const day=x.name.slice(7,17);C.push({at:day+'T23:59:00Z',src:T('backup GitHub','GitHub backup'),get:async()=>JSON.parse(await window.crypt122.decrypt(await raw139('backups/'+x.name),PW()))});});}catch(_){}}
+ return C.sort((a,b)=>String(b.at).localeCompare(String(a.at)));}
+let RUN139=false;
+async function fix139(manual){if(RUN139)return;if(!manual&&!broken139())return;RUN139=true;
+ try{if(manual)msg(T('À procura de uma cópia boa…','Looking for a good copy…'),2);const C=await cands139();let B=null,from=null,tries=0;
+  for(const c of C){if(tries++>25)break;try{const x=await c.get();if(good139(x)&&plan139(x).length){B=x;from=c;break;}}catch(_){}}
+  if(!B){if(manual)msg(T('Não encontrei nenhuma cópia com mais dados do que tens agora.','No copy with more data found.'),1);RUN139=false;return;}
+  const P=plan139(B),ks=P.map(x=>x.k);const old={};ks.forEach(k=>{old[k]=d[k]===undefined?null:d[k];});
+  await idbPut139({id:'pre139_'+Date.now(),at:new Date().toISOString(),kind:'pre',json:JSON.stringify(d),n:{tasks:(d.tasks||[]).length,tx:(d.transactions||[]).length,acc:(d.accounts||[]).length,loans:(d.loans||[]).length,goals:(d.goals||[]).length,proj:(d.projects||[]).length,hab:(d.habits||[]).length,notes:(d.notes||[]).length}});
+  try{localStorage.setItem('sp_fix139',JSON.stringify(old));}catch(_){}
+  P.forEach(x=>{d[x.k]=x.v;});save();try{tab(curTab);}catch(_){}
+  const when=from.at?new Date(from.at).toLocaleString('pt-PT',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}):'';
+  const el=document.createElement('div');el.innerHTML=`<div style="display:flex;gap:12px;align-items:center;margin:0 0 10px"><div style="font-size:34px">🩹</div><div><b style="font-size:18px">${T('Recuperei o teu perfil','Profile recovered')}</b><div class="hint">${esc(from.src)} · ${esc(when)}</div></div></div>
+  <p class="hint" style="margin:0 0 8px">${T('Os teus registos não foram tocados. Voltou só isto:','Your records were not touched. Only this came back:')}</p>
+  ${ks.map(k=>`<div style="padding:6px 0;border-top:1px solid var(--line)">✔ ${esc(NAME139(k))}</div>`).join('')}
+  <div style="display:flex;gap:8px;margin:12px 0 0"><button type="button" class="secondary" data-f139="undo" style="flex:1;margin:0">↩️ ${T('Desfazer','Undo')}</button><button type="button" data-f139="ok" style="flex:1;margin:0">${T('Ótimo','Great')}</button></div>`;
+  el.addEventListener('click',e=>{const b=e.target.closest('[data-f139]');if(!b)return;el._done=1;if(b.dataset.f139==='undo'){try{const o=JSON.parse(localStorage.getItem('sp_fix139')||'{}');Object.keys(o).forEach(k=>{if(o[k]===null)delete d[k];else d[k]=o[k];});save();try{tab(curTab);}catch(_){}toast(T('Desfeito.','Undone.'));}catch(_){}}try{window.sheet125.close();}catch(_){}});
+  const op=n=>{try{if(!el.isConnected)window.sheet125.open([{t:'',mode:'tmp',el}],0);}catch(_){}if(n<6)setTimeout(()=>{if(!el.isConnected&&!el._done)op(n+1);},2500);};op(0);
+  msg(T('Perfil e definições recuperados.','Profile and settings recovered.'),1);
+  RUN139=false;if(S().sync)setTimeout(()=>sync(false),1500);return;}
+ catch(e){if(manual)msg(T('Não consegui recuperar: ','Recovery failed: ')+(e.message||e),0);}RUN139=false;}
+window.fix139=fix139;
+setTimeout(()=>{fix139(false);},9000);
+
 let MSG='';function msg(m,ok){MSG=(ok===1?'✅ ':ok===2?'⏳ ':'⚠️ ')+m;try{toast(m);}catch(_){}const e=$('sym133');if(e)e.textContent=MSG;}
 // ---------- widget (KWGT) ----------
 function wgData(){const s=S(),t0=today();const T0=(d.tasks||[]).filter(x=>x.date===t0);const nx=T0.filter(x=>!x.done&&x.time).sort((a,b)=>a.time.localeCompare(b.time))[0];const H=(d.habits||[]).filter(h=>!h.paused);const hd=H.filter(h=>(h.history||[]).includes(t0)).length;
@@ -11412,7 +11451,7 @@ function hSync(){const s=S();const u=rawUrl();return `<b>🔄 ${T('Sincronizar e
  ${ck('sync',T('Sincronizar este aparelho com os outros','Sync this device'),T('Usa o teu GitHub privado e a palavra-passe do backup (Automação → GitHub privado). Os dados vão cifrados; junta registo a registo (o mais recente ganha).','Uses your private GitHub and backup password.'))}
  ${ck('auto',T('Sincronizar sozinha ao abrir e ao sair da app','Auto sync on open and leave'))}
  <div class="rw" style="display:flex;justify-content:space-between;gap:8px;align-items:center"><span>${T('Este aparelho','This device')}</span><select data-s133v="dev" style="max-width:170px">${[['tel',T('Telemóvel','Phone')],['web',T('Computador (web)','Computer (web)')],['tab',T('Tablet','Tablet')]].map(([v,l])=>`<option value="${v}"${s.dev===v?' selected':''}>${l}</option>`).join('')}</select></div>
- <div style="display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 0"><button type="button" class="small" data-y133="sync" style="width:auto;margin:0">🔄 ${T('Sincronizar agora','Sync now')}</button>${WEB?'':`<button type="button" class="small secondary" data-y133="web" style="width:auto;margin:0">🌐 ${T('Abrir a app web','Open web app')}</button>`}</div>
+ <div style="display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 0"><button type="button" class="small" data-y133="sync" style="width:auto;margin:0">🔄 ${T('Sincronizar agora','Sync now')}</button><button type="button" class="small secondary" data-y133="fix" style="width:auto;margin:0">🩹 ${T('Recuperar perfil e definições','Recover profile and settings')}</button>${WEB?'':`<button type="button" class="small secondary" data-y133="web" style="width:auto;margin:0">🌐 ${T('Abrir a app web','Open web app')}</button>`}</div>
  <p class="hint" id="sym133" style="margin:6px 0 0">${esc(MSG||(s.last?T('Última sincronização: ','Last sync: ')+new Date(s.last).toLocaleString('pt-PT',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}):T('Ainda não sincronizou.','Not synced yet.')))}</p>
  <p class="hint" style="margin:6px 0 10px">🌐 ${T('App web: ','Web app: ')}<b>${WEBURL}</b> — ${T('abre no computador, liga o GitHub privado com a mesma chave e palavra-passe e carrega «Sincronizar agora».','open on your computer, connect the same GitHub and tap Sync now.')}</p>
  `;}
@@ -11432,7 +11471,7 @@ function setHTML(){return hSync();}
 function mount(){const fn=$('fn97');if(!fn||$('fn133'))return;let g=[$('fn128'),$('fn127'),$('fn126')].find(x=>x&&x.parentElement===fn);const html=PARTS.map(([id,f])=>`<div class="g" id="${id}">${f()}</div>`).join('');if(g)g.insertAdjacentHTML('afterend',html);else fn.insertAdjacentHTML('afterbegin',html);}
 document.addEventListener('change',e=>{const el=e.target;if(!el||!el.dataset)return;if(el.dataset.s133){S()[el.dataset.s133]=el.checked?1:0;save();drawSet();if(el.dataset.s133==='sync'&&el.checked)sync(true);if(el.dataset.s133==='wg'&&el.checked)wgPush(true);return;}if(el.dataset.s133v){S()[el.dataset.s133v]=el.value;save();return;}
  if(el.dataset.s131&&window.S131){S131()[el.dataset.s131]=el.checked?1:0;save();try{window.draw131&&draw131();window.remSync&&window.remSync();}catch(_){}toast(T('Guardado.','Saved.'));return;}if(el.dataset.s131v&&window.S131){S131()[el.dataset.s131v]=el.value;save();toast(T('Guardado.','Saved.'));}});
-document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-y133]');if(!b)return;const k=b.dataset.y133;if(k==='sync')sync(true);else if(k==='wg')wgPush(true);else if(k==='web')window.open(WEBURL,'_blank');else if(k==='copy'){try{navigator.clipboard.writeText(rawUrl());toast(T('Link copiado.','Link copied.'));}catch(_){}}});
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-y133]');if(!b)return;const k=b.dataset.y133;if(k==='sync')sync(true);else if(k==='fix')fix139(true);else if(k==='wg')wgPush(true);else if(k==='web')window.open(WEBURL,'_blank');else if(k==='copy'){try{navigator.clipboard.writeText(rawUrl());toast(T('Link copiado.','Link copied.'));}catch(_){}}});
 const _t=tab;tab=function(){const r=_t.apply(this,arguments);try{if(curTab==='definicoes')setTimeout(mount,200);}catch(_){}return r;};
 // ---------- web: primeira vez ----------
 function webFirst(force){if(!WEB&&!force)return;const g=G122();if(g.ghTok&&PW()&&!force)return;if(!window.sheet125)return;const hm=String(location.hash||'').match(/(ligar=[A-Za-z0-9_-]{20,})/);const el=document.createElement('div');

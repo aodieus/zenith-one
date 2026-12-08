@@ -1,26 +1,38 @@
 {
- "versao": "1.4.76",
+ "versao": "1.4.77",
  "ficheiro": "index.html",
- "sha256": "3ce54fb8193d5b648f5d65e5964ecb8a7b67a2a4d523e00d2baaf7a7c227e25e",
- "novidades": "Sincronização protege os teus dados (perfil, foto e definições não são trocados por dados vazios) · Botão «Copiar código» no Ligar o computador · A app web atualiza-se sozinha",
+ "sha256": "44f7d112e68b66f7e79614f07ad2c0e66c8a651c575e1ec8bed5b1011d70cd31",
+ "novidades": "Recuperação automática do perfil e das definições",
  "itens": [
   {
-   "ic": "🛡️",
-   "t": "Sincronização protege os teus dados",
-   "d": "Um aparelho novo ou vazio (como a web) já não apaga o nome, a foto, o nível e as definições dos outros."
+   "ic": "🩹",
+   "t": "Recuperação automática do perfil",
+   "d": "Se o nome e a foto desaparecerem, a app procura sozinha a última cópia boa (local, sincronização ou backup) e devolve só o perfil e as definições. Os registos não são tocados e podes desfazer."
   },
   {
-   "ic": "📋",
-   "t": "Copiar o código",
-   "d": "Em «💻 Ligar o computador» há um botão para copiar o código de 6 números, como o link."
-  },
-  {
-   "ic": "🌐",
-   "t": "A app web atualiza-se sozinha",
-   "d": "Ao abrir ou voltar ao separador, a web vê se há versão nova e recarrega."
+   "ic": "🔄",
+   "t": "Botão «Recuperar perfil e definições»",
+   "d": "Em Definições → Sincronizar entre aparelhos, para correr a recuperação à mão."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.77",
+   "data": "08/12/2026",
+   "t": "Recuperação automática do perfil.",
+   "itens": [
+    {
+     "ic": "🩹",
+     "t": "Recuperação automática do perfil",
+     "d": "Se o nome e a foto desaparecerem, a app procura sozinha a última cópia boa (local, sincronização ou backup) e devolve só o perfil e as definições. Os registos não são tocados e podes desfazer."
+    },
+    {
+     "ic": "🔄",
+     "t": "Botão «Recuperar perfil e definições»",
+     "d": "Em Definições → Sincronizar entre aparelhos, para correr a recuperação à mão."
+    }
+   ]
+  },
   {
    "v": "1.4.76",
    "data": "08/12/2026",
