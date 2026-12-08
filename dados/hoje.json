@@ -1,66 +1,66 @@
 {
  "v": 1,
- "at": "2026-12-08T04:50:52.958Z",
+ "at": "2026-12-08T04:52:15.558Z",
  "fontes": {
   "combustiveis": {
    "ok": true,
-   "ms": 1396
+   "ms": 1317
   },
   "previsao": {
    "ok": true,
-   "ms": 667
+   "ms": 703
   },
   "mercados": {
    "ok": true,
-   "ms": 484
+   "ms": 781
   },
   "cambios": {
    "ok": true,
-   "ms": 367
+   "ms": 384
   },
   "euribor": {
    "ok": true,
-   "ms": 6264
+   "ms": 11368
   },
   "inflacao": {
    "ok": true,
-   "ms": 845
+   "ms": 1066
   },
   "dormidas": {
    "ok": true,
-   "ms": 165
+   "ms": 180
   },
   "rss:portugal": {
    "ok": true,
-   "ms": 302
+   "ms": 494
   },
   "rss:economia": {
    "ok": true,
-   "ms": 365
+   "ms": 399
   },
   "rss:mundo": {
    "ok": true,
-   "ms": 14
+   "ms": 142
   },
   "rss:hotelaria": {
    "ok": true,
-   "ms": 545
+   "ms": 622
   },
   "emprego": {
    "ok": true,
-   "ms": 6015
+   "ms": 5843
   },
   "ipma": {
    "ok": true,
-   "ms": 760
+   "ms": 861
   },
   "renda": {
-   "ok": false,
-   "erro": "fetch failed"
+   "ok": true,
+   "ms": 1220
   },
   "eventos": {
    "ok": true,
-   "ms": 1551
+   "ms": 7936
   }
  },
  "combustiveis": {
@@ -154,26 +154,26 @@
   {
    "s": "BZ=F",
    "n": "Brent",
-   "v": 89.63,
-   "d": -0.29,
+   "v": 89.6,
+   "d": -0.32,
    "moeda": "USD",
-   "at": "2026-12-08T04:40:04.000Z"
+   "at": "2026-12-08T04:42:02.000Z"
   },
   {
    "s": "GC=F",
    "n": "Ouro",
-   "v": 3804.2,
-   "d": 0.51,
+   "v": 3800.1,
+   "d": 0.4,
    "moeda": "USD",
-   "at": "2026-12-08T04:40:41.000Z"
+   "at": "2026-12-08T04:42:13.000Z"
   },
   {
    "s": "BTC-EUR",
    "n": "Bitcoin",
-   "v": 43422.37,
-   "d": 1.25,
+   "v": 43443.73,
+   "d": 1.3,
    "moeda": "EUR",
-   "at": "2026-12-08T04:50:37.000Z"
+   "at": "2026-12-08T04:51:44.000Z"
   }
  ],
  "cambios": [
@@ -854,46 +854,15 @@
   "area": "Setúbal",
   "avisos": []
  },
+ "renda": {
+  "periodo": "2.º Semestre de 2024",
+  "setubal": 9.65,
+  "portugal": 7.97,
+  "geocod": "1B01512"
+ },
  "eventos": {
   "fonte": "Câmara Municipal de Setúbal",
-  "itens": [
-   {
-    "t": "Substituição de coberturas no Parque Municipal de Poçoilos em instalações da DIOC e DIFO – Fase 2",
-    "url": "https://www.mun-setubal.pt/substituicao-de-coberturas-no-parque-municipal-de-pocoilos-em-instalacoes-da-dioc-e-difo-fase-2/",
-    "cat": "Obras Municipais, Em curso",
-    "at": "2026-09-30T08:18:17.000Z"
-   },
-   {
-    "t": "Execução da Estrada da Morgada",
-    "url": "https://www.mun-setubal.pt/execucao-da-estrada-da-morgada/",
-    "cat": "Obras Municipais, Em curso",
-    "at": "2026-09-29T15:59:07.000Z"
-   },
-   {
-    "t": "Execução de Pinturas – Sinalização Horizontal",
-    "url": "https://www.mun-setubal.pt/execucao-de-pinturas-sinalizacao-horizontal/",
-    "cat": "Rede Viária | Administração Direta, Concluídas",
-    "at": "2026-06-19T16:02:37.000Z"
-   },
-   {
-    "t": "Praceta da Primavera – Repavimentação",
-    "url": "https://www.mun-setubal.pt/praceta-da-primavera-repavimentacao/",
-    "cat": "Rede Viária | Administração Direta, Concluídas",
-    "at": "2026-06-19T15:48:23.000Z"
-   },
-   {
-    "t": "Sinalização de Passadeiras – Cor Safe",
-    "url": "https://www.mun-setubal.pt/sinalizacao-de-passadeiras-cor-safe/",
-    "cat": "Rede Viária | Administração Direta, Concluídas",
-    "at": "2026-06-19T15:29:10.000Z"
-   },
-   {
-    "t": "Programa de Intervenções em Habitações (PIH), Acessibilidade 360º – 7 imóveis habitacionais",
-    "url": "https://www.mun-setubal.pt/programa-de-intervencoes-em-habitacoes-pih-acessibilidade-360o-7-imoveis-habitacionais/",
-    "cat": "Obras Municipais Financiadas, Concluídas",
-    "at": "2026-06-19T15:04:02.000Z"
-   }
-  ]
+  "itens": []
  },
  "combHist": {
   "gasoleo": [
