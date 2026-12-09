@@ -5,7 +5,7 @@
 <script>
 /* Zenith One — arranque com atualização automática (v1.4.49). Se houver uma versão mais nova guardada no telemóvel, entra nela; se falhar, volta à versão instalada. */
 (function(){try{
- var BV='1.4.84';
+ var BV='1.4.85';
  if(window.__zuInner){return;}
  window.__zuBase=BV;
  var ls=window.localStorage;if(!ls||!window.indexedDB)return;
@@ -471,7 +471,7 @@ footer{text-align:center;color:var(--muted);font-size:11px;line-height:1.4;paddi
 </section>
 <section class="tab" id="credito"></section>
 </main>
-<footer>Dados só neste dispositivo. Faz backups regularmente.<br>© 2026 Diego Pires Silva · Zenith One · v1.4.84<br><em>A vida muda. Atualiza.</em></footer>
+<footer>Dados só neste dispositivo. Faz backups regularmente.<br>© 2026 Diego Pires Silva · Zenith One · v1.4.85<br><em>A vida muda. Atualiza.</em></footer>
 
 <script>
 try{if(localStorage.getItem("sp_theme")==="dark")document.documentElement.dataset.theme="dark";}catch(e){}const LK='sistema_pessoal_lang';let LANG='pt';try{LANG=localStorage.getItem(LK)==='en'?'en':'pt';}catch(e){}
@@ -3928,7 +3928,7 @@ document.addEventListener('click',e=>{const p=e.target.closest&&e.target.closest
 
 // ================= 4) Voltar ao mesmo sítio =================
 const PK='sp_pos57';let POS={};try{POS=JSON.parse(localStorage.getItem(PK)||'{}')||{};}catch(e){POS={};}
-const MEMV='1.4.84';if(POS.v!==MEMV)POS={v:MEMV};POS.y=POS.y||{};POS.g=POS.g||{};POS.t=POS.t||{};POS.gt=POS.gt||{};
+const MEMV='1.4.85';if(POS.v!==MEMV)POS={v:MEMV};POS.y=POS.y||{};POS.g=POS.g||{};POS.t=POS.t||{};POS.gt=POS.gt||{};
 const fresh=t=>{let m=35;try{const q=localStorage.getItem('sp_memmin');if(q!==null)m=+q;}catch(e){}return m<0||(m>0&&!!t&&Date.now()-t<m*60000);};
 const savePos=()=>{try{localStorage.setItem(PK,JSON.stringify(POS));}catch(e){}};
 const grpOf=n=>{const g=GROUPS.find(g=>g[2].some(t=>t[0]===n));return g?g[0]:null;};
@@ -7247,7 +7247,7 @@ window.ord92.open=open;window.ord92.close=close;
 
 // ---------- v1.4.26: sino, empréstimos, Zeni, gastos frequentes, páginas, atualizações ----------
 try{(function(){
-const T=(p,e)=>LANG==='en'?e:p;const $=id=>document.getElementById(id);const APPV='1.4.84';
+const T=(p,e)=>LANG==='en'?e:p;const $=id=>document.getElementById(id);const APPV='1.4.85';
 const st=document.createElement('style');st.textContent=`
 #bp77 .g93{margin:12px 2px 2px;font-size:13px;font-weight:700;letter-spacing:.02em}
 #bp77 .bi77.t1 b{color:#c0392b}html[data-theme="dark"] #bp77 .bi77.t1 b{color:#ff8a7a}
@@ -10050,7 +10050,7 @@ document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest
 try{const _wo=window.open;window.open=function(){ext();return _wo.apply(this,arguments);};}catch(e){}
 window.lockGrace119=()=>{const s=S();return{ext:(+s.grace||0)*60000,idle:(+s.idle||1)*60000};};
 // ===================== ATUALIZAÇÕES AUTOMÁTICAS =====================
-const BASE=window.__zuBase||'1.4.84',RUN=window.__zuRun||'1.4.84';const URLJ=()=>String((S().upUrl||'https://raw.githubusercontent.com/aodieus/zenith-one/main/app/')).replace(/\/?$/,'/');
+const BASE=window.__zuBase||'1.4.85',RUN=window.__zuRun||'1.4.85';const URLJ=()=>String((S().upUrl||'https://raw.githubusercontent.com/aodieus/zenith-one/main/app/')).replace(/\/?$/,'/');
 const cmpV=(a,b)=>{const A=String(a).split('.').map(n=>+n||0),B=String(b).split('.').map(n=>+n||0);for(let i=0;i<Math.max(A.length,B.length);i++){if((A[i]||0)!==(B[i]||0))return(A[i]||0)>(B[i]||0)?1:-1;}return 0;};
 const LS={g:k=>{try{return localStorage.getItem(k);}catch(e){return null;}},s:(k,v)=>{try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v);}catch(e){}}};
 function idb(fn){return new Promise((res,rej)=>{const rq=indexedDB.open('zu',1);rq.onupgradeneeded=()=>rq.result.createObjectStore('f');rq.onerror=()=>rej(rq.error);rq.onsuccess=()=>{try{fn(rq.result,res,rej);}catch(e){rej(e);}};});}
@@ -11779,6 +11779,18 @@ const play=()=>{try{v.currentTime=0;const p=v.play();if(p&&p.catch)p.catch(()=>{
 // ao abrir a app: logo parado (continua o splash do AppMint); ao voltar depois de sair: animação
 let away=false;document.addEventListener('visibilitychange',()=>{if(document.hidden)away=true;});
 new MutationObserver(()=>{if(!ls.hidden&&away)setTimeout(()=>{if(!ls.hidden)play();},300);}).observe(ls,{attributes:true,attributeFilter:['hidden']});
+})();}catch(e){console.error(e);}
+
+// ===== v1.4.85: capturas em formato inglês (€7.69) em que a leitura perdeu o ponto dos cêntimos =====
+try{(function(){
+const T=(p,e)=>LANG==='en'?e:p;const base=window.uniParse97;if(typeof base!=='function'||base._c141)return;
+const f=function(txt){const out=base.apply(this,arguments);try{if(!Array.isArray(out)||out.length<2)return out;
+ const s=String(txt||'');const all=s.match(/(?:€|eur\b)\s?\d[\d.,:]*|\d[\d.,:]*\s?(?:€|eur\b)/gi)||[];if(all.length<2)return out;
+ const pre=all.filter(x=>/^(?:€|eur)/i.test(x));if(pre.length!==all.length)return out; // só quando o € vem antes (estilo inglês: €7.69)
+ const nums=pre.map(x=>x.replace(/^(?:€|eur)\s?/i,''));if(nums.some(n=>/[.,:]\d{1,2}$/.test(n)))return out; // algum já tem cêntimos → leitura boa
+ if(!nums.some(n=>n.replace(/\D/g,'').length>=3))return out;
+ return out.map(it=>{if(Math.abs(it.v-Math.round(it.v))>0.001||it.v<10)return it;return Object.assign({},it,{v:Math.round(it.v)/100,chk:true,note:(it.note?it.note+' · ':'')+T('cêntimos corrigidos (ex.: €7.69) — confirma','cents fixed (e.g. €7.69) — check')});});}catch(e){return out;}};
+f._c141=1;window.uniParse97=f;
 })();}catch(e){console.error(e);}
 
 </script>

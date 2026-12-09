@@ -1,16 +1,28 @@
 {
- "versao": "1.4.84",
+ "versao": "1.4.85",
  "ficheiro": "index.html",
- "sha256": "93d1260bd5871db105312873b7cf09b55f14c74f77a0e07c7b962bfce86afa86",
- "novidades": "Animação de abertura visível e sem saltos",
+ "sha256": "ef38b3b4b490b57e221bc37ffb1a70cf4334793a2240411a9a9e9120ff7d4e25",
+ "novidades": "Capturas: cêntimos corrigidos em formato inglês",
  "itens": [
   {
-   "ic": "✨",
-   "t": "Animação de abertura visível e sem saltos",
-   "d": "A bola só começa a subir quando a app acabou de carregar (já não fica escondida atrás do ecrã preto do AppMint). No bloqueio, a animação espera um instante para não saltar."
+   "ic": "📷",
+   "t": "Capturas em formato inglês",
+   "d": "Em listas como a do Google Play (€7.69), se a leitura perder o ponto dos cêntimos, a app corrige (769 → 7,69) e pede para confirmares."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.85",
+   "data": "09/12/2026",
+   "t": "Capturas: cêntimos corrigidos.",
+   "itens": [
+    {
+     "ic": "📷",
+     "t": "Capturas em formato inglês",
+     "d": "Em listas como a do Google Play (€7.69), se a leitura perder o ponto dos cêntimos, a app corrige (769 → 7,69) e pede para confirmares."
+    }
+   ]
+  },
   {
    "v": "1.4.84",
    "data": "08/12/2026",
