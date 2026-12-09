@@ -1,16 +1,28 @@
 {
- "versao": "1.4.87",
+ "versao": "1.4.88",
  "ficheiro": "index.html",
- "sha256": "954a8d537e1ba621d88c7f869ddcbff5e6eb0f5c0faff8ce5a5ef9ef8ab87d21",
- "novidades": "Abertura mais rápida",
+ "sha256": "dd3bc52e78014a3f81bf3eb844fffa95eafd19a16fc13507eb37ca3c73fd437f",
+ "novidades": "Bloqueio sem animação",
  "itens": [
   {
-   "ic": "⚡",
-   "t": "Abertura mais rápida",
-   "d": "A animação de abertura volta a ser a do AppMint; a app abre logo que está pronta, com o logo parado. O bloqueio entre apps mantém a animação."
+   "ic": "🔒",
+   "t": "Bloqueio sem animação",
+   "d": "O ecrã de bloqueio mostra só o fundo azul com o logo parado."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.88",
+   "data": "09/12/2026",
+   "t": "Bloqueio sem animação.",
+   "itens": [
+    {
+     "ic": "🔒",
+     "t": "Bloqueio sem animação",
+     "d": "O ecrã de bloqueio mostra só o fundo azul com o logo parado."
+    }
+   ]
+  },
   {
    "v": "1.4.87",
    "data": "09/12/2026",
