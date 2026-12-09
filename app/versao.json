@@ -1,26 +1,28 @@
 {
- "versao": "1.4.86",
+ "versao": "1.4.87",
  "ficheiro": "index.html",
- "sha256": "61ce06e84a91898f11658a03aa9ffd93512f95da9e8da7c19ba9e1ba301706e5",
- "novidades": "Sincronização corrigida e proteção contra apagar em massa",
+ "sha256": "954a8d537e1ba621d88c7f869ddcbff5e6eb0f5c0faff8ce5a5ef9ef8ab87d21",
+ "novidades": "Abertura mais rápida",
  "itens": [
   {
-   "ic": "🛡️",
-   "t": "Sincronização corrigida (importante)",
-   "d": "A cópia no GitHub passou de 1 MB e a web não a conseguia ler, por isso enviava os dados vazios. Agora lê ficheiros grandes e, se não conseguir ler, não envia nada."
-  },
-  {
-   "ic": "🧯",
-   "t": "Proteção contra apagar em massa",
-   "d": "Se um aparelho tiver muitos registos a menos do que o outro, a sincronização junta tudo e não apaga nada."
-  },
-  {
-   "ic": "📷",
-   "t": "Capturas: cêntimos",
-   "d": "Correção dos cêntimos também quando só alguns valores da captura foram mal lidos."
+   "ic": "⚡",
+   "t": "Abertura mais rápida",
+   "d": "A animação de abertura volta a ser a do AppMint; a app abre logo que está pronta, com o logo parado. O bloqueio entre apps mantém a animação."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.87",
+   "data": "09/12/2026",
+   "t": "Abertura mais rápida.",
+   "itens": [
+    {
+     "ic": "⚡",
+     "t": "Abertura mais rápida",
+     "d": "A animação de abertura volta a ser a do AppMint; a app abre logo que está pronta, com o logo parado. O bloqueio entre apps mantém a animação."
+    }
+   ]
+  },
   {
    "v": "1.4.86",
    "data": "09/12/2026",
