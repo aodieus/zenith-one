@@ -1,16 +1,48 @@
 {
- "versao": "1.4.85",
+ "versao": "1.4.86",
  "ficheiro": "index.html",
- "sha256": "ef38b3b4b490b57e221bc37ffb1a70cf4334793a2240411a9a9e9120ff7d4e25",
- "novidades": "Capturas: cêntimos corrigidos em formato inglês",
+ "sha256": "61ce06e84a91898f11658a03aa9ffd93512f95da9e8da7c19ba9e1ba301706e5",
+ "novidades": "Sincronização corrigida e proteção contra apagar em massa",
  "itens": [
   {
+   "ic": "🛡️",
+   "t": "Sincronização corrigida (importante)",
+   "d": "A cópia no GitHub passou de 1 MB e a web não a conseguia ler, por isso enviava os dados vazios. Agora lê ficheiros grandes e, se não conseguir ler, não envia nada."
+  },
+  {
+   "ic": "🧯",
+   "t": "Proteção contra apagar em massa",
+   "d": "Se um aparelho tiver muitos registos a menos do que o outro, a sincronização junta tudo e não apaga nada."
+  },
+  {
    "ic": "📷",
-   "t": "Capturas em formato inglês",
-   "d": "Em listas como a do Google Play (€7.69), se a leitura perder o ponto dos cêntimos, a app corrige (769 → 7,69) e pede para confirmares."
+   "t": "Capturas: cêntimos",
+   "d": "Correção dos cêntimos também quando só alguns valores da captura foram mal lidos."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.86",
+   "data": "09/12/2026",
+   "t": "Sincronização corrigida.",
+   "itens": [
+    {
+     "ic": "🛡️",
+     "t": "Sincronização corrigida (importante)",
+     "d": "A cópia no GitHub passou de 1 MB e a web não a conseguia ler, por isso enviava os dados vazios. Agora lê ficheiros grandes e, se não conseguir ler, não envia nada."
+    },
+    {
+     "ic": "🧯",
+     "t": "Proteção contra apagar em massa",
+     "d": "Se um aparelho tiver muitos registos a menos do que o outro, a sincronização junta tudo e não apaga nada."
+    },
+    {
+     "ic": "📷",
+     "t": "Capturas: cêntimos",
+     "d": "Correção dos cêntimos também quando só alguns valores da captura foram mal lidos."
+    }
+   ]
+  },
   {
    "v": "1.4.85",
    "data": "09/12/2026",
