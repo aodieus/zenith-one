@@ -1,66 +1,78 @@
 {
- "versao": "1.4.89",
+ "versao": "1.4.90",
  "ficheiro": "index.html",
- "sha256": "56b16f3e196f8046ced45e4111be134ca0352a21fdff23bb1d4c0b5bc95a9e1d",
- "novidades": "Cor da app, épocas e datas, boas-vindas e proteção dos dados",
+ "sha256": "ab5da1e96cfa5e83ebb9153f1a0f273960d6e6d2a0cf0a62d607fe519654347a",
+ "novidades": "O meu dia na Rotina e correções de estabilidade",
  "itens": [
   {
-   "ic": "🎨",
-   "t": "Cor da app",
-   "d": "Escolhe a cor (7 paletas ou personalizada) em Definições → Aspeto. Muda a app, a abertura e o bloqueio."
+   "ic": "🕘",
+   "t": "O meu dia",
+   "d": "Rotina numa só lista: marcas feito em cada bloco, linha «agora», tarefas sem hora com «Encaixar», ⋯ com cronómetro, editar, adiar e apagar."
   },
   {
-   "ic": "🎉",
-   "t": "Épocas e datas",
-   "d": "20 dias antes do Natal, Páscoa e outras datas a app veste-se de festa, com sugestões, o Puff a condizer e mensagens felizes. Pergunta primeiro e respeita a tua fé."
+   "ic": "💾",
+   "t": "Armazenamento cheio resolvido",
+   "d": "Se o espaço encher, a app liberta a cópia de comparação da sincronização e guarda na mesma, sem aviso."
   },
   {
-   "ic": "🖥️",
-   "t": "Início em grelha",
-   "d": "Num ecrã grande o Início organiza-se em cartões lado a lado."
-  },
-  {
-   "ic": "👋",
-   "t": "Boas-vindas para quem começa",
-   "d": "Começar do zero, trazer dados de outro aparelho ou experimentar com exemplo. Sem dados pessoais de exemplo."
-  },
-  {
-   "ic": "📁",
-   "t": "Cópia num ficheiro do telemóvel",
-   "d": "Um ficheiro em Transferências que sobrevive a reinstalar a app; restauras quando quiseres."
-  },
-  {
-   "ic": "🛟",
-   "t": "Cópia antes de cada atualização",
-   "d": "Ao instalar uma versão nova a app guarda uma cópia interna, outra no GitHub e atualiza o ficheiro."
+   "ic": "🎄",
+   "t": "Natal mais sóbrio",
+   "d": "Sem janela a abrir sozinha e sem luzes por cima do cabeçalho; a pergunta fica no próprio cartão."
   },
   {
    "ic": "🧹",
-   "t": "Juntar repetidos",
-   "d": "Tarefas duplicadas ficam uma de cada; as outras vão para a Lixeira."
+   "t": "Repetidos à vista",
+   "d": "Na Rotina aparece um aviso com «Juntar repetidos» quando a sincronização duplica tarefas."
   },
   {
-   "ic": "🚪",
-   "t": "Terminar sessão e começar de novo",
-   "d": "Só termina sessão depois de confirmar a cópia no GitHub; começar de novo descarrega antes uma cópia."
+   "ic": "🙈",
+   "t": "Ocultar valores",
+   "d": "O Painel do CEO também esconde os valores."
   },
   {
-   "ic": "🏔️",
-   "t": "Logo novo",
-   "d": "Logo refinado na abertura, no bloqueio, nas boas-vindas e no ícone da web."
-  },
-  {
-   "ic": "🌐",
-   "t": "Web",
-   "d": "Sincroniza sozinha quando voltas ao separador; rodapé diz «navegador»; sem repositório de exemplo."
-  },
-  {
-   "ic": "🔕",
-   "t": "Sem sininho ao abrir",
-   "d": "O som de abertura passa a vir no vídeo do AppMint."
+   "ic": "🔧",
+   "t": "Correções",
+   "d": "«Primeiros passos» já não salta para o topo; aviso «${LOGO}» do AppMint resolvido; confirmações dentro da app."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.90",
+   "data": "12/12/2026",
+   "t": "O meu dia na Rotina e correções de estabilidade",
+   "itens": [
+    {
+     "ic": "🕘",
+     "t": "O meu dia",
+     "d": "Rotina numa só lista: marcas feito em cada bloco, linha «agora», tarefas sem hora com «Encaixar», ⋯ com cronómetro, editar, adiar e apagar."
+    },
+    {
+     "ic": "💾",
+     "t": "Armazenamento cheio resolvido",
+     "d": "Se o espaço encher, a app liberta a cópia de comparação da sincronização e guarda na mesma, sem aviso."
+    },
+    {
+     "ic": "🎄",
+     "t": "Natal mais sóbrio",
+     "d": "Sem janela a abrir sozinha e sem luzes por cima do cabeçalho; a pergunta fica no próprio cartão."
+    },
+    {
+     "ic": "🧹",
+     "t": "Repetidos à vista",
+     "d": "Na Rotina aparece um aviso com «Juntar repetidos» quando a sincronização duplica tarefas."
+    },
+    {
+     "ic": "🙈",
+     "t": "Ocultar valores",
+     "d": "O Painel do CEO também esconde os valores."
+    },
+    {
+     "ic": "🔧",
+     "t": "Correções",
+     "d": "«Primeiros passos» já não salta para o topo; aviso «${LOGO}» do AppMint resolvido; confirmações dentro da app."
+    }
+   ]
+  },
   {
    "v": "1.4.89",
    "data": "11/12/2026",
