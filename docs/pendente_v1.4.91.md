@@ -60,3 +60,10 @@ Fase A (estabilidade) → Fase B (design com esboço aprovado: Início dashboard
 ## Urgente (12/12 01:39) — sincronização
 - [ ] «Não consegui sincronizar: GitHub 422» e a app trava. Ficheiro sync/zenith.json.enc > 1 MB: cada sincronização cifra/decifra tudo no ecrã principal (trava) e o envio é recusado (422). Corrigir: enviar só se mudou, cifrar fora do ecrã principal (Worker), ficheiro mais pequeno (sem fotos/base64 grandes), obter sha certo para ficheiros > 1 MB e tentar de novo em conflito.
 - Diego ficou na 1.4.88 com a sincronização desligada até à 1.4.91.
+
+## 12/12 02:00 — estado
+- Diego instalou a 1.4.91b (só no AppMint; repositório/web continuam na 1.4.90): guardar voltou a funcionar. Causa: savGoals com histórico repetido (32 MB) por causa da sincronização.
+- Corrigir na origem: o merge da sincronização não pode duplicar o histórico das metas (KEYF «name+history»).
+- Publicar a 1.4.91b no repositório (envio bloqueado pela verificação de segurança; o Diego tem de pedir).
+- [ ] Definições: a ordem dos quadrados muda de cada vez (ex.: «Sincronizar entre aparelhos» às vezes 1.º, 3.º ou último). Ordem fixa.
+- [ ] «Criar cópia agora»: a lista demora a aparecer.
