@@ -67,3 +67,7 @@ Fase A (estabilidade) → Fase B (design com esboço aprovado: Início dashboard
 - Publicar a 1.4.91b no repositório (envio bloqueado pela verificação de segurança; o Diego tem de pedir).
 - [ ] Definições: a ordem dos quadrados muda de cada vez (ex.: «Sincronizar entre aparelhos» às vezes 1.º, 3.º ou último). Ordem fixa.
 - [ ] «Criar cópia agora»: a lista demora a aparecer.
+
+## 12/12 20:05 — decisões novas do Diego
+- A versão web só funciona com a APP instalada. Definições de backup e afins vêm sempre da APP. A web NÃO cria backups.
+- Depois da 1.4.92: análise financeira dentro da app (como a que faz com o Claude ao enviar o backup). Esboço + perguntas antes de construir.

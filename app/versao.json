@@ -1,21 +1,78 @@
 {
- "versao": "1.4.91",
+ "versao": "1.4.92",
  "ficheiro": "index.html",
- "sha256": "ab225d3a8d6c795d04b57da606605cc761bde59ebf978b10182cb2de22d950dc",
- "novidades": "Correção urgente: a app volta a guardar",
+ "sha256": "151450a32280c2bc5ba485e62d48c99b2ba26b762d9934bed46fada57c17d0c7",
+ "novidades": "Estabilidade: sincronização, bloqueio, web só com a APP.",
  "itens": [
   {
-   "ic": "💾",
-   "t": "Voltou a guardar",
-   "d": "As Metas tinham histórico repetido (32 MB) e enchiam o espaço; a app limpa os repetidos exatos e guarda."
+   "ic": "🔒",
+   "t": "Web só com a APP",
+   "d": "A web já não cria backups; as definições e cópias vêm da APP."
   },
   {
-   "ic": "🖼️",
-   "t": "Fotos grandes",
-   "d": "Se o espaço encher, as fotos grandes são comprimidas e a app guarda na mesma."
+   "ic": "🔄",
+   "t": "Sincronização estável",
+   "d": "Sincroniza sozinha, não duplica as metas e já não mostra «Apagado» por engano."
+  },
+  {
+   "ic": "🧹",
+   "t": "Repetidos em silêncio",
+   "d": "Tarefas do dia com código fixo; duplicados juntam-se sozinhos."
+  },
+  {
+   "ic": "🔐",
+   "t": "Bloqueio no tempo certo",
+   "d": "Respeita o tempo das Definições ao voltar à app."
+  },
+  {
+   "ic": "📐",
+   "t": "Alinhamentos",
+   "d": "Botões dos relatórios alinhados e ordem fixa nas Definições."
+  },
+  {
+   "ic": "📊",
+   "t": "Painel do CEO",
+   "d": "Taxa de poupança e autonomia mais claras."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.92",
+   "data": "2026-12-12",
+   "t": "Estabilidade: sincronização, bloqueio, web só com a APP.",
+   "itens": [
+    {
+     "ic": "🔒",
+     "t": "Web só com a APP",
+     "d": "A web já não cria backups; as definições e cópias vêm da APP."
+    },
+    {
+     "ic": "🔄",
+     "t": "Sincronização estável",
+     "d": "Sincroniza sozinha, não duplica as metas e já não mostra «Apagado» por engano."
+    },
+    {
+     "ic": "🧹",
+     "t": "Repetidos em silêncio",
+     "d": "Tarefas do dia com código fixo; duplicados juntam-se sozinhos."
+    },
+    {
+     "ic": "🔐",
+     "t": "Bloqueio no tempo certo",
+     "d": "Respeita o tempo das Definições ao voltar à app."
+    },
+    {
+     "ic": "📐",
+     "t": "Alinhamentos",
+     "d": "Botões dos relatórios alinhados e ordem fixa nas Definições."
+    },
+    {
+     "ic": "📊",
+     "t": "Painel do CEO",
+     "d": "Taxa de poupança e autonomia mais claras."
+    }
+   ]
+  },
   {
    "v": "1.4.91",
    "data": "12/12/2026",
