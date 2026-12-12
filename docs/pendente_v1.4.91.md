@@ -39,3 +39,20 @@ Pedido do Diego (12/12/2026). Entregar TUDO numa única versão, testada a fundo
 
 ## Ordem aprovada pelo Diego
 Fase A (estabilidade) → Fase B (design com esboço aprovado: Início dashboard, Natal/épocas, Definições e relatórios) → Fase C (Rotina «O meu dia» afinada). Tudo entregue numa única versão.
+
+## Revisão de duplicados (12/12) — propostas, nada removido sem aval
+1. Prioridades: Início «As três prioridades» + Foco «Três prioridades fundamentais» + Matriz «Fazer agora» → um só sítio (Matriz) com resumo no Início.
+2. Dia: Início «Hoje (automático)», «O teu dia», «Agora», «A seguir» + Rotina «O meu dia» + Agenda + Calendário → Rotina «O meu dia» é o dia; Início mostra só 1 resumo; Agenda e Calendário juntos.
+3. Revisões: Evolução «Revisão Stop/Start/Continue» + Revisão «Revisão e relatório» + Semana «Revisão semanal guiada» + Histórico «Fechos de mês» → uma página «Revisões» (semana / mês).
+4. Hábitos/energia/humor: Hábitos + Energia «Registo diário de energia» + Equilíbrio «Check-in diário» + humor/energia no cartão Olá → um só check-in (o do Olá).
+5. Valores: Valores «Os meus valores/Não-negociáveis» + Início «Os meus princípios» + «O meu sistema» + Perfil «3 palavras e o teu porquê» → uma página «Eu» com tudo.
+6. Previsões de saldo: Outlook (3 cartões) + Planear «Ritmo do mês» + Contas «hoje · fim do mês» + Relatórios «previsão» → um só «Previsão».
+7. Subscrições/fixos: Início «Subscrições 30 dias» + Orçamentos «Subscrições e recorrentes» + Planear «Pagamentos repetidos?» + «Subscrições e fixos · por ano» + Planear «Calendário de pagamentos» → uma página «Fixos e subscrições».
+8. Gastos frequentes: Orçamentos (3 cartões: Gastos frequentes, Níveis, Compras habituais) + Definições «Gastos frequentes» → um só.
+9. Análise de gastos: Estatísticas «Diagnóstico financeiro» + Spending (8 cartões) + Relatórios Painel do CEO + Mensal → Relatórios como centro; Spending vira secções do Mensal.
+10. Dívidas: Empréstimos «Estratégia» + «Simular pagamento extra» + Crédito «Próximas prestações» + Planear «Simulador de crédito» → um só «Dívidas».
+11. Calendário .ics aparece em Agenda e em Dados → só em Agenda.
+12. Definições: «Avisos no telemóvel» + «Sino» + «Avisos e módulos»; «Aparência e idioma» + «Cor da app»; «Juntar repetidos» (a remover); «Opções antigas (escondidas)» → apagar o antigo, juntar avisos num só e aparência num só.
+13. Metas: Perfil «Metas (4)» + Orçamentos «Metas de poupança» + Planear «Metas: quando chegas lá» + Evolução «Objetivos» → uma página «Metas».
+14. Patrimônio: Networth + Relatórios «Património» + Saldo por conta → um só.
+15. Rotina: «Rotina e tarefas» (lista) + «Adicionar tarefa» + «Tarefas repetidas» → só «O meu dia» (decidido).
