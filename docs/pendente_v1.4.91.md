@@ -56,3 +56,7 @@ Fase A (estabilidade) → Fase B (design com esboço aprovado: Início dashboard
 13. Metas: Perfil «Metas (4)» + Orçamentos «Metas de poupança» + Planear «Metas: quando chegas lá» + Evolução «Objetivos» → uma página «Metas».
 14. Patrimônio: Networth + Relatórios «Património» + Saldo por conta → um só.
 15. Rotina: «Rotina e tarefas» (lista) + «Adicionar tarefa» + «Tarefas repetidas» → só «O meu dia» (decidido).
+
+## Urgente (12/12 01:39) — sincronização
+- [ ] «Não consegui sincronizar: GitHub 422» e a app trava. Ficheiro sync/zenith.json.enc > 1 MB: cada sincronização cifra/decifra tudo no ecrã principal (trava) e o envio é recusado (422). Corrigir: enviar só se mudou, cifrar fora do ecrã principal (Worker), ficheiro mais pequeno (sem fotos/base64 grandes), obter sha certo para ficheiros > 1 MB e tentar de novo em conflito.
+- Diego ficou na 1.4.88 com a sincronização desligada até à 1.4.91.
