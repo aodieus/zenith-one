@@ -1,66 +1,66 @@
 {
  "v": 1,
- "at": "2026-12-11T18:11:38.581Z",
+ "at": "2026-12-12T07:56:20.327Z",
  "fontes": {
   "combustiveis": {
    "ok": true,
-   "ms": 8852
+   "ms": 1113
   },
   "previsao": {
    "ok": true,
-   "ms": 694
+   "ms": 477
   },
   "mercados": {
    "ok": true,
-   "ms": 299
+   "ms": 294
   },
   "cambios": {
    "ok": true,
-   "ms": 282
+   "ms": 306
   },
   "euribor": {
    "ok": true,
-   "ms": 6450
+   "ms": 6029
   },
   "inflacao": {
    "ok": true,
-   "ms": 718
+   "ms": 736
   },
   "dormidas": {
    "ok": true,
-   "ms": 142
+   "ms": 132
   },
   "rss:portugal": {
    "ok": true,
-   "ms": 303
+   "ms": 605
   },
   "rss:economia": {
    "ok": true,
-   "ms": 332
+   "ms": 542
   },
   "rss:mundo": {
    "ok": true,
-   "ms": 108
+   "ms": 116
   },
   "rss:hotelaria": {
    "ok": true,
-   "ms": 390
+   "ms": 502
   },
   "emprego": {
    "ok": true,
-   "ms": 5761
+   "ms": 5061
   },
   "ipma": {
    "ok": true,
-   "ms": 651
+   "ms": 680
   },
   "renda": {
-   "ok": true,
-   "ms": 707
+   "ok": false,
+   "erro": "INE sem resposta"
   },
   "eventos": {
    "ok": true,
-   "ms": 7731
+   "ms": 6622
   }
  },
  "combustiveis": {
@@ -68,7 +68,7 @@
   "postos": 89,
   "fonte": "DGEG",
   "gasoleo": {
-   "media": 2.051,
+   "media": 2.053,
    "min": 1.979,
    "max": 2.074,
    "n": 20,
@@ -97,7 +97,7 @@
    ]
   },
   "gasolina": {
-   "media": 1.892,
+   "media": 1.89,
    "min": 1.819,
    "max": 1.924,
    "n": 22,
@@ -138,10 +138,10 @@
   {
    "s": "^GSPC",
    "n": "S&P 500",
-   "v": 7110.98,
-   "d": 0.91,
+   "v": 7066.17,
+   "d": 0.28,
    "moeda": "USD",
-   "at": "2026-12-11T18:11:46.000Z"
+   "at": "2026-12-11T21:39:52.000Z"
   },
   {
    "s": "^STOXX50E",
@@ -154,26 +154,26 @@
   {
    "s": "BZ=F",
    "n": "Brent",
-   "v": 83.41,
-   "d": -7.51,
+   "v": 83.04,
+   "d": -7.92,
    "moeda": "USD",
-   "at": "2026-12-11T18:01:26.000Z"
+   "at": "2026-12-11T21:59:33.000Z"
   },
   {
    "s": "GC=F",
    "n": "Ouro",
-   "v": 3745.1,
-   "d": -0.02,
+   "v": 3743.7,
+   "d": -0.06,
    "moeda": "USD",
-   "at": "2026-12-11T18:01:35.000Z"
+   "at": "2026-12-11T21:59:55.000Z"
   },
   {
    "s": "BTC-EUR",
    "n": "Bitcoin",
-   "v": 43523.49,
-   "d": -0.08,
+   "v": 44075.36,
+   "d": 1.31,
    "moeda": "EUR",
-   "at": "2026-12-11T18:11:21.000Z"
+   "at": "2026-12-12T07:56:19.000Z"
   }
  ],
  "cambios": [
@@ -238,34 +238,34 @@
    "url": "https://www.rtp.pt/noticias/rss/pais",
    "itens": [
     {
+     "t": "Centros comerciais vão receber campanhas de dádiva de sangue em todo o país",
+     "url": "https://www.rtp.pt/noticias/pais/centros-comerciais-vao-receber-campanhas-de-dadiva-de-sangue-em-todo-o-pais_n1784948",
+     "txt": "A Associação Portuguesa de Centros Comerciais (APCC) e o Instituto Português do Sangue e da Transplantação (IPST) assinaram esta semana um protocolo de cooperação com o intuito de levar campanhas à recolha de sangue a centros comerciais de todo o país ao longo do próximo ano. A ideia visa reforçar o papel destes espaços em iniciativas de saúde pública e responsabilidade social.",
+     "at": "2026-12-11T21:52:10.000Z"
+    },
+    {
+     "t": "Campanha \"Recuperar Salvador\" apoia atleta de 16 anos que ficou tetraplégico",
+     "url": "https://www.rtp.pt/noticias/pais/campanha-recuperar-salvador-apoia-atleta-de-16-anos-que-ficou-tetraplegico_v1784975",
+     "txt": "Estão a ser recolhidos fundos para reabilitar um atleta de 16 anos da Seleção Nacional de Ginástica Artística. Salvador Ferreira sofreu uma queda durante um treino de preparação para o Campeonato da Europa e ficou tetraplégico.",
+     "at": "2026-12-11T21:19:48.000Z"
+    },
+    {
+     "t": "Ventura lamenta saída de Bruno Nunes mas afirma que partido “não se vai deixar desfocar”",
+     "url": "https://www.rtp.pt/noticias/politica/ventura-lamenta-saida-de-bruno-nunes-mas-afirma-que-partido-nao-se-vai-deixar-desfocar_n1784938",
+     "txt": "O presidente do Chega lamenta o pedido de saída do partido Chega por parte de Bruno Nunes para passar à condição de deputado não inscrito, contudo afirma que o partido “não se vai deixar desfocar” do objetivo de governar e relativizou a situação.",
+     "at": "2026-12-11T18:26:39.000Z"
+    },
+    {
+     "t": "Pacto para a Saúde. Coordenador do relatório aponta \"desalinhamento entre as necessidades e respostas\"",
+     "url": "https://www.rtp.pt/noticias/pais/pacto-para-a-saude-coordenador-do-relatorio-aponta-desalinhamento-entre-as-necessidades-e-respostas_n1784928",
+     "txt": "Adalberto Campos Fernandes pede um consenso alargado em torno do Pacto para a Saúde, afirmando que se os partidos políticos falharem um entendimento, volta a falhar a resposta na saúde.",
+     "at": "2026-12-11T18:12:05.000Z"
+    },
+    {
      "t": "Tráfico humano em Portugal: retirar as vítimas da exploração e devolver-lhes o direito a uma vida segura",
      "url": "https://www.rtp.pt/noticias/rtpeuropa-inclusao-social/trafico-humano-em-portugal-retirar-as-vitimas-da-exploracao-e-devolver-lhes-o-direito-a-uma-vida-segura_v1782887",
      "txt": "Cinco equipas especializadas da Associação para o Planeamento da Família prestam assistência às vítimas de tráfico de seres humanos em Portugal. Um trabalho de proteção, acolhimento e acompanhamento que a associação quer ver reconhecido como uma resposta permanente.",
      "at": "2026-12-11T16:12:59.000Z"
-    },
-    {
-     "t": "Mudanças na Educação. Governo aprova fim dos quatro cursos científico-humanísticos do secundário",
-     "url": "https://www.rtp.pt/noticias/pais/mudancas-na-educacao-governo-aprova-fim-dos-quatro-cursos-cientifico-humanisticos-do-secundario_n1784865",
-     "txt": "O Governo anunciou algumas mudanças na Educação, como o inglês logo a partir do primeiro ano e o fim dos atuais quatro cursos científico-humanísticos organizados por áreas.",
-     "at": "2026-12-11T16:00:03.000Z"
-    },
-    {
-     "t": "Viseu, Dão, Lafões já tem representação em Bruxelas.\r\nO gabinete de ligação vai ajudar a aproveitar as oportunidades europeias",
-     "url": "https://www.rtp.pt/noticias/uniao-europeia/viseu-dao-lafoes-ja-tem-representacao-em-bruxelas-o-gabinete-de-ligacao-vai-ajudar-a-aproveitar-as-oportunidades-europeias_n1784871",
-     "txt": "A Comunidade Intermunicipal quer promover a região aceder a fundos comunitários",
-     "at": "2026-12-11T15:47:24.000Z"
-    },
-    {
-     "t": "Ribeiras na Ilha de S. Miguel são limpas constantemente",
-     "url": "https://www.rtp.pt/noticias/pais/ribeiras-na-ilha-de-s-miguel-sao-limpas-constantemente_v1784852",
-     "txt": "Estão a ser limpas, em permanência, as Ribeiras, na Ilha de S. Miguel, nos Açores. A Secretaria Regional do Ambiente tem 50 operacionais a fazer esse trabalho.",
-     "at": "2026-12-11T14:35:49.000Z"
-    },
-    {
-     "t": "Site e aplicação afetados. Portal dos Jogos Santa Casa alvo de ciberataque",
-     "url": "https://www.rtp.pt/noticias/pais/site-e-aplicacao-afetados-portal-dos-jogos-santa-casa-alvo-de-ciberataque_n1784849",
-     "txt": "O Portal dos Jogos Santa Casa foi alvo de um ciberataque, na quinta-feira, afetando as plataformas online: site e aplicação móvel. As apostas realizadas antes continuam salvaguardadas, assim como o sorteio do Euromilhões.",
-     "at": "2026-12-11T14:30:09.000Z"
     }
    ]
   },
@@ -274,34 +274,34 @@
    "url": "https://eco.sapo.pt/feed/",
    "itens": [
     {
-     "t": "Trump diz que Putin aceitou um cessar-fogo temporário no Ano Novo",
-     "url": "https://eco.sapo.pt/2026/12/11/trump-diz-que-putin-aceitou-um-cessar-fogo-temporario-no-ano-novo/",
-     "txt": "Putin terá aceite um cessar-fogo temporário durante o período festivo, entre 31 de dezembro e 2 de janeiro, e novamente entre 6 e 8 de janeiro, anunciou Donald Trump, depois de uma conversa telefónica com o presidente russo que classificou de \"muito produtiva\". \"Tive uma conversa muito produtiva com o Presidente da Rússia, Vladimir Putin, […]",
-     "at": "2026-12-11T18:01:17.000Z"
+     "t": "TAP: o concurso acabou, agora mudam-se as regras",
+     "url": "https://eco.sapo.pt/opiniao/tap-o-concurso-acabou-agora-mudam-se-as-regras/",
+     "txt": "A reprivatização minoritária da TAP no modelo legalmente aprovado por este governo tinha também o objetivo de maximizar o valor da companhia para o Estado português, através de um concurso transparente e competitivo, capaz de atrair as melhores propostas financeiras e industriais. Por que razão quererá então o mesmo Governo mudar agora as regras do […]",
+     "at": "2026-12-11T23:28:34.000Z"
     },
     {
-     "t": "Decreto do OE2027 publicado no Diário da Assembleia da República",
-     "url": "https://eco.sapo.pt/2026/12/11/decreto-do-oe2027-publicado-no-diario-da-assembleia-da-republica/",
-     "txt": "O decreto do Orçamento do Estado para 2027 foi publicado esta sexta-feira em Diário da Assembleia da República e deve seguir na terça-feira para promulgação do Presidente da República, após um período de 24 horas destinado a eventuais reclamações. O decreto do parlamento do OE2027 teve a redação final aprovada na quinta-feira em comissão parlamentar […]",
-     "at": "2026-12-11T17:59:09.000Z"
+     "t": "A advocacia quer o futuro, mas ainda não resolveu o presente",
+     "url": "https://eco.sapo.pt/opiniao/a-advocacia-quer-o-futuro-mas-ainda-nao-resolveu-o-presente/",
+     "txt": "O XV Encontro Nacional da ASAP colocou estas questões em cima da mesa, mas deixou uma pergunta incómoda: estarão as sociedades verdadeiramente disponíveis para mudar ou querem apenas adaptar-se para continuar tudo na mesma? Comecemos pelos jovens. As sociedades dizem querer atrair e reter talento, mas nem sempre oferecem percursos de progressão transparentes ou uma […]",
+     "at": "2026-12-11T23:19:52.000Z"
     },
     {
-     "t": "Seguro propõe que se assuma erradicação da pobreza como desígnio nacional",
-     "url": "https://eco.sapo.pt/2026/12/11/seguro-propoe-que-se-assuma-erradicacao-da-pobreza-como-designio-nacional/",
-     "txt": "O Presidente da República, António José Seguro, propôs esta sexta-feira que se assuma a erradicação da pobreza como desígnio nacional e legado a deixar às próximas gerações, através de uma estratégia comum para lá dos ciclos eleitorais. O chefe de Estado discursava na cerimónia de encerramento das comemorações do cinquentenário do 25 de Abril, no […]",
-     "at": "2026-12-11T17:58:43.000Z"
+     "t": "Bastonário dos advogados pede ao Governo mudanças urgentes na previdência",
+     "url": "https://eco.sapo.pt/2026/12/11/bastonario-dos-advogados-pede-ao-governo-mudancas-urgentes-na-previdencia/",
+     "txt": "O bastonário da Ordem dos Advogados (OA), João Massano, aproveitou as comemorações do centenário da instituição, no Porto, para deixar um conjunto de recados ao Governo e reclamar mudanças em matérias que considera essenciais para a profissão. Entre as prioridades estão a reforma da Caixa de Previdência dos Advogados e Solicitadores (CPAS), a revisão do […]",
+     "at": "2026-12-11T23:13:07.000Z"
     },
     {
-     "t": "Tribunal de Contas deteta falhas na contratação pública da Faculdade de Direito de Lisboa",
-     "url": "https://eco.sapo.pt/2026/12/11/tribunal-de-contas-deteta-falhas-na-contratacao-publica-da-faculdade-de-direito-de-lisboa/",
-     "txt": "O Tribunal de Contas (TdC) detetou irregularidades nos procedimentos de contratação pública da Faculdade de Direito da Universidade de Lisboa (FDUL), incluindo pagamentos relativos a serviços prestados antes da celebração dos contratos, adjudicações sucessivas às mesmas entidades e falta de fundamentação na escolha de fornecedores. Algumas situações são suscetíveis de gerar responsabilidade financeira e vão […]",
-     "at": "2026-12-11T17:56:58.000Z"
+     "t": "Ministra da Justiça alerta para perigos da IA junto dos jovens advogados",
+     "url": "https://eco.sapo.pt/2026/12/11/ministra-da-justica-alerta-para-perigos-da-ia-junto-dos-jovens-advogados/",
+     "txt": "A ministra da Justiça, Rita Alarcão Júdice, alertou esta sexta-feira que o futuro da advocacia pode estar em perigo com a transformação tecnológica, em especial com a Inteligência Artificial, que pode colocar em causa a clássica formação dos jovens advogados. “A transformação tecnológica que estamos a viver, em particular com a Inteligência Artificial (IA), obriga-nos […]",
+     "at": "2026-12-11T23:03:19.000Z"
     },
     {
-     "t": "“A Seleção És Tu” inicia viagem pelos hospitais com IPO Lisboa",
-     "url": "https://eco.sapo.pt/2026/12/11/a-selecao-es-tu-inicia-viagem-pelos-hospitais-com-ipo-lisboa/",
-     "txt": "\"A Seleção És Tu\" é o mais recente projeto da Fundação da Federação Portuguesa de Futebol (FPF). Ao longo do mês de dezembro, jogadores e equipas técnicas das seleções nacionais de futebol, futsal e futebol de praia, bem como os Portugal Legends, vão visitar crianças e jovens hospitalizados. \"Através destes encontros, os mais novos serão […]",
-     "at": "2026-12-11T17:42:36.000Z"
+     "t": "Falha de segurança expõe dados pessoais de 500 mil passageiros da Ryanair",
+     "url": "https://eco.sapo.pt/2026/12/11/falha-de-seguranca-expoe-dados-pessoais-de-500-mil-passageiros-da-ryanair/",
+     "txt": "A Ryanair confirmou esta sexta-feira que uma falha de segurança sofrida por um fornecedor externo de serviços de pagamento (APEXX) expôs os dados pessoais de cerca de 500.000 dos seus passageiros, sem comprometer informações bancárias. Segundo explicou a companhia aérea irlandesa em comunicado, os sistemas da APEXX terão sido afetados, mas não os da Ryanair. […]",
+     "at": "2026-12-11T21:03:40.000Z"
     }
    ]
   },
@@ -310,8 +310,26 @@
    "url": "https://www.rtp.pt/noticias/rss/mundo",
    "itens": [
     {
-     "t": "Trump afirma que Putin concordou com cessar-fogo durante a quadra festiva",
-     "url": "https://www.rtp.pt/noticias/mundo/trump-afirma-que-putin-concordou-com-cessar-fogo-durante-a-quadra-festiva_n1784922",
+     "t": "Irão decreta novo feriado nacional para poupar energia, estudantes protestam nas ruas",
+     "url": "https://www.rtp.pt/noticias/mundo/irao-decreta-novo-feriado-nacional-para-poupar-energia-estudantes-protestam-nas-ruas_n1784994",
+     "txt": "O Governo iraniano decretou esta sexta-feira um novo feriado nacional para sábado. O objetivo é conservar energia num país em escassez e fortemente debilitado pela guerra.",
+     "at": "2026-12-11T22:34:31.000Z"
+    },
+    {
+     "t": "EUA. Dois mortos em tiroteio em mesquita de Milwaukee incluindo suspeito do ataque",
+     "url": "https://www.rtp.pt/noticias/mundo/eua-dois-mortos-em-tiroteio-em-mesquita-de-milwaukee-incluindo-suspeito-do-ataque_n1784982",
+     "txt": "Duas pessoas morreram hoje na sequência de um tiroteio num centro islâmico em Milwaukee, no Estado norte-americano do Wisconsin, incluindo o alegado autor do ataque.",
+     "at": "2026-12-11T21:49:09.000Z"
+    },
+    {
+     "t": "Tensão nos países bálticos. Ameaça de Putin acelera contra-medidas",
+     "url": "https://www.rtp.pt/noticias/mundo/tensao-nos-paises-balticos-ameaca-de-putin-acelera-contra-medidas_v1784981",
+     "txt": "Os países bálticos anunciaram preparativos para lidar com a ameaça da Rússia. Tudo porque Vladimir Putin declarou que vai reforçar as capacidades militares russas no enclave de Kaliningrado, no Báltico, criando receios de uma escalada na região.",
+     "at": "2026-12-11T21:37:48.000Z"
+    },
+    {
+     "t": "Guerra na Ucrânia. Zelensky apoia proposta para cessar-fogo durante a quadra festiva",
+     "url": "https://www.rtp.pt/noticias/guerra-na-ucrania/guerra-na-ucrania-zelensky-apoia-proposta-para-cessar-fogo-durante-a-quadra-festiva_n1784922",
      "txt": "O presidente dos EUA, Donald Trump, adiantou esta sexta-feira que teve uma conversa \"produtiva\" com Vladimir Putin e que o presidente russo concordou com um cessar-fogo na guerra na Ucrânia durante a quadra festiva, de 31 de dezembro a 2 de janeiro e de 6 a 8 de janeiro.",
      "at": "2026-12-11T17:21:21.000Z"
     },
@@ -320,24 +338,6 @@
      "url": "https://www.rtp.pt/noticias/mundo/kiev-carro-armadilhado-mata-militar-com-titulo-de-heroi-da-ucrania_n1784862",
      "txt": "A explosão foi de tal forma violenta que projetou a viatura a dezenas de metros de distância, estilhaçou janelas num quarteirão inteiro e abriu uma cratera na via pública.",
      "at": "2026-12-11T14:59:13.000Z"
-    },
-    {
-     "t": "Novo sismo. Abalo de magnitude 4.3 reaviva memórias em Caracas",
-     "url": "https://www.rtp.pt/noticias/mundo/novo-sismo-abalo-de-magnitude-4-3-reaviva-memorias-em-caracas_v1784833",
-     "txt": "",
-     "at": "2026-12-11T13:59:48.000Z"
-    },
-    {
-     "t": "Explosão de carro em Kiev está a ser investigada",
-     "url": "https://www.rtp.pt/noticias/mundo/explosao-de-carro-em-kiev-esta-a-ser-investigada_v1784830",
-     "txt": "O presidente da Ucrânia renova o pedido aos aliados. O país precisa de mísseis intercetores para neutralizar os ataques russos.",
-     "at": "2026-12-11T13:55:48.000Z"
-    },
-    {
-     "t": "Reino Unido. \"Hacker ético\" expõe dados de António Costa e outros líderes mundiais",
-     "url": "https://www.rtp.pt/noticias/politica/reino-unido-hacker-etico-expoe-dados-de-antonio-costa-e-outros-lideres-mundiais_n1784802",
-     "txt": "É com o carimbo \"urgente\" que a investigação do Governo britânico está a ser feita. Em causa a exposição de passaportes de líderes mundiais como, por exemplo, o presidente francês e o presidente alemão, mas também o português António Costa, presidente do Conselho Europeu.",
-     "at": "2026-12-11T13:08:16.000Z"
     }
    ]
   },
@@ -393,448 +393,1210 @@
   "total": 1000,
   "itens": [
    {
-    "t": "Engenheiro Eletrotécnico (M/F) - Lisboa Ref: 127938",
-    "url": "https://www.net-empregos.com/16358011/engenheiro-eletrotecnico-m-f-lisboa-ref-127938/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;ManpowerGroup Portugal&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Serviços Técnicos&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Lisboa&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;A &lt;strong&gt;Manpower Business Professionals&lt;/strong&gt; está a recrutar um(a) &lt;strong&gt;Engenheiro(a) Eletrotécnico(a) (M/F)&lt;/strong&",
+    "t": "Técnico/a de manutenção (M/F) - Comporta",
+    "url": "https://www.net-empregos.com/16358545/tecnico-a-de-manutencao-m-f-comporta/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;EUROFIRMS&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Hotelaria / Turismo&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com base em valores que colocam ",
     "cat": "",
-    "loc": "sines",
-    "at": "2026-12-11T18:01:06.000Z"
+    "loc": "Comporta",
+    "at": "2026-12-12T00:27:31.000Z"
    },
    {
-    "t": "Técnico de Superior de Segurança (M/F) - Lisboa Ref: 127939",
-    "url": "https://www.net-empregos.com/16358010/tecnico-de-superior-de-seguranca-m-f-lisboa-ref-127939/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;ManpowerGroup Portugal&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Serviços Técnicos&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Lisboa&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;A Manpower Business Professionals&nbsp;está a recrutar um(a) &lt;strong&gt;Técnico(a) Superior de Segurança no Trabalho (M/F)&lt;/strong&gt; para i",
+    "t": "Canalizador/a (M/F) - Comporta",
+    "url": "https://www.net-empregos.com/16358544/canalizador-a-m-f-comporta/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;EUROFIRMS&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Hotelaria / Turismo&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com base em valores que colocam ",
     "cat": "",
-    "loc": "sines",
-    "at": "2026-12-11T18:01:06.000Z"
+    "loc": "Comporta",
+    "at": "2026-12-12T00:27:31.000Z"
    },
    {
-    "t": "Industrial Talent Acquisition - Sines",
-    "url": "https://www.net-empregos.com/16358005/industrial-talent-acquisition-sines/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Michael Page&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Lisboa&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;Apoiar a empresa com a gestão de processos de recrutamento, em contexto de trabalho temporário maioritariamente, no âmbito de perfis industriais.&lt;/p&gt",
+    "t": "Carpinteiro/a (M/F) - Comporta",
+    "url": "https://www.net-empregos.com/16358543/carpinteiro-a-m-f-comporta/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;EUROFIRMS&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Hotelaria / Turismo&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com base em valores que colocam ",
     "cat": "",
-    "loc": "Sines",
-    "at": "2026-12-11T18:00:01.000Z"
+    "loc": "Comporta",
+    "at": "2026-12-12T00:27:31.000Z"
    },
    {
-    "t": "Optometrista/Ortoptista - Margem Sul",
-    "url": "https://www.net-empregos.com/16357999/optometrista-ortoptista-margem-sul/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;GrandVision Portugal&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Saúde / Medicina / Enfermagem&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Se alguma vez usaste óculos, já nos conheces.\n\nSomos líderes globais no design, fabricação e distribuição de lentes oftálmicas, armações e óculos",
-    "cat": "",
-    "loc": "Setubal",
-    "at": "2026-12-11T17:58:18.000Z"
-   },
-   {
-    "t": "Consultor(a) Imobiliário(a) com Experiência (M/F)  Almada / Cacilhas",
-    "url": "https://www.net-empregos.com/16357987/consultor-a-imobiliario-a-com-experiencia-m-f-almada-cacilhas/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;PREDIBIENTE - MEDIAÇÃO IMOBILIARIA LDA / REMAX &lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Comercial / Vendas&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Consultor(a) Imobiliário(a) com Experiência (M/F)  Almada / Cacilhas\n\n2027 começa agora. Queres fazer parte da mudança?\n\nEstamos ",
-    "cat": "",
-    "loc": "Almada",
-    "at": "2026-12-11T17:55:30.000Z"
-   },
-   {
-    "t": "Mecânico de Equipamentos Pesados (M/F/D)",
-    "url": "https://www.net-empregos.com/16357978/mecanico-de-equipamentos-pesados-m-f-d/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Job Impulse Portugal&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Conservação / Manutenção / Técnica&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;b&gt;Caracterização do cliente:&lt;/b&gt;\nGosta de mecânica e procura estabilidade no trabalho? Esta pode ser a sua oportunidade!\nA Job ",
-    "cat": "",
-    "loc": "Setubal",
-    "at": "2026-12-11T17:55:44.000Z"
-   },
-   {
-    "t": "Human Resources Business Partner - Algarve",
-    "url": "https://www.net-empregos.com/16357968/human-resources-business-partner-algarve/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Michael Page&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Gestão RH&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Faro&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;Gerir operações de recursos humanos on-site, participando ativamente na sua construção e melhoria.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Sobre o nosso cliente&lt;/strong&gt;",
-    "cat": "",
-    "loc": "sines",
-    "at": "2026-12-11T17:54:23.000Z"
-   },
-   {
-    "t": "Mecânico de Equipamentos e Ferramentas (M/F/D)",
-    "url": "https://www.net-empregos.com/16357963/mecanico-de-equipamentos-e-ferramentas-m-f-d/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Job Impulse Portugal&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Conservação / Manutenção / Técnica&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;b&gt;Caracterização do cliente:&lt;/b&gt;\nA Job Impulse está a recrutar Mecânico de Equipamentos e Ferramentas (M/F/D) para cliente situ",
-    "cat": "",
-    "loc": "Setubal",
-    "at": "2026-12-11T17:55:44.000Z"
-   },
-   {
-    "t": "Data & Analytics Specialist (Business Intelligence)",
-    "url": "https://www.net-empregos.com/16357956/data-analytics-specialist-business-intelligence/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Michael Page&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Porto&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;Como &lt;strong&gt;Data &amp; Analytics Specialist&lt;/strong&gt;, terá um papel-chave na consolidação de dados em informação relevante para suporte à gest",
-    "cat": "",
-    "loc": "sines",
-    "at": "2026-12-11T17:54:23.000Z"
-   },
-   {
-    "t": "Logistics Coordinator - Sines",
-    "url": "https://www.net-empregos.com/16357949/logistics-coordinator-sines/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Michael Page&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt;Outros Locais - Estrangeiro&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;Gestão eficiente das operações aduaneiras, de acordo com a legislação em vigor.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Sobre o nosso clien",
-    "cat": "",
-    "loc": "Sines",
-    "at": "2026-12-11T17:54:23.000Z"
-   },
-   {
-    "t": "Subchefe de Cozinha - Melides",
-    "url": "https://www.net-empregos.com/16357922/subchefe-de-cozinha-melides/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Michael Page&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Hotelaria / Turismo&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;Assegurar e garantir a preparação e organização dos serviços de cozinha bem como a satisfação dos clientes.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Sobre o nosso ",
-    "cat": "",
-    "loc": "Melides",
-    "at": "2026-12-11T17:54:23.000Z"
-   },
-   {
-    "t": "Assistente de Consultório (m/f)  Almada",
-    "url": "https://www.net-empregos.com/16357893/assistente-de-consultorio-m-f-almada/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Affidea Saúde&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Saúde / Medicina / Enfermagem&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;O Grupo Affidea é uma multinacional presente em 14 países da Europa e reconhecida pelo seu posicionamento de referência na área da saúde. Em Portugal, o",
-    "cat": "",
-    "loc": "Almada",
-    "at": "2026-12-11T17:50:52.000Z"
-   },
-   {
-    "t": "Técnico Superior de Segurança (M/F) - Portugal Ref: 127934",
-    "url": "https://www.net-empregos.com/16357805/tecnico-superior-de-seguranca-m-f-portugal-ref-127934/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;ManpowerGroup Portugal&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Serviços Técnicos&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Lisboa&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;A Manpower Business Professionals está a recrutar um &lt;strong&gt;Técnico Superior de Segurança no Trabalho (M/F)&lt;/strong&gt; para integrar uma",
-    "cat": "",
-    "loc": "sines",
-    "at": "2026-12-11T17:44:44.000Z"
-   },
-   {
-    "t": "Diretor de Obra (M/F) - Lisboa Ref: 127935",
-    "url": "https://www.net-empregos.com/16357804/diretor-de-obra-m-f-lisboa-ref-127935/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;ManpowerGroup Portugal&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Serviços Técnicos&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Lisboa&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;h3&gt;??? Estamos a Recrutar | Diretor de Obra (M/F) ??&lt;/h3&gt; &lt;p&gt;A Manpower Business Professionals está a recrutar um &lt;strong&gt;Diretor d",
-    "cat": "",
-    "loc": "sines",
-    "at": "2026-12-11T17:44:44.000Z"
-   },
-   {
-    "t": "Gestor de Projeto (M/F) - Lisboa Ref: 127937",
-    "url": "https://www.net-empregos.com/16357803/gestor-de-projeto-m-f-lisboa-ref-127937/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;ManpowerGroup Portugal&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Serviços Técnicos&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Lisboa&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;A Manpower Business Professionals está a recrutar um(a) &lt;strong&gt;Gestor(a) de Projetos (M/F)&lt;/strong&gt; para integrar uma empresa de refer",
-    "cat": "",
-    "loc": "sines",
-    "at": "2026-12-11T17:44:44.000Z"
-   },
-   {
-    "t": "Engenheiro de Automação de Sistemas de Produção  Business Analyst",
-    "url": "https://www.net-empregos.com/16357763/engenheiro-de-automacao-de-sistemas-de-producao-business-analyst/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;MC Talent Search&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Engenharia ( Eletrotecnica )&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt;Outros Locais - Estrangeiro&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Engenheiro de Automação de Sistemas de Produção  Business Analyst\n\nLocalização: Meyreuil, França (2 dias de trabalho remoto por sem",
-    "cat": "",
-    "loc": "sines",
-    "at": "2026-12-11T17:35:12.000Z"
-   },
-   {
-    "t": "Cybersecurity IT_OT Manager",
-    "url": "https://www.net-empregos.com/16357759/cybersecurity-it-ot-manager/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Randstad Portugal&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Informática ( Gestão de Redes )&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;A Randstad é a empresa mundial líder em talentos. Trabalhamos diariamente para encontrar as melhores oportunidades para os nossos candidatos, ajud",
-    "cat": "",
-    "loc": "Setubal",
-    "at": "2026-12-11T17:26:45.000Z"
-   },
-   {
-    "t": "DIREÇÃO DE BUSINESS INTELLIGENCE E TRANSFORMAÇÃO DIGITAL 1 vaga de Técnico - Lisboa (M/F)",
-    "url": "https://www.net-empregos.com/16357649/direcao-de-business-intelligence-e-transformacao-digital-1-vaga-de-tecnico-lisboa-m-f/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Aicep Portugal Global, E.P.E.&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Informática ( Analise de Sistemas )&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Lisboa&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;A Agência para o Investimento e Comércio Externo de Portugal, E.P.E. - AICEP -, entidade pública de natureza empresarial vocacionad",
-    "cat": "",
-    "loc": "SINES",
-    "at": "2026-12-11T17:47:50.000Z"
-   },
-   {
-    "t": "Operador de Máquinas CNC (M/F/D)",
-    "url": "https://www.net-empregos.com/16357612/operador-de-maquinas-cnc-m-f-d/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Job Impulse Portugal&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;b&gt;Caracterização do cliente:&lt;/b&gt;\nA Job Impulse está a recrutar Operador de máquinas CNC para uma empresa cliente de referência na zona de Set",
-    "cat": "",
-    "loc": "Setubal",
-    "at": "2026-12-11T17:15:06.000Z"
-   },
-   {
-    "t": "Operador de Máquinas (M/F/D)",
-    "url": "https://www.net-empregos.com/16357611/operador-de-maquinas-m-f-d/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Job Impulse Portugal&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;b&gt;Caracterização do cliente:&lt;/b&gt;\nA Job Impulse está a recrutar Operador de máquinas  para uma empresa cliente de referência na zona de Setúba",
-    "cat": "",
-    "loc": "Setubal",
-    "at": "2026-12-11T17:15:06.000Z"
-   },
-   {
-    "t": "Operador de Armazém (M/F/D) - Palmela",
-    "url": "https://www.net-empregos.com/16357608/operador-de-armazem-m-f-d-palmela/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Job Impulse Portugal&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;b&gt;Caracterização do cliente:&lt;/b&gt;\nA Job Impulse está a recrutar Operador de Armazém (M/F/D) para cliente na zona de Palmela.\n\nHorário 2 a 6: 0",
+    "t": "Soldador (M/F) - Palmela",
+    "url": "https://www.net-empregos.com/16358542/soldador-m-f-palmela/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Conservação / Manutenção / Técnica&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que",
     "cat": "",
     "loc": "Palmela",
-    "at": "2026-12-11T17:15:06.000Z"
+    "at": "2026-12-12T00:27:28.000Z"
    },
    {
-    "t": "Eletricista (M/F/D)",
-    "url": "https://www.net-empregos.com/16357587/eletricista-m-f-d/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Job Impulse Portugal&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Conservação / Manutenção / Técnica&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;b&gt;Caracterização do cliente:&lt;/b&gt;\nA Job Impulse está a recrutar  Eletricista (M/F/D) para cliente na zona de Lisboa.\n\n&lt;b&gt;D",
+    "t": "Soldador Mig-Mag (M/F) - Quinta do Anjo",
+    "url": "https://www.net-empregos.com/16358541/soldador-mig-mag-m-f-quinta-do-anjo/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com",
     "cat": "",
     "loc": "Setubal",
-    "at": "2026-12-11T17:15:06.000Z"
+    "at": "2026-12-12T00:27:28.000Z"
    },
    {
-    "t": "Technical Document Controller (M/F) - Sines",
-    "url": "https://www.net-empregos.com/16357583/technical-document-controller-m-f-sines/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Technoedif Engenharia, S.A.&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Administração / Secretariado&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Sobre a TECHNOEDIF:\n\nA TECHNOEDIF Engenharia, SA é a maior empresa de engenharia portuguesa nos sectores da Indústria e Energia, com experi",
+    "t": "Condutor de Empilhador (M/F) - Quinta do Anjo",
+    "url": "https://www.net-empregos.com/16358540/condutor-de-empilhador-m-f-quinta-do-anjo/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com",
     "cat": "",
-    "loc": "Sines",
-    "at": "2026-12-11T16:57:48.000Z"
+    "loc": "Setubal",
+    "at": "2026-12-12T00:27:28.000Z"
    },
    {
-    "t": "Chefe de Turno (M/F/D) - Setúbal",
-    "url": "https://www.net-empregos.com/16357580/chefe-de-turno-m-f-d-setubal/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Job Impulse Portugal&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;b&gt;Caracterização do cliente:&lt;/b&gt;\nA Job Impulse está a recrutar Chefe de Turno (M/F/D) para cliente situado na zona de Setúbal.\n\n\n&lt;b&gt;",
+    "t": "Operador de produção (M/F) - Quinta do Anjo",
+    "url": "https://www.net-empregos.com/16358539/operador-de-producao-m-f-quinta-do-anjo/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com",
+    "cat": "",
+    "loc": "Setubal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador Polivalente (M/F) - Barreiro",
+    "url": "https://www.net-empregos.com/16358538/operador-polivalente-m-f-barreiro/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Conservação / Manutenção / Técnica&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nA Eurofirms Selection é a divisão do grupo Eurofirms especializada na seleção e contratação direta, de perfis qualificados",
+    "cat": "",
+    "loc": "Barreiro",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Manobrador (M/F) - Margem Sul",
+    "url": "https://www.net-empregos.com/16358537/manobrador-m-f-margem-sul/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Engenharia ( Ambiente )&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nA Eurofirms Selection é a divisão do grupo Eurofirms especializada na seleção e contratação direta, de perfis qualificados, para os n",
+    "cat": "",
+    "loc": "Setubal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador de Máquina (M/F) - Barreiro",
+    "url": "https://www.net-empregos.com/16358536/operador-de-maquina-m-f-barreiro/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos ",
+    "cat": "",
+    "loc": "Barreiro",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Pintor (M/F) - Montijo",
+    "url": "https://www.net-empregos.com/16358535/pintor-m-f-montijo/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Construção Civil&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com bas",
+    "cat": "",
+    "loc": "Montijo",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Pedreiro (M/F) - Montijo",
+    "url": "https://www.net-empregos.com/16358534/pedreiro-m-f-montijo/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Construção Civil&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com bas",
+    "cat": "",
+    "loc": "Montijo",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Canalizador (M/F) - Montijo",
+    "url": "https://www.net-empregos.com/16358533/canalizador-m-f-montijo/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Construção Civil&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com bas",
+    "cat": "",
+    "loc": "Montijo",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador de armazém (M/F) - Montijo",
+    "url": "https://www.net-empregos.com/16358532/operador-de-armazem-m-f-montijo/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Administração / Secretariado&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Lisboa&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que cresce",
+    "cat": "",
+    "loc": "Montijo",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador Ajudante (M/F) - Pegões",
+    "url": "https://www.net-empregos.com/16358531/operador-ajudante-m-f-pegoes/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Agricultura / Florestas / Pescas&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que c",
+    "cat": "",
+    "loc": "Setubal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Administrativo de Operações (M/F) - Montijo",
+    "url": "https://www.net-empregos.com/16358530/administrativo-de-operacoes-m-f-montijo/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Administração / Secretariado&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Lisboa&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que cresce",
+    "cat": "",
+    "loc": "Montijo",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Técnico de Eletricista (M/F) - Quinta do Anjo",
+    "url": "https://www.net-empregos.com/16358529/tecnico-de-eletricista-m-f-quinta-do-anjo/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com",
+    "cat": "",
+    "loc": "Setubal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador de armazém (M/F) - Pegões",
+    "url": "https://www.net-empregos.com/16358528/operador-de-armazem-m-f-pegoes/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Comercial / Vendas&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com b",
+    "cat": "",
+    "loc": "Setubal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Comercial (M/F) - Setúbal",
+    "url": "https://www.net-empregos.com/16358527/comercial-m-f-setubal/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Lojas / Comércio / Balcão&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemo",
     "cat": "",
     "loc": "Setúbal",
-    "at": "2026-12-11T17:15:06.000Z"
+    "at": "2026-12-12T00:27:28.000Z"
    },
    {
-    "t": "Assistente de Logística (M/F/D) Setúbal",
-    "url": "https://www.net-empregos.com/16357572/assistente-de-logistica-m-f-d-setubal/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Job Impulse Portugal&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;b&gt;Caracterização do cliente:&lt;/b&gt;\nA Job Impulse está a recrutar Assistente de Logística (M/F/D) para cliente na zona de Setúbal.\n\n&lt;b&gt;",
-    "cat": "",
-    "loc": "Setúbal",
-    "at": "2026-12-11T17:15:06.000Z"
-   },
-   {
-    "t": "Ajudante de Mecânico (M/F/D) Almada",
-    "url": "https://www.net-empregos.com/16357569/ajudante-de-mecanico-m-f-d-almada/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Job Impulse Portugal&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Conservação / Manutenção / Técnica&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;b&gt;Caracterização do cliente:&lt;/b&gt;\nA Job Impulse está a recrutar Ajudante de Mecânico (M/F/D) para a zona de Almada.\n\n&lt;b&gt;De",
-    "cat": "",
-    "loc": "Almada",
-    "at": "2026-12-11T17:15:06.000Z"
-   },
-   {
-    "t": "Ajudante de Eletricista (M/F/D)",
-    "url": "https://www.net-empregos.com/16357568/ajudante-de-eletricista-m-f-d/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Job Impulse Portugal&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Conservação / Manutenção / Técnica&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;b&gt;Caracterização do cliente:&lt;/b&gt;\nA Job Impulse está a recrutar  Eletricista (M/F/D) para cliente na zona de Lisboa.\n\n&lt;b&gt;D",
-    "cat": "",
-    "loc": "Setubal",
-    "at": "2026-12-11T17:15:06.000Z"
-   },
-   {
-    "t": "Operador de Armazém (M/F) - Ermidas do Sado",
-    "url": "https://www.net-empregos.com/16357557/operador-de-armazem-m-f-ermidas-do-sado/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Timing &lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;b&gt;Caracterização do cliente:&lt;/b&gt;\nA TIMING, Empresa de Gestão de Recursos Humanos, com escritórios de Norte a Sul de Portugal, encontra-se a recrutar op",
-    "cat": "",
-    "loc": "Setubal",
-    "at": "2026-12-11T16:56:47.000Z"
-   },
-   {
-    "t": "Business developer- packaging (m/f/x)",
-    "url": "https://www.net-empregos.com/16357542/business-developer-packaging-m-f-x/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Randstad Portugal&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Comercial / Vendas&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Porto&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;A Randstad é a empresa mundial líder em talentos. Trabalhamos diariamente para encontrar as melhores oportunidades para os nossos candidatos, ajudando-os a alcan",
-    "cat": "",
-    "loc": "sines",
-    "at": "2026-12-11T17:07:59.000Z"
-   },
-   {
-    "t": "Supervisor/a de Armazém (M/F)  Palmela",
-    "url": "https://www.net-empregos.com/16357525/supervisor-a-de-armazem-m-f-palmela/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;AVAILABLE PURPLE, LDA&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;A HOMYCASA é uma empresa apaixonada pelo design e conforto para o lar desde 2017, que procura diariamente proporcionar aos seus clientes soluções que ",
+    "t": "Pintor/a de automóvel (M/F) - Palmela",
+    "url": "https://www.net-empregos.com/16358526/pintor-a-de-automovel-m-f-palmela/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com",
     "cat": "",
     "loc": "Palmela",
-    "at": "2026-12-11T16:51:24.000Z"
+    "at": "2026-12-12T00:27:28.000Z"
    },
    {
-    "t": "Ajudantes de Eletricidade - Paragem Industrial Seixal",
-    "url": "https://www.net-empregos.com/16357461/ajudantes-de-eletricidade-paragem-industrial-seixal/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;EXCLUSIVE FRACTION LDA&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Conservação / Manutenção / Técnica&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;A EXCLUSIVE FRACTION, Lda. está atualmente em processo de recrutamento de Ajudantes de Eletricidade - Seixal.\n\nTipo de Trabalho: Ajudantes",
+    "t": "Administrativo/a (M/F) - Palmela",
+    "url": "https://www.net-empregos.com/16358525/administrativo-a-m-f-palmela/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Administração / Secretariado&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que cresc",
+    "cat": "",
+    "loc": "Palmela",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Vendedor/a na loja (M/F) - Sesimbra - Curta Duração",
+    "url": "https://www.net-empregos.com/16358524/vendedor-a-na-loja-m-f-sesimbra-curta-duracao/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Comercial / Vendas&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com b",
+    "cat": "",
+    "loc": "Sesimbra",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Preparador de Viaturas (M/F) - Montijo",
+    "url": "https://www.net-empregos.com/16358523/preparador-de-viaturas-m-f-montijo/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Engenharia ( Mecanica )&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos ",
+    "cat": "",
+    "loc": "Montijo",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Polidor/a (M/F) - Montijo",
+    "url": "https://www.net-empregos.com/16358522/polidor-a-m-f-montijo/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Engenharia ( Mecanica )&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos ",
+    "cat": "",
+    "loc": "Montijo",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Pintor/a Automóvel (M/F) - Montijo",
+    "url": "https://www.net-empregos.com/16358521/pintor-a-automovel-m-f-montijo/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Engenharia ( Mecanica )&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos ",
+    "cat": "",
+    "loc": "Montijo",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador Não Especializado (M/F) - Pinhal Novo",
+    "url": "https://www.net-empregos.com/16358520/operador-nao-especializado-m-f-pinhal-novo/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Conservação / Manutenção / Técnica&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que",
+    "cat": "",
+    "loc": "Pinhal Novo",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Comercial (M/F) - Setúbal",
+    "url": "https://www.net-empregos.com/16358519/comercial-m-f-setubal/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Lojas / Comércio / Balcão&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemo",
+    "cat": "",
+    "loc": "Setúbal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Técnico/a de manutenção (M/F) - Setúbal",
+    "url": "https://www.net-empregos.com/16358518/tecnico-a-de-manutencao-m-f-setubal/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Conservação / Manutenção / Técnica&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que",
+    "cat": "",
+    "loc": "Setúbal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Repositor (M/F) - Montijo",
+    "url": "https://www.net-empregos.com/16358516/repositor-m-f-montijo/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Lojas / Comércio / Balcão&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemo",
+    "cat": "",
+    "loc": "Montijo",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador de Caixa (M/F) - Montijo",
+    "url": "https://www.net-empregos.com/16358515/operador-de-caixa-m-f-montijo/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Lojas / Comércio / Balcão&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemo",
+    "cat": "",
+    "loc": "Montijo",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador de Caixa (M/F) - Montijo",
+    "url": "https://www.net-empregos.com/16358514/operador-de-caixa-m-f-montijo/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Lojas / Comércio / Balcão&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemo",
+    "cat": "",
+    "loc": "Montijo",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Ajudante de Mecânico (M/F) - Palmela",
+    "url": "https://www.net-empregos.com/16358513/ajudante-de-mecanico-m-f-palmela/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Conservação / Manutenção / Técnica&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que",
+    "cat": "",
+    "loc": "Palmela",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador de Produção (M/F) - Mitrena",
+    "url": "https://www.net-empregos.com/16358512/operador-de-producao-m-f-mitrena/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com",
+    "cat": "",
+    "loc": "Setubal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador de Produção (M/F) - Palmela",
+    "url": "https://www.net-empregos.com/16358511/operador-de-producao-m-f-palmela/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com",
+    "cat": "",
+    "loc": "Palmela",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador de Armazém (M/F) - Palmela",
+    "url": "https://www.net-empregos.com/16358510/operador-de-armazem-m-f-palmela/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com",
+    "cat": "",
+    "loc": "Palmela",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Técnico/a de manutenção (M/F) - Palmela",
+    "url": "https://www.net-empregos.com/16358509/tecnico-a-de-manutencao-m-f-palmela/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com",
+    "cat": "",
+    "loc": "Palmela",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador de produção (M/F) - Palmela",
+    "url": "https://www.net-empregos.com/16358508/operador-de-producao-m-f-palmela/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com",
+    "cat": "",
+    "loc": "Palmela",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Talhante/Cortador (M/F) - Palmela",
+    "url": "https://www.net-empregos.com/16358507/talhante-cortador-m-f-palmela/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Lojas / Comércio / Balcão&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemo",
+    "cat": "",
+    "loc": "Palmela",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador de Logística (M/F) - Quinta da Marquesa",
+    "url": "https://www.net-empregos.com/16358506/operador-de-logistica-m-f-quinta-da-marquesa/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com",
+    "cat": "",
+    "loc": "Setubal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Eletricista Industrial (M/F) - Palmela",
+    "url": "https://www.net-empregos.com/16358505/eletricista-industrial-m-f-palmela/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com",
+    "cat": "",
+    "loc": "Palmela",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador de Produção (M/F) - Palmela",
+    "url": "https://www.net-empregos.com/16358504/operador-de-producao-m-f-palmela/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com",
+    "cat": "",
+    "loc": "Palmela",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Técnico(a) de Cadastro Patrimonial (M/F) - Mitrena",
+    "url": "https://www.net-empregos.com/16358503/tecnico-a-de-cadastro-patrimonial-m-f-mitrena/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Administração / Secretariado&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que cresc",
+    "cat": "",
+    "loc": "Setubal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Gestor de Cafetaria (M/F) - Seixal",
+    "url": "https://www.net-empregos.com/16358502/gestor-de-cafetaria-m-f-seixal/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Lojas / Comércio / Balcão&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nA Eurofirms Selection é a divisão do grupo Eurofirms especializada na seleção e contratação direta, de perfis qualificados, para os",
     "cat": "",
     "loc": "Seixal",
-    "at": "2026-12-11T16:46:25.000Z"
+    "at": "2026-12-12T00:27:28.000Z"
    },
    {
-    "t": "Ajudante com experiencia para a construção",
-    "url": "https://www.net-empregos.com/16357447/ajudante-com-experiencia-para-a-construcao/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;RUIVOASIS LDA&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Construção Civil&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Admitimos para os nossos quadros como efectivos ajudantes polivalentes para construção civil nas diferentes areas: Pintura,pladur,ferro,confragem,estrutura,canalizac",
+    "t": "Responsável de Turno (M/F) - Seixal",
+    "url": "https://www.net-empregos.com/16358500/responsavel-de-turno-m-f-seixal/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Lojas / Comércio / Balcão&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nA Eurofirms Selection é a divisão do grupo Eurofirms especializada na seleção e contratação direta, de perfis qualificados, para os",
     "cat": "",
-    "loc": "Setubal",
-    "at": "2026-12-11T16:34:11.000Z"
+    "loc": "Seixal",
+    "at": "2026-12-12T00:27:28.000Z"
    },
    {
-    "t": "Comercial de Ponto de Venda (M/F) | Tabaco Aquecido | Barreiro Ref: 127919",
-    "url": "https://www.net-empregos.com/16357444/comercial-de-ponto-de-venda-m-f-tabaco-aquecido-barreiro-ref-127919/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;ManpowerGroup Portugal&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Lojas / Comércio / Balcão&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; ( Todas as Zonas )&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;h3&gt;Comercial de Ponto de Venda (M/F) | Tabaco Aquecido | Barreiro&lt;/h3&gt; &lt;p&gt;A &lt;strong&gt;Manpower&lt;/strong&gt;, lí",
-    "cat": "",
-    "loc": "Barreiro",
-    "at": "2026-12-11T16:34:13.000Z"
-   },
-   {
-    "t": "Pedreiro / Chefe de equipa",
-    "url": "https://www.net-empregos.com/16357413/pedreiro-chefe-de-equipa/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;RUIVOASIS LDA&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Construção Civil&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Empresa procura pedreiro capaz de executar obra de raiz e orientar o trabalho dos colegas ajudantes\nDevera viver em Setúbal ou muito próximo ter carta de condução qu",
-    "cat": "",
-    "loc": "Setubal",
-    "at": "2026-12-11T16:24:37.000Z"
-   },
-   {
-    "t": "Vendedor Comércio B2B (m/f) - AutoUsados -Corroios",
-    "url": "https://www.net-empregos.com/16357358/vendedor-comercio-b2b-m-f-autousados-corroios/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Grupo Auto-Industrial&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Comercial / Vendas&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Descrição da função\nPara integração na equipa de vendas da AUTOUSADOS em Corroios.\n\nPerfil pretendido\nHabilitações Académicas mínimas: 12 ano de escolarida",
-    "cat": "",
-    "loc": "Setubal",
-    "at": "2026-12-11T16:10:29.000Z"
-   },
-   {
-    "t": "Ó RIO - Empregado de mesa - Barreiro",
-    "url": "https://www.net-empregos.com/16357325/o-rio-empregado-de-mesa-barreiro/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Universo Ó&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Hotelaria / Turismo&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Empregado de mesa para o Ó RIO no Barreiro. \n\nPerfil: \n\n- Experiência comprovada nas funções (FACTOR OBRIGATÓRIO para considerarmos a candidatura) \n- Conhecimento de",
+    "t": "Operador Praticante (M/F) - Barreiro",
+    "url": "https://www.net-empregos.com/16358499/operador-praticante-m-f-barreiro/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com",
     "cat": "",
     "loc": "Barreiro",
-    "at": "2026-12-11T15:56:10.000Z"
+    "at": "2026-12-12T00:27:28.000Z"
    },
    {
-    "t": "Cozinheiro (M/F) para o Barreiro",
-    "url": "https://www.net-empregos.com/16357324/cozinheiro-m-f-para-o-barreiro/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Universo Ó&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Restauração / Bares / Pastelarias&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Estabelecimento no Barreiro admite colaborador\n\nRequisitos:\n- Formação técnica em cozinha ou formação de base equivalente\n- Assiduidade e pontualidade;",
-    "cat": "",
-    "loc": "Barreiro",
-    "at": "2026-12-11T15:57:13.000Z"
-   },
-   {
-    "t": "Ó RIO - Empregado de copa - Barreiro",
-    "url": "https://www.net-empregos.com/16357323/o-rio-empregado-de-copa-barreiro/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Universo Ó&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Restauração / Bares / Pastelarias&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Empregado de balcão / copa para o Ó RIO no Barreiro. \n\nPerfil: \n\n- Experiência comprovada nas funções (FACTOR OBRIGATÓRIO) \n- Dinâmico \n- Proativo\n- Re",
-    "cat": "",
-    "loc": "Barreiro",
-    "at": "2026-12-11T15:57:13.000Z"
-   },
-   {
-    "t": "Assistente de Consultoria Arquivistica (m/f) - Palmela/Montijo",
-    "url": "https://www.net-empregos.com/16357278/assistente-de-consultoria-arquivistica-m-f-palmela-montijo/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;E A D - EMPRESA DE ARQUIVO DE DOCUMENTAÇÃO S A&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Administração / Secretariado&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;A Empresa de Arquivo de Documentação, S.A. (EAD) é uma referência nacional na área da Gestão Documental e Arquivo. Há ma",
-    "cat": "",
-    "loc": "Palmela",
-    "at": "2026-12-11T15:38:55.000Z"
-   },
-   {
-    "t": "Freight Forwarding Manager (M/F) - Vila Nova de Gaia Ref: 127905",
-    "url": "https://www.net-empregos.com/16357261/freight-forwarding-manager-m-f-vila-nova-de-gaia-ref-127905/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;ManpowerGroup Portugal&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Serviços Técnicos&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Porto&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;A Manpower Business Professionals, a global leader in talent management solutions, is currently recruiting a&nbsp;&lt;strong&gt;Freight Forwarding M",
-    "cat": "",
-    "loc": "sines",
-    "at": "2026-12-11T15:39:28.000Z"
-   },
-   {
-    "t": "Encarregado de Frente (M/F) - Lisboa Ref: 127906",
-    "url": "https://www.net-empregos.com/16357260/encarregado-de-frente-m-f-lisboa-ref-127906/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;ManpowerGroup Portugal&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Serviços Técnicos&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Lisboa&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;strong&gt;Encarregado de Frente (M/F) Lisboa&lt;/strong&gt;&lt;br&gt; A Manpower Business Professionals, líder global em soluções de gestão de talento, ",
-    "cat": "",
-    "loc": "sines",
-    "at": "2026-12-11T15:39:28.000Z"
-   },
-   {
-    "t": "Chefe de Oficina (M/F) - Estarreja Ref: 127907",
-    "url": "https://www.net-empregos.com/16357259/chefe-de-oficina-m-f-estarreja-ref-127907/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;ManpowerGroup Portugal&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Serviços Técnicos&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; ( Todas as Zonas )&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;A Manpower Business Professionals, líder global em soluções de gestão de talento, encontra-se a recrutar um &lt;strong&gt;Chefe de Ofic",
-    "cat": "",
-    "loc": "sines",
-    "at": "2026-12-11T15:39:28.000Z"
-   },
-   {
-    "t": "Diretor de Obra Sénior (M/F) - Porto Ref: 127908",
-    "url": "https://www.net-empregos.com/16357258/diretor-de-obra-senior-m-f-porto-ref-127908/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;ManpowerGroup Portugal&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Serviços Técnicos&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Porto&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;A Manpower Business Professionals, líder global em soluções de gestão de talento, encontra-se a recrutar um(a) &lt;strong&gt;Diretor(a) de Obra Sénior - Obra",
-    "cat": "",
-    "loc": "sines",
-    "at": "2026-12-11T15:39:28.000Z"
-   },
-   {
-    "t": "RFQ Buyer (M/F) - Ovar Ref: 127912",
-    "url": "https://www.net-empregos.com/16357256/rfq-buyer-m-f-ovar-ref-127912/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;ManpowerGroup Portugal&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Serviços Técnicos&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Aveiro&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;h1&gt;A Manpower Business Professionals&lt;strong&gt;, &lt;/strong&gt;a global leader in talent solutions, is currently recruiting an RFQ Buyer on behal",
-    "cat": "",
-    "loc": "sines",
-    "at": "2026-12-11T15:39:28.000Z"
-   },
-   {
-    "t": "Technical Project Manager (M/F) - Ovar Ref: 127913",
-    "url": "https://www.net-empregos.com/16357255/technical-project-manager-m-f-ovar-ref-127913/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;ManpowerGroup Portugal&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Contabilidade / Finanças&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Aveiro&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;&lt;strong&gt;A Manpower Business Professionals&lt;/strong&gt;, a global leader in talent solutions, is currently recruiting a &lt;strong&gt",
-    "cat": "",
-    "loc": "sines",
-    "at": "2026-12-11T15:39:28.000Z"
-   },
-   {
-    "t": "Orçamentista de Construção Civil (m/f)  Grande Lisboa",
-    "url": "https://www.net-empregos.com/16357206/orcamentista-de-construcao-civil-m-f-grande-lisboa/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Imotelha Group&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Construção Civil&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;A Imotelha Group procura um(a) Orçamentista para reforçar a sua equipa técnica. A função consiste em preparar orçamentos para obras de construção e remodelação, des",
-    "cat": "",
-    "loc": "Setubal",
-    "at": "2026-12-11T15:18:33.000Z"
-   },
-   {
-    "t": "Buyer (M/F) - Vila do Conde Ref: 127902",
-    "url": "https://www.net-empregos.com/16357122/buyer-m-f-vila-do-conde-ref-127902/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;ManpowerGroup Portugal&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Serviços Técnicos&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Porto&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;A Manpower Business Professionals, líder global em soluções de gestão de talento, encontra-se a recrutar a posição de &lt;strong&gt;Senior Fashion B",
-    "cat": "",
-    "loc": "sines",
-    "at": "2026-12-11T15:05:12.000Z"
-   },
-   {
-    "t": "Diretor de Produção (M/F) - Braga Ref: 127903",
-    "url": "https://www.net-empregos.com/16357121/diretor-de-producao-m-f-braga-ref-127903/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;ManpowerGroup Portugal&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Serviços Técnicos&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Braga&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;A Manpower Business Professionals, líder global em soluções de gestão de talento, encontra-se a recrutar a posição de &lt;strong&gt;Diretor de Produ",
-    "cat": "",
-    "loc": "sines",
-    "at": "2026-12-11T15:05:12.000Z"
-   },
-   {
-    "t": "Orçamentista (M/F) - Vila Nova de Famalicão Ref: 127904",
-    "url": "https://www.net-empregos.com/16357120/orcamentista-m-f-vila-nova-de-famalicao-ref-127904/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;ManpowerGroup Portugal&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Serviços Técnicos&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Braga&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;A Manpower Business Professionals, líder global em soluções de gestão de talento, está a recrutar um &lt;strong&gt;Orçamentista &lt;/strong&gt;para ",
-    "cat": "",
-    "loc": "sines",
-    "at": "2026-12-11T15:05:12.000Z"
-   },
-   {
-    "t": "Médica Dentista com Formação em Harmonização Orofacial (M/F)",
-    "url": "https://www.net-empregos.com/16357113/medica-dentista-com-formacao-em-harmonizacao-orofacial-m-f/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Anónimo &lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Saúde / Medicina / Enfermagem&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;A Smile Concept Medicina Dentária e Integrativa é uma clínica de referência na área da Medicina Dentária e Estética Facial, localizada em Setúbal . Procuramo",
-    "cat": "",
-    "loc": "Setubal",
-    "at": "2026-12-11T15:04:26.000Z"
-   },
-   {
-    "t": "Credit Collection and Billing Trainee (IEFP internship)",
-    "url": "https://www.net-empregos.com/16357111/credit-collection-and-billing-trainee-iefp-internship/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;ITSector&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Gestão de Empresas / Economia&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Porto&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Let's take a look at the profile we are looking for:\n- Degree in Business Administration or similar;\n- Eligible for an IEFP internship;\n- Interest in finance a",
-    "cat": "",
-    "loc": "sines",
-    "at": "2026-12-11T14:57:38.000Z"
-   },
-   {
-    "t": "Ajudante de cozinha (m/f)  Setúbal",
-    "url": "https://www.net-empregos.com/16357101/ajudante-de-cozinha-m-f-setubal/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Fator Inesgotável, Lda.&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Restauração / Bares / Pastelarias&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Taberna Londrina\nLocal: Setúbal\nFunção: Ajudante de cozinha (m/f)\nPostos: 2\nContrato: Full-Time\nHorário: Repartido e Rotativo\n\nA Taberna L",
-    "cat": "",
-    "loc": "Setúbal",
-    "at": "2026-12-11T14:58:39.000Z"
-   },
-   {
-    "t": "Rececionista de Loja e Contacto ao Cliente (Almada)",
-    "url": "https://www.net-empregos.com/16357076/rececionista-de-loja-e-contacto-ao-cliente-almada/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Audição Activa&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Call Center / Help Desk&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Rececionista de Loja e Contacto ao Cliente (m/f) - Almada\n\nRendimento médio superior a 1.200 ? - Sem Chamada Fria\n\nGostas de comunicar, acolher pessoas e din",
+    "t": "Ajudante de Mecânico (M/F) - Almada",
+    "url": "https://www.net-empregos.com/16358498/ajudante-de-mecanico-m-f-almada/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Conservação / Manutenção / Técnica&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que",
     "cat": "",
     "loc": "Almada",
-    "at": "2026-12-11T14:44:27.000Z"
+    "at": "2026-12-12T00:27:28.000Z"
    },
    {
-    "t": "Engenheiro/a de Automação",
-    "url": "https://www.net-empregos.com/16357055/engenheiro-a-de-automacao/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Modustech - Engenharia de Sistemas de Automação&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Engenharia ( Eletrotecnica )&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Pensamos de forma diferente. Fazemos com rigor. Respondemos pelos resultados.\n\nNa Modustech, acreditamos que fazer enge",
+    "t": "Administrativo de Armazém (M/F) - Montijo",
+    "url": "https://www.net-empregos.com/16358497/administrativo-de-armazem-m-f-montijo/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Lojas / Comércio / Balcão&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemo",
+    "cat": "",
+    "loc": "Montijo",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Motorista de Pesados (M/F) - Alcochete",
+    "url": "https://www.net-empregos.com/16358496/motorista-de-pesados-m-f-alcochete/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Lisboa&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nA Eurofirms Selection é a divisão do grupo Eurofirms especializada na seleção e contratação direta, de perfis qualificados, para os nosso",
+    "cat": "",
+    "loc": "Alcochete",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Administrativo de Logística (M/F) - Alcochete",
+    "url": "https://www.net-empregos.com/16358495/administrativo-de-logistica-m-f-alcochete/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Administração / Secretariado&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que cresc",
+    "cat": "",
+    "loc": "Alcochete",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador de Armazém (M/F) - Azeitão",
+    "url": "https://www.net-empregos.com/16358494/operador-de-armazem-m-f-azeitao/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos ",
+    "cat": "",
+    "loc": "Azeitão",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Pintor Auto (M/F) - Almada",
+    "url": "https://www.net-empregos.com/16358493/pintor-auto-m-f-almada/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Engenharia ( Mecanica )&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nA Eurofirms Selection é a divisão do grupo Eurofirms especializada na seleção e contratação direta, de perfis qualificados, para os n",
+    "cat": "",
+    "loc": "Almada",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operadores de Armazém (M/F) - Barreiro",
+    "url": "https://www.net-empregos.com/16358492/operadores-de-armazem-m-f-barreiro/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos ",
+    "cat": "",
+    "loc": "Barreiro",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Ajudante de Cozinha/Copa (M/F) - Seixal",
+    "url": "https://www.net-empregos.com/16358491/ajudante-de-cozinha-copa-m-f-seixal/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Comercial / Vendas&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com b",
+    "cat": "",
+    "loc": "Seixal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Ajudante de Cozinha (M/F) - Seixal",
+    "url": "https://www.net-empregos.com/16358490/ajudante-de-cozinha-m-f-seixal/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Comercial / Vendas&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com b",
+    "cat": "",
+    "loc": "Seixal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Serralheiro (M/F) - Palmela",
+    "url": "https://www.net-empregos.com/16358487/serralheiro-m-f-palmela/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Conservação / Manutenção / Técnica&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que",
+    "cat": "",
+    "loc": "Palmela",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador de Atendimento da Peixaria (M/F) - Barreiro - Vaga Pontual",
+    "url": "https://www.net-empregos.com/16358486/operador-de-atendimento-da-peixaria-m-f-barreiro-vaga-pontual/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Comercial / Vendas&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com b",
+    "cat": "",
+    "loc": "Barreiro",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador de Laboratório (M/F) - Setúbal",
+    "url": "https://www.net-empregos.com/16358485/operador-de-laboratorio-m-f-setubal/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos ",
+    "cat": "",
+    "loc": "Setúbal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador de Armazém (M/F) - Canha",
+    "url": "https://www.net-empregos.com/16358484/operador-de-armazem-m-f-canha/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos ",
     "cat": "",
     "loc": "Setubal",
-    "at": "2026-12-11T14:39:00.000Z"
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Manobrador de Retrátil (M/F) - Montijo",
+    "url": "https://www.net-empregos.com/16358483/manobrador-de-retratil-m-f-montijo/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos ",
+    "cat": "",
+    "loc": "Montijo",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Encarregado de Obra (M/F) - Comporta",
+    "url": "https://www.net-empregos.com/16358482/encarregado-de-obra-m-f-comporta/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Viseu&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com b",
+    "cat": "",
+    "loc": "Comporta",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Soldador (M/F) - Setúbal",
+    "url": "https://www.net-empregos.com/16358481/soldador-m-f-setubal/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com",
+    "cat": "",
+    "loc": "Setúbal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Bate-Chapas (M/F) - Bate-Chapas",
+    "url": "https://www.net-empregos.com/16358480/bate-chapas-m-f-bate-chapas/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Conservação / Manutenção / Técnica&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que",
+    "cat": "",
+    "loc": "Setubal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Administrativo de Contabilidade (M/F) - Pinhal Novo",
+    "url": "https://www.net-empregos.com/16358479/administrativo-de-contabilidade-m-f-pinhal-novo/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Administração / Secretariado&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que cresc",
+    "cat": "",
+    "loc": "Pinhal Novo",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Carregador (M/F) - Palmela",
+    "url": "https://www.net-empregos.com/16358478/carregador-m-f-palmela/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com",
+    "cat": "",
+    "loc": "Palmela",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Técnico de Manutenção de Piscinas (M/F) - Comporta",
+    "url": "https://www.net-empregos.com/16358477/tecnico-de-manutencao-de-piscinas-m-f-comporta/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Hotelaria / Turismo&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com ",
+    "cat": "",
+    "loc": "Comporta",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Chefe de Equipa (M/F) - Comporta",
+    "url": "https://www.net-empregos.com/16358476/chefe-de-equipa-m-f-comporta/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Hotelaria / Turismo&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com ",
+    "cat": "",
+    "loc": "Comporta",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador de Produção (M/F) - Quinta da Marquesa",
+    "url": "https://www.net-empregos.com/16358475/operador-de-producao-m-f-quinta-da-marquesa/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos ",
+    "cat": "",
+    "loc": "Setubal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador de Empilhador (M/F) - Mitrena",
+    "url": "https://www.net-empregos.com/16358474/operador-de-empilhador-m-f-mitrena/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com",
+    "cat": "",
+    "loc": "Setubal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador de loja (M/F) - Seixal",
+    "url": "https://www.net-empregos.com/16358473/operador-de-loja-m-f-seixal/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Lojas / Comércio / Balcão&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemo",
+    "cat": "",
+    "loc": "Seixal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador de loja (M/F) - Quinta do Conde",
+    "url": "https://www.net-empregos.com/16358472/operador-de-loja-m-f-quinta-do-conde/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Lojas / Comércio / Balcão&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemo",
+    "cat": "",
+    "loc": "Setubal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "SERVIÇO PONTUAL: Operador de Loja (M/F) - Setúbal (Monte Bello)",
+    "url": "https://www.net-empregos.com/16358471/servico-pontual-operador-de-loja-m-f-setubal-monte-bello/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Lojas / Comércio / Balcão&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemo",
+    "cat": "",
+    "loc": "Setúbal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "SERVIÇO PONTUAL: Operador de Loja (M/F) - Setúbal (Moinho do Frade)",
+    "url": "https://www.net-empregos.com/16358470/servico-pontual-operador-de-loja-m-f-setubal-moinho-do-frade/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Lojas / Comércio / Balcão&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemo",
+    "cat": "",
+    "loc": "Setúbal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "SERVIÇO PONTUAL: Operador de Loja (M/F) - Setúbal",
+    "url": "https://www.net-empregos.com/16358469/servico-pontual-operador-de-loja-m-f-setubal/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Lojas / Comércio / Balcão&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemo",
+    "cat": "",
+    "loc": "Setúbal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "SERVIÇO PONTUAL: Operador de Loja (M/F) - Setúbal (Estrada de Ciprestes)",
+    "url": "https://www.net-empregos.com/16358468/servico-pontual-operador-de-loja-m-f-setubal-estrada-de-ciprestes/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Lojas / Comércio / Balcão&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemo",
+    "cat": "",
+    "loc": "Setúbal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador de Loja (M/F) - Pinhal Novo",
+    "url": "https://www.net-empregos.com/16358467/operador-de-loja-m-f-pinhal-novo/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Lojas / Comércio / Balcão&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemo",
+    "cat": "",
+    "loc": "Pinhal Novo",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "SERVIÇO PONTUAL: Operador de Loja (M/F) - Palmela",
+    "url": "https://www.net-empregos.com/16358466/servico-pontual-operador-de-loja-m-f-palmela/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Lojas / Comércio / Balcão&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemo",
+    "cat": "",
+    "loc": "Palmela",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "SERVIÇO PONTUAL: Operador de Loja (M/F) - Azeitão",
+    "url": "https://www.net-empregos.com/16358465/servico-pontual-operador-de-loja-m-f-azeitao/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Lojas / Comércio / Balcão&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemo",
+    "cat": "",
+    "loc": "Azeitão",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador de Logística-Administrativa (M/F) - Fernando Pó",
+    "url": "https://www.net-empregos.com/16358464/operador-de-logistica-administrativa-m-f-fernando-po/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos ",
+    "cat": "",
+    "loc": "Setubal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Serralheiro (M/F) - Barreiro",
+    "url": "https://www.net-empregos.com/16358463/serralheiro-m-f-barreiro/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Construção Civil&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com bas",
+    "cat": "",
+    "loc": "Barreiro",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador de Empilhador (M/F) - Fernando Pó",
+    "url": "https://www.net-empregos.com/16358462/operador-de-empilhador-m-f-fernando-po/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com",
+    "cat": "",
+    "loc": "Setubal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Administrativo (M/F) - Palmela",
+    "url": "https://www.net-empregos.com/16358461/administrativo-m-f-palmela/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Administração / Secretariado&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que cresc",
+    "cat": "",
+    "loc": "Palmela",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador de Armazém (M/F) - Palmela",
+    "url": "https://www.net-empregos.com/16358460/operador-de-armazem-m-f-palmela/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Lojas / Comércio / Balcão&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemo",
+    "cat": "",
+    "loc": "Palmela",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Técnico de AVAC (M/F) - Setúbal",
+    "url": "https://www.net-empregos.com/16358459/tecnico-de-avac-m-f-setubal/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com",
+    "cat": "",
+    "loc": "Setúbal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Eletricista (M/F) - Setúbal",
+    "url": "https://www.net-empregos.com/16358458/eletricista-m-f-setubal/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com",
+    "cat": "",
+    "loc": "Setúbal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Administrativo de Logística (M/F) - Montijo",
+    "url": "https://www.net-empregos.com/16358457/administrativo-de-logistica-m-f-montijo/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos ",
+    "cat": "",
+    "loc": "Montijo",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Mecânico Industrial (M/F) - Palmela",
+    "url": "https://www.net-empregos.com/16358456/mecanico-industrial-m-f-palmela/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com",
+    "cat": "",
+    "loc": "Palmela",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador de Ensacamento (M/F) - Mitrena",
+    "url": "https://www.net-empregos.com/16358455/operador-de-ensacamento-m-f-mitrena/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com",
+    "cat": "",
+    "loc": "Setubal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Rececionista/Porteiro (M/F) - Fernando Pó",
+    "url": "https://www.net-empregos.com/16358454/rececionista-porteiro-m-f-fernando-po/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com",
+    "cat": "",
+    "loc": "Setubal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Auxiliar de Produção de Vinhos (M/F) - Fernando Pó",
+    "url": "https://www.net-empregos.com/16358453/auxiliar-de-producao-de-vinhos-m-f-fernando-po/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com",
+    "cat": "",
+    "loc": "Setubal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador de Produção (M/F) - Quinta do Anjo",
+    "url": "https://www.net-empregos.com/16358452/operador-de-producao-m-f-quinta-do-anjo/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com",
+    "cat": "",
+    "loc": "Setubal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Analista Financeiro (M/F) - Montijo",
+    "url": "https://www.net-empregos.com/16358451/analista-financeiro-m-f-montijo/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Administração / Secretariado&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que cresc",
+    "cat": "",
+    "loc": "Montijo",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Técnico de Manutenção (M/F) - Seixal",
+    "url": "https://www.net-empregos.com/16358450/tecnico-de-manutencao-m-f-seixal/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Conservação / Manutenção / Técnica&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que",
+    "cat": "",
+    "loc": "Seixal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador de Máquinas de Costura Industrial (M/F) - Quinta do Anjo",
+    "url": "https://www.net-empregos.com/16358449/operador-de-maquinas-de-costura-industrial-m-f-quinta-do-anjo/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com",
+    "cat": "",
+    "loc": "Setubal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador de Logística (M/F) -Montijo",
+    "url": "https://www.net-empregos.com/16358448/operador-de-logistica-m-f-montijo/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos ",
+    "cat": "",
+    "loc": "Montijo",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador de Armazém (M/F) - Montijo",
+    "url": "https://www.net-empregos.com/16358447/operador-de-armazem-m-f-montijo/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos ",
+    "cat": "",
+    "loc": "Montijo",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Conferente de Mercadorias (M/F) - Setúbal",
+    "url": "https://www.net-empregos.com/16358446/conferente-de-mercadorias-m-f-setubal/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos ",
+    "cat": "",
+    "loc": "Setúbal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Motorista de Ligeiros (M/F) - Mitrena, Setúbal",
+    "url": "https://www.net-empregos.com/16358445/motorista-de-ligeiros-m-f-mitrena-setubal/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos ",
+    "cat": "",
+    "loc": "Setúbal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Assistente Administrativo  (M/F) - Fernando Pó",
+    "url": "https://www.net-empregos.com/16358444/assistente-administrativo-m-f-fernando-po/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Administração / Secretariado&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que cresc",
+    "cat": "",
+    "loc": "Setubal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Fiel de Armazém (M/F) - Fernando Pó",
+    "url": "https://www.net-empregos.com/16358443/fiel-de-armazem-m-f-fernando-po/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos ",
+    "cat": "",
+    "loc": "Setubal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Eletricista (M/F) - Quinta do Anjo",
+    "url": "https://www.net-empregos.com/16358442/eletricista-m-f-quinta-do-anjo/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Engenharia ( Eletrotecnica )&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que cresc",
+    "cat": "",
+    "loc": "Setubal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador Ajudante de Charcutaria (M/F) - Barreiro",
+    "url": "https://www.net-empregos.com/16358441/operador-ajudante-de-charcutaria-m-f-barreiro/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Comercial / Vendas&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com b",
+    "cat": "",
+    "loc": "Barreiro",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Motorista de Pesados (M/F) - Seixal",
+    "url": "https://www.net-empregos.com/16358440/motorista-de-pesados-m-f-seixal/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com",
+    "cat": "",
+    "loc": "Seixal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Motorista de Pesados (M/F) - Seixal",
+    "url": "https://www.net-empregos.com/16358439/motorista-de-pesados-m-f-seixal/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com",
+    "cat": "",
+    "loc": "Seixal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador de Armazém (M/F) - Montijo",
+    "url": "https://www.net-empregos.com/16358438/operador-de-armazem-m-f-montijo/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos ",
+    "cat": "",
+    "loc": "Montijo",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador de Triagem de Resíduos (M/F) - Mitrena",
+    "url": "https://www.net-empregos.com/16358437/operador-de-triagem-de-residuos-m-f-mitrena/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com",
+    "cat": "",
+    "loc": "Setubal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador de Máquina (M/F) - Mitrena",
+    "url": "https://www.net-empregos.com/16358436/operador-de-maquina-m-f-mitrena/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com",
+    "cat": "",
+    "loc": "Setubal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Carregador (M/F) - Palmela",
+    "url": "https://www.net-empregos.com/16358435/carregador-m-f-palmela/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com",
+    "cat": "",
+    "loc": "Palmela",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Motorista de Pesados (M/F) - Palmela",
+    "url": "https://www.net-empregos.com/16358434/motorista-de-pesados-m-f-palmela/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos ",
+    "cat": "",
+    "loc": "Palmela",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador Fabril (M/F) - Palmela",
+    "url": "https://www.net-empregos.com/16358433/operador-fabril-m-f-palmela/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos ",
+    "cat": "",
+    "loc": "Palmela",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Repositor (M/F) - Barreiro",
+    "url": "https://www.net-empregos.com/16358432/repositor-m-f-barreiro/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Lojas / Comércio / Balcão&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemo",
+    "cat": "",
+    "loc": "Barreiro",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Motorista de Pesados de Distribuição (M/F) - Mitrena, Setúbal",
+    "url": "https://www.net-empregos.com/16358431/motorista-de-pesados-de-distribuicao-m-f-mitrena-setubal/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com",
+    "cat": "",
+    "loc": "Setúbal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Repositor (M/F) - Barreiro",
+    "url": "https://www.net-empregos.com/16358430/repositor-m-f-barreiro/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Lojas / Comércio / Balcão&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemo",
+    "cat": "",
+    "loc": "Barreiro",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador de Armazém (M/F) - Setúbal",
+    "url": "https://www.net-empregos.com/16358429/operador-de-armazem-m-f-setubal/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos ",
+    "cat": "",
+    "loc": "Setúbal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Empregado de Balcão (M/F) - Seixal",
+    "url": "https://www.net-empregos.com/16358428/empregado-de-balcao-m-f-seixal/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Comercial / Vendas&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Lisboa&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com ba",
+    "cat": "",
+    "loc": "Seixal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Bate-chapas (M/F) - Setúbal",
+    "url": "https://www.net-empregos.com/16358427/bate-chapas-m-f-setubal/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Engenharia ( Mecanica )&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos ",
+    "cat": "",
+    "loc": "Setúbal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Mecânico de Veículos (M/F) - Atalaia",
+    "url": "https://www.net-empregos.com/16358426/mecanico-de-veiculos-m-f-atalaia/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Engenharia ( Mecanica )&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos ",
+    "cat": "",
+    "loc": "Setubal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador de Logística (M/F) - Quinta do Anjo",
+    "url": "https://www.net-empregos.com/16358425/operador-de-logistica-m-f-quinta-do-anjo/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com",
+    "cat": "",
+    "loc": "Setubal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Motorista de Pesados (M/F) - Barreiro",
+    "url": "https://www.net-empregos.com/16358424/motorista-de-pesados-m-f-barreiro/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos ",
+    "cat": "",
+    "loc": "Barreiro",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador Cargas e Descargas (M/F) - Setúbal",
+    "url": "https://www.net-empregos.com/16358423/operador-cargas-e-descargas-m-f-setubal/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Conservação / Manutenção / Técnica&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que",
+    "cat": "",
+    "loc": "Setúbal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador Químico (M/F) - Mitrena",
+    "url": "https://www.net-empregos.com/16358422/operador-quimico-m-f-mitrena/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Conservação / Manutenção / Técnica&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que",
+    "cat": "",
+    "loc": "Setubal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Administrativo (M/F) - Fernando Pó",
+    "url": "https://www.net-empregos.com/16358420/administrativo-m-f-fernando-po/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos ",
+    "cat": "",
+    "loc": "Setubal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Project Manager (M/F) - Setúbal",
+    "url": "https://www.net-empregos.com/16358419/project-manager-m-f-setubal/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos ",
+    "cat": "",
+    "loc": "Setúbal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Administrativo de Logística (M/F) - Setúbal",
+    "url": "https://www.net-empregos.com/16358418/administrativo-de-logistica-m-f-setubal/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos ",
+    "cat": "",
+    "loc": "Setúbal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador de Caixa (M/F) - Seixal",
+    "url": "https://www.net-empregos.com/16358417/operador-de-caixa-m-f-seixal/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Lojas / Comércio / Balcão&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemo",
+    "cat": "",
+    "loc": "Seixal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Empregado de Balcão (M/F) - Montijo",
+    "url": "https://www.net-empregos.com/16358416/empregado-de-balcao-m-f-montijo/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Lojas / Comércio / Balcão&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemo",
+    "cat": "",
+    "loc": "Montijo",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador de Loja (M/F) - Almada",
+    "url": "https://www.net-empregos.com/16358415/operador-de-loja-m-f-almada/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Lojas / Comércio / Balcão&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Lisboa&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos",
+    "cat": "",
+    "loc": "Almada",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador de Caixa (M/F) - Montijo",
+    "url": "https://www.net-empregos.com/16358414/operador-de-caixa-m-f-montijo/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Lojas / Comércio / Balcão&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemo",
+    "cat": "",
+    "loc": "Montijo",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador Fabril (M/F) - Pegões",
+    "url": "https://www.net-empregos.com/16358413/operador-fabril-m-f-pegoes/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com",
+    "cat": "",
+    "loc": "Setubal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador de Armazém (M/F) - Quinta da Marquesa",
+    "url": "https://www.net-empregos.com/16358412/operador-de-armazem-m-f-quinta-da-marquesa/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos ",
+    "cat": "",
+    "loc": "Setubal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador de Produção (M/F) - Palmela",
+    "url": "https://www.net-empregos.com/16358411/operador-de-producao-m-f-palmela/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos ",
+    "cat": "",
+    "loc": "Palmela",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador de Armazém (M/F) - Montijo",
+    "url": "https://www.net-empregos.com/16358410/operador-de-armazem-m-f-montijo/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Lojas / Comércio / Balcão&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemo",
+    "cat": "",
+    "loc": "Montijo",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Técnico de Manutenção (M/F) - Charneca da Caparica",
+    "url": "https://www.net-empregos.com/16358409/tecnico-de-manutencao-m-f-charneca-da-caparica/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Engenharia ( Eletrotecnica )&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que cresc",
+    "cat": "",
+    "loc": "Setubal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Empregado de Balcão (M/F) - Coina",
+    "url": "https://www.net-empregos.com/16358408/empregado-de-balcao-m-f-coina/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos ",
+    "cat": "",
+    "loc": "Setubal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador de Caixa (M/F) - Setúbal",
+    "url": "https://www.net-empregos.com/16358407/operador-de-caixa-m-f-setubal/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos ",
+    "cat": "",
+    "loc": "Setúbal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Assistente de Loja (M/F) - Pinhal Novo",
+    "url": "https://www.net-empregos.com/16358406/assistente-de-loja-m-f-pinhal-novo/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos ",
+    "cat": "",
+    "loc": "Pinhal Novo",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Empregado de Balcão (M/F) - Setúbal",
+    "url": "https://www.net-empregos.com/16358405/empregado-de-balcao-m-f-setubal/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Comercial / Vendas&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com b",
+    "cat": "",
+    "loc": "Setúbal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Empregado de Balcão (M/F) - Setúbal",
+    "url": "https://www.net-empregos.com/16358403/empregado-de-balcao-m-f-setubal/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Comercial / Vendas&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Lisboa&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com ba",
+    "cat": "",
+    "loc": "Setúbal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Técnico de AVAC e Manutenção (M/F) - Tróia/Comporta",
+    "url": "https://www.net-empregos.com/16358402/tecnico-de-avac-e-manutencao-m-f-troia-comporta/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Engenharia ( Mecanica )&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos ",
+    "cat": "",
+    "loc": "Tróia",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Técnico de Manutenção Polivalente (M/F) - Comporta",
+    "url": "https://www.net-empregos.com/16358401/tecnico-de-manutencao-polivalente-m-f-comporta/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Engenharia ( Mecanica )&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos ",
+    "cat": "",
+    "loc": "Comporta",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Técnico de Manutenção (M/F) - Pegões",
+    "url": "https://www.net-empregos.com/16358400/tecnico-de-manutencao-m-f-pegoes/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Conservação / Manutenção / Técnica&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que",
+    "cat": "",
+    "loc": "Setubal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador de Produção (M/F) - Fernando Pó",
+    "url": "https://www.net-empregos.com/16358399/operador-de-producao-m-f-fernando-po/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemos com",
+    "cat": "",
+    "loc": "Setubal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador de Talho (M/F) - Sesimbra",
+    "url": "https://www.net-empregos.com/16358397/operador-de-talho-m-f-sesimbra/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Lojas / Comércio / Balcão&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemo",
+    "cat": "",
+    "loc": "Sesimbra",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "Operador de Armazém (M/F) - Seixal",
+    "url": "https://www.net-empregos.com/16358396/operador-de-armazem-m-f-seixal/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Empresa Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Lojas / Comércio / Balcão&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nNa Eurofirms somos People first, por isso, não vemos apenas currículos: vemos pessoas, histórias e futuros. Há 30 anos que crescemo",
+    "cat": "",
+    "loc": "Seixal",
+    "at": "2026-12-12T00:27:28.000Z"
+   },
+   {
+    "t": "HR Business Partner (M/F) - Aveiro",
+    "url": "https://www.net-empregos.com/16358298/hr-business-partner-m-f-aveiro/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms - Empresa de Trabalho Temporário&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Gestão RH&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Aveiro&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nA Eurofirms Selection é a divisão do grupo Eurofirms especializada na seleção e contratação direta, de perfis qualificados, para os nossos clie",
+    "cat": "",
+    "loc": "sines",
+    "at": "2026-12-12T00:27:15.000Z"
+   },
+   {
+    "t": "Técnico de Contabilidade",
+    "url": "https://www.net-empregos.com/16358168/tecnico-de-contabilidade/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Topline Business Center&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Contabilidade / Finanças&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Faro&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Função  Técnico de Contabilidade\n\nOportunidade para integrar equipa de contabilidade e assessoria fiscal\n\nResumo da Função\nProcuramos um Técnico de Co",
+    "cat": "",
+    "loc": "sines",
+    "at": "2026-12-12T00:26:04.000Z"
+   },
+   {
+    "t": "Auxiliar de Armazém - Trabalhos Pontuais | Montijo",
+    "url": "https://www.net-empregos.com/16358146/auxiliar-de-armazem-trabalhos-pontuais-montijo/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Grupo EGOR&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; ( Todas as Zonas )&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;h2&gt;&lt;strong&gt;Sobre a empresa&lt;/strong&gt;&lt;/h2&gt;&lt;p&gt;A The Bridge, by EGOR encontra-se a recrutar um Auxiliar de Armazém para emp",
+    "cat": "",
+    "loc": "Montijo",
+    "at": "2026-12-12T00:25:44.000Z"
+   },
+   {
+    "t": "Picker | Seixal",
+    "url": "https://www.net-empregos.com/16358140/picker-seixal/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Grupo EGOR&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; ( Todas as Zonas )&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;A &lt;strong&gt;Synchro by Egor&lt;/strong&gt; encontra-se a recrutar &lt;strong&gt;Pickers &lt;/strong&gt;para reforço de equipas em operaçõ",
+    "cat": "",
+    "loc": "Seixal",
+    "at": "2026-12-12T00:25:44.000Z"
+   },
+   {
+    "t": "EMPREGADO/A PART-TIME MESA PIZZERIA I Almada",
+    "url": "https://www.net-empregos.com/16358123/empregado-a-part-time-mesa-pizzeria-i-almada/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;GRUPO PZA&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Restauração / Bares / Pastelarias&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Procuramos empregados de mesa part -time, para fazer parte da nossa equipa, no nosso novo Ponto de Venda Almada.\nPara entrada imediata\n\nRequisitos:\nCand",
+    "cat": "",
+    "loc": "Almada",
+    "at": "2026-12-12T00:22:32.000Z"
+   },
+   {
+    "t": "EMPREGADO/A MESA PIZZERIA I Almada",
+    "url": "https://www.net-empregos.com/16358122/empregado-a-mesa-pizzeria-i-almada/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;GRUPO PZA&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Restauração / Bares / Pastelarias&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;12-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Procuramos empregados de mesa, para fazer parte da nossa equipa, no nosso novo Ponto de Venda Almada.\nPara entrada imediata\n\nRequisitos:\nCandidatos com ",
+    "cat": "",
+    "loc": "Almada",
+    "at": "2026-12-12T00:22:32.000Z"
+   },
+   {
+    "t": "Rececionista Ginásio (SETÚBAL) - Part-time",
+    "url": "https://www.net-empregos.com/16358092/rececionista-ginasio-setubal-part-time/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Fittejo - Health Club&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Administração / Secretariado&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;11-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Procuramos rececionista para ginásio em Setúbal\n\n\n- Prestação de serviços\n\n- Muito responsável\n- Dinâmico e organizado no trabalho\n- Gosto por at",
+    "cat": "",
+    "loc": "SETÚBAL",
+    "at": "2026-12-11T18:57:33.000Z"
    }
   ]
  },
  "ipma": {
   "area": "Setúbal",
   "avisos": []
- },
- "renda": {
-  "periodo": "2.º Semestre de 2024",
-  "setubal": 9.65,
-  "portugal": 7.97,
-  "geocod": "1B01512"
  },
  "eventos": {
   "fonte": "Câmara Municipal de Setúbal",
@@ -857,6 +1619,10 @@
    [
     "2026-12-11",
     2.051
+   ],
+   [
+    "2026-12-12",
+    2.053
    ]
   ],
   "gasolina": [
@@ -875,6 +1641,10 @@
    [
     "2026-12-11",
     1.892
+   ],
+   [
+    "2026-12-12",
+    1.89
    ]
   ]
  }
