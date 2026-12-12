@@ -1,41 +1,38 @@
 {
- "versao": "1.4.90",
+ "versao": "1.4.91",
  "ficheiro": "index.html",
- "sha256": "ab5da1e96cfa5e83ebb9153f1a0f273960d6e6d2a0cf0a62d607fe519654347a",
- "novidades": "O meu dia na Rotina e correções de estabilidade",
+ "sha256": "ab225d3a8d6c795d04b57da606605cc761bde59ebf978b10182cb2de22d950dc",
+ "novidades": "Correção urgente: a app volta a guardar",
  "itens": [
   {
-   "ic": "🕘",
-   "t": "O meu dia",
-   "d": "Rotina numa só lista: marcas feito em cada bloco, linha «agora», tarefas sem hora com «Encaixar», ⋯ com cronómetro, editar, adiar e apagar."
-  },
-  {
    "ic": "💾",
-   "t": "Armazenamento cheio resolvido",
-   "d": "Se o espaço encher, a app liberta a cópia de comparação da sincronização e guarda na mesma, sem aviso."
+   "t": "Voltou a guardar",
+   "d": "As Metas tinham histórico repetido (32 MB) e enchiam o espaço; a app limpa os repetidos exatos e guarda."
   },
   {
-   "ic": "🎄",
-   "t": "Natal mais sóbrio",
-   "d": "Sem janela a abrir sozinha e sem luzes por cima do cabeçalho; a pergunta fica no próprio cartão."
-  },
-  {
-   "ic": "🧹",
-   "t": "Repetidos à vista",
-   "d": "Na Rotina aparece um aviso com «Juntar repetidos» quando a sincronização duplica tarefas."
-  },
-  {
-   "ic": "🙈",
-   "t": "Ocultar valores",
-   "d": "O Painel do CEO também esconde os valores."
-  },
-  {
-   "ic": "🔧",
-   "t": "Correções",
-   "d": "«Primeiros passos» já não salta para o topo; aviso «${LOGO}» do AppMint resolvido; confirmações dentro da app."
+   "ic": "🖼️",
+   "t": "Fotos grandes",
+   "d": "Se o espaço encher, as fotos grandes são comprimidas e a app guarda na mesma."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.91",
+   "data": "12/12/2026",
+   "t": "Correção urgente: a app volta a guardar",
+   "itens": [
+    {
+     "ic": "💾",
+     "t": "Voltou a guardar",
+     "d": "As Metas tinham histórico repetido (32 MB) e enchiam o espaço; a app limpa os repetidos exatos e guarda."
+    },
+    {
+     "ic": "🖼️",
+     "t": "Fotos grandes",
+     "d": "Se o espaço encher, as fotos grandes são comprimidas e a app guarda na mesma."
+    }
+   ]
+  },
   {
    "v": "1.4.90",
    "data": "12/12/2026",
