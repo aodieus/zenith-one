@@ -1,41 +1,68 @@
 {
- "versao": "1.4.92",
+ "versao": "1.4.93",
  "ficheiro": "index.html",
- "sha256": "151450a32280c2bc5ba485e62d48c99b2ba26b762d9934bed46fada57c17d0c7",
- "novidades": "Estabilidade: sincronização, bloqueio, web só com a APP.",
+ "sha256": "1b673ca3e90f4808a37fa89fbe48eea27b947a53b8fb68f53eee73f5ab518a2a",
+ "novidades": "Início mais arrumado: painel «Hoje», «O teu dinheiro» e Natal.",
  "itens": [
   {
-   "ic": "🔒",
-   "t": "Web só com a APP",
-   "d": "A web já não cria backups; as definições e cópias vêm da APP."
-  },
-  {
-   "ic": "🔄",
-   "t": "Sincronização estável",
-   "d": "Sincroniza sozinha, não duplica as metas e já não mostra «Apagado» por engano."
-  },
-  {
-   "ic": "🧹",
-   "t": "Repetidos em silêncio",
-   "d": "Tarefas do dia com código fixo; duplicados juntam-se sozinhos."
-  },
-  {
-   "ic": "🔐",
-   "t": "Bloqueio no tempo certo",
-   "d": "Respeita o tempo das Definições ao voltar à app."
-  },
-  {
-   "ic": "📐",
-   "t": "Alinhamentos",
-   "d": "Botões dos relatórios alinhados e ordem fixa nas Definições."
+   "ic": "🏠",
+   "t": "Início mais arrumado",
+   "d": "Humor e energia numa linha, tags em «+ contexto». A foto e o fundo do tempo ficam iguais."
   },
   {
    "ic": "📊",
-   "t": "Painel do CEO",
-   "d": "Taxa de poupança e autonomia mais claras."
+   "t": "Painel «Hoje»",
+   "d": "Anel do dia, saldo, gasto do mês, tarefas e atrasos. Liga/desliga em Épocas e datas."
+  },
+  {
+   "ic": "💶",
+   "t": "O teu dinheiro",
+   "d": "Por confirmar, cofre, a receber, a seguir e próximo pagamento num só cartão."
+  },
+  {
+   "ic": "🎄",
+   "t": "Natal",
+   "d": "Cartão verde, 3 sugestões, «Ver todas» e «Esconder»."
+  },
+  {
+   "ic": "👆",
+   "t": "Notificações",
+   "d": "Passa o dedo para as fechar."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.93",
+   "data": "2026-12-13",
+   "t": "Início mais arrumado: painel «Hoje», «O teu dinheiro» e Natal.",
+   "itens": [
+    {
+     "ic": "🏠",
+     "t": "Início mais arrumado",
+     "d": "Humor e energia numa linha, tags em «+ contexto». A foto e o fundo do tempo ficam iguais."
+    },
+    {
+     "ic": "📊",
+     "t": "Painel «Hoje»",
+     "d": "Anel do dia, saldo, gasto do mês, tarefas e atrasos. Liga/desliga em Épocas e datas."
+    },
+    {
+     "ic": "💶",
+     "t": "O teu dinheiro",
+     "d": "Por confirmar, cofre, a receber, a seguir e próximo pagamento num só cartão."
+    },
+    {
+     "ic": "🎄",
+     "t": "Natal",
+     "d": "Cartão verde, 3 sugestões, «Ver todas» e «Esconder»."
+    },
+    {
+     "ic": "👆",
+     "t": "Notificações",
+     "d": "Passa o dedo para as fechar."
+    }
+   ]
+  },
   {
    "v": "1.4.92",
    "data": "2026-12-12",
