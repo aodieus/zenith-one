@@ -1,31 +1,88 @@
 {
- "versao": "1.4.102",
+ "versao": "1.4.103",
  "ficheiro": "index.html",
- "sha256": "0cbc15f31ae545bb2ad35c6d4da6e1264fc7290f17ff3e5117d7852734ce275b",
- "novidades": "Sem Trabalho, letra legível em todo o lado e Matriz arrumada.",
+ "sha256": "4037317960661cb9c6782f36b6a27312e72ae14eb2a7aaecf4376831abde816f",
+ "novidades": "Notícias legíveis, cabeçalhos alinhados e textos sem cortes.",
  "itens": [
   {
-   "ic": "🧹",
-   "t": "Sem «Trabalho»",
-   "d": "Saem as ofertas de emprego e candidaturas de todo o lado (Mundo, Agora, Hoje, Definições)."
+   "ic": "📰",
+   "t": "Notícias legíveis",
+   "d": "Cada notícia numa linha limpa, título maior e fonte curta."
   },
   {
-   "ic": "🔠",
-   "t": "Letra legível em todo o lado",
-   "d": "Nada abaixo de 13 e sem letras pequenas em maiúsculas."
+   "ic": "🏠",
+   "t": "Cabeçalhos alinhados",
+   "d": "Botões como Critérios e ＋ Casa ficam à direita, sem partir."
   },
   {
-   "ic": "🧩",
-   "t": "Matriz numa coluna",
-   "d": "Cada quadrante com cor; tarefa à esquerda, quadrante à direita."
+   "ic": "⚙️",
+   "t": "Atalhos de Definições",
+   "d": "Esconder valores, Tema escuro, Bloqueio e Backup numa lista, sem texto cortado."
   },
   {
-   "ic": "🔧",
-   "t": "Correções",
-   "d": "Agora, filtros do Mundo e botões das ofertas voltam ao normal; sem palavras cortadas."
+   "ic": "🔤",
+   "t": "Sem maiúsculas",
+   "d": "Rótulos de Crédito, Empréstimos, Energia e Estatísticas em texto normal e maior."
+  },
+  {
+   "ic": "⚠️",
+   "t": "Avisos calmos",
+   "d": "Avisos longos em caixa suave em vez de texto vermelho pequeno."
+  },
+  {
+   "ic": "⏰",
+   "t": "Horas completas",
+   "d": "Campos de hora na Contenção já não aparecem cortados."
+  },
+  {
+   "ic": "🗂️",
+   "t": "Revisões anteriores",
+   "d": "Seta no sítio certo e resumo legível."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.103",
+   "data": "2026-12-13",
+   "t": "Notícias legíveis, cabeçalhos alinhados e textos sem cortes.",
+   "itens": [
+    {
+     "ic": "📰",
+     "t": "Notícias legíveis",
+     "d": "Cada notícia numa linha limpa, título maior e fonte curta."
+    },
+    {
+     "ic": "🏠",
+     "t": "Cabeçalhos alinhados",
+     "d": "Botões como Critérios e ＋ Casa ficam à direita, sem partir."
+    },
+    {
+     "ic": "⚙️",
+     "t": "Atalhos de Definições",
+     "d": "Esconder valores, Tema escuro, Bloqueio e Backup numa lista, sem texto cortado."
+    },
+    {
+     "ic": "🔤",
+     "t": "Sem maiúsculas",
+     "d": "Rótulos de Crédito, Empréstimos, Energia e Estatísticas em texto normal e maior."
+    },
+    {
+     "ic": "⚠️",
+     "t": "Avisos calmos",
+     "d": "Avisos longos em caixa suave em vez de texto vermelho pequeno."
+    },
+    {
+     "ic": "⏰",
+     "t": "Horas completas",
+     "d": "Campos de hora na Contenção já não aparecem cortados."
+    },
+    {
+     "ic": "🗂️",
+     "t": "Revisões anteriores",
+     "d": "Seta no sítio certo e resumo legível."
+    }
+   ]
+  },
   {
    "v": "1.4.102",
    "data": "2026-12-13",
