@@ -1,21 +1,78 @@
 {
- "versao": "1.4.105",
+ "versao": "1.4.106",
  "ficheiro": "index.html",
- "sha256": "69f54f45791139ebd13140dda4b6c27618344988b4dbf5b80e1de72b6476ad26",
- "novidades": "Filtros do Mundo numa linha e Energia sem valores repetidos.",
+ "sha256": "1d3c46a9c2891bd84b51524aae35cef2f6c8387b8238326499bf8c39f5455b66",
+ "novidades": "Pílulas numa linha em toda a app, calendário corrigido e informação em linhas claras.",
  "itens": [
   {
-   "ic": "🌍",
-   "t": "Filtros do Mundo numa linha",
-   "d": "Deslizam de ponta a ponta do cartão, sem quebrar em duas linhas."
+   "ic": "↔️",
+   "t": "Botões-pílula numa linha",
+   "d": "Atalhos, filtros e períodos deslizam de ponta a ponta em toda a app, sem quebrar nem cortar."
   },
   {
-   "ic": "⚡",
-   "t": "Energia sem repetidos",
-   "d": "Saiu o segundo bloco Nível / Pico / Protegido, que repetia o de cima."
+   "ic": "📅",
+   "t": "Calendário de pagamentos",
+   "d": "Mês sempre visível, pontos verdes/vermelhos nos dias e a lista do mês aberta, organizada."
+  },
+  {
+   "ic": "🪙",
+   "t": "Arredondamentos",
+   "d": "Cada compra numa linha: nome, valor → arredondado e o ganho em destaque."
+  },
+  {
+   "ic": "🎯",
+   "t": "Metas: quando chegas lá",
+   "d": "Ritmo, data prevista, prazo e quanto falta por mês em linhas claras."
+  },
+  {
+   "ic": "✂️",
+   "t": "Subscrições e pagamentos repetidos",
+   "d": "Nome em destaque, detalhe por baixo, valores sem vermelho."
+  },
+  {
+   "ic": "🤝",
+   "t": "Empréstimos e crédito",
+   "d": "Prestação, TAN, próxima data e fim em ficha de valores, em vez de texto corrido."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.106",
+   "data": "2026-12-13",
+   "t": "Pílulas numa linha em toda a app, calendário corrigido e informação em linhas claras.",
+   "itens": [
+    {
+     "ic": "↔️",
+     "t": "Botões-pílula numa linha",
+     "d": "Atalhos, filtros e períodos deslizam de ponta a ponta em toda a app, sem quebrar nem cortar."
+    },
+    {
+     "ic": "📅",
+     "t": "Calendário de pagamentos",
+     "d": "Mês sempre visível, pontos verdes/vermelhos nos dias e a lista do mês aberta, organizada."
+    },
+    {
+     "ic": "🪙",
+     "t": "Arredondamentos",
+     "d": "Cada compra numa linha: nome, valor → arredondado e o ganho em destaque."
+    },
+    {
+     "ic": "🎯",
+     "t": "Metas: quando chegas lá",
+     "d": "Ritmo, data prevista, prazo e quanto falta por mês em linhas claras."
+    },
+    {
+     "ic": "✂️",
+     "t": "Subscrições e pagamentos repetidos",
+     "d": "Nome em destaque, detalhe por baixo, valores sem vermelho."
+    },
+    {
+     "ic": "🤝",
+     "t": "Empréstimos e crédito",
+     "d": "Prestação, TAN, próxima data e fim em ficha de valores, em vez de texto corrido."
+    }
+   ]
+  },
   {
    "v": "1.4.105",
    "data": "2026-12-13",
