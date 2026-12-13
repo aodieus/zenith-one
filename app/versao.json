@@ -1,26 +1,88 @@
 {
- "versao": "1.4.100",
+ "versao": "1.4.101",
  "ficheiro": "index.html",
- "sha256": "53114d27f888323b4910636ed5fbbbf56f4216472dd7926a48d82ced24cb46ba",
- "novidades": "Aspeto profissional em toda a APP.",
+ "sha256": "125699fe60feb50b2003238931683794538654db1f36879794876c9ed3f687b0",
+ "novidades": "Listas limpas, Matriz 2×2, relatórios simples e mais páginas arrumadas.",
  "itens": [
   {
-   "ic": "✨",
-   "t": "Aspeto profissional",
-   "d": "Letra legível em toda a APP, estados em etiquetas (Feito, Atrasado, Previsto), datas em bloco, números em quadrados."
+   "ic": "📋",
+   "t": "Listas em vez de quadrados apertados",
+   "d": "Definições, Perfil e Mais no Início em lista: ícone, título, uma linha de nota e ›."
   },
   {
-   "ic": "📜",
-   "t": "Linha do tempo e Metas",
-   "d": "Linha do tempo com meses e pontos; metas com barra de progresso."
+   "ic": "💾",
+   "t": "Backup arrumado",
+   "d": "Ações em lista; o texto longo passa para o «i»."
   },
   {
-   "ic": "🧹",
-   "t": "Menos texto",
-   "d": "Explicações passam para o «i»; «Personalizar ordem» passa para o botão ⇅ no topo."
+   "ic": "🧩",
+   "t": "Matriz 2×2",
+   "d": "Os 4 quadrantes em grelha, cada um com a sua cor."
+  },
+  {
+   "ic": "📊",
+   "t": "Relatórios com «Abrir»",
+   "d": "Um botão Abrir e ⋯ para personalizar e PDF."
+  },
+  {
+   "ic": "🔁",
+   "t": "Stop / Start / Continue",
+   "d": "Parar, Começar e Continuar em linhas com cor."
+  },
+  {
+   "ic": "🙂",
+   "t": "Check-ins com emoji",
+   "d": "Histórico com data em bloco e o humor em emoji."
+  },
+  {
+   "ic": "🛡",
+   "t": "Contenção por passos",
+   "d": "1 Modelos · 2 Duração · 3 Regras."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.101",
+   "data": "2026-12-13",
+   "t": "Listas limpas, Matriz 2×2, relatórios simples e mais páginas arrumadas.",
+   "itens": [
+    {
+     "ic": "📋",
+     "t": "Listas em vez de quadrados apertados",
+     "d": "Definições, Perfil e Mais no Início em lista: ícone, título, uma linha de nota e ›."
+    },
+    {
+     "ic": "💾",
+     "t": "Backup arrumado",
+     "d": "Ações em lista; o texto longo passa para o «i»."
+    },
+    {
+     "ic": "🧩",
+     "t": "Matriz 2×2",
+     "d": "Os 4 quadrantes em grelha, cada um com a sua cor."
+    },
+    {
+     "ic": "📊",
+     "t": "Relatórios com «Abrir»",
+     "d": "Um botão Abrir e ⋯ para personalizar e PDF."
+    },
+    {
+     "ic": "🔁",
+     "t": "Stop / Start / Continue",
+     "d": "Parar, Começar e Continuar em linhas com cor."
+    },
+    {
+     "ic": "🙂",
+     "t": "Check-ins com emoji",
+     "d": "Histórico com data em bloco e o humor em emoji."
+    },
+    {
+     "ic": "🛡",
+     "t": "Contenção por passos",
+     "d": "1 Modelos · 2 Duração · 3 Regras."
+    }
+   ]
+  },
   {
    "v": "1.4.100",
    "data": "2026-12-13",
