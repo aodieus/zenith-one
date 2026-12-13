@@ -1,41 +1,58 @@
 {
- "versao": "1.4.97",
+ "versao": "1.4.98",
  "ficheiro": "index.html",
- "sha256": "225f256ea5e2db0409cacc9eab1fe40606e19873c91b86790c70a7e287ebff95",
- "novidades": "Início sem piscar, mais rápida, cópias arrumadas e O meu dia afinado.",
+ "sha256": "e986493da3a4b404644c6d8e278d3a59b1c3ed2e78b306d959a61bf627e4a95b",
+ "novidades": "Repetidos juntos em páginas com separadores.",
  "itens": [
   {
-   "ic": "✨",
-   "t": "Início sem piscar",
-   "d": "Ao voltar ao Início já não pisca (tempo, cartões e dinheiro aparecem logo certos)."
+   "ic": "🧩",
+   "t": "Repetidos juntos",
+   "d": "Revisões, Previsão, Fixos e subscrições, Dívidas, Metas, Relatórios, Património, Eu, Prioridades, Agenda e Gastos frequentes: cada um numa só página com separadores. Nas páginas que fazem parte aparece «Juntos:»."
   },
   {
-   "ic": "⚡",
-   "t": "Mais rápida",
-   "d": "Arranque cerca de 12% mais rápido e o Início abre cerca de 19% mais depressa."
+   "ic": "🔔",
+   "t": "Definições mais simples",
+   "d": "Avisos num só quadrado (telemóvel, sino, Início) e Aparência num só (tema, idioma, cor). Saíram as opções antigas."
   },
   {
-   "ic": "💾",
-   "t": "Cópias arrumadas",
-   "d": "No máximo uma cópia «Antes de substituir» por dia (as últimas 3). «Criar cópia agora» mostra que está a criar."
+   "ic": "🙂",
+   "t": "Um só registo diário",
+   "d": "Humor e energia registam-se no cartão Olá; Energia e Equilíbrio mostram o histórico."
   },
   {
-   "ic": "⚠️",
-   "t": "Avisos num só",
-   "d": "«Precisa de atenção» entra nos Avisos."
-  },
-  {
-   "ic": "🧹",
-   "t": "Início mais limpo",
-   "d": "Sem «O meu sistema» e «Os meus princípios» (voltam em Personalizar ordem); «Primeiros passos» só para quem começa; «Últimos registos» sem coisas do sistema."
-  },
-  {
-   "ic": "🕘",
-   "t": "O meu dia afinado",
-   "d": "Cada bloco mostra «até HH:MM»; o que passou fica esbatido em vez de «passou da hora»; espaços livres discretos."
+   "ic": "📅",
+   "t": "Calendário .ics só na Agenda",
+   "d": "Saiu de Dados."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.98",
+   "data": "2026-12-13",
+   "t": "Repetidos juntos em páginas com separadores.",
+   "itens": [
+    {
+     "ic": "🧩",
+     "t": "Repetidos juntos",
+     "d": "Revisões, Previsão, Fixos e subscrições, Dívidas, Metas, Relatórios, Património, Eu, Prioridades, Agenda e Gastos frequentes: cada um numa só página com separadores. Nas páginas que fazem parte aparece «Juntos:»."
+    },
+    {
+     "ic": "🔔",
+     "t": "Definições mais simples",
+     "d": "Avisos num só quadrado (telemóvel, sino, Início) e Aparência num só (tema, idioma, cor). Saíram as opções antigas."
+    },
+    {
+     "ic": "🙂",
+     "t": "Um só registo diário",
+     "d": "Humor e energia registam-se no cartão Olá; Energia e Equilíbrio mostram o histórico."
+    },
+    {
+     "ic": "📅",
+     "t": "Calendário .ics só na Agenda",
+     "d": "Saiu de Dados."
+    }
+   ]
+  },
   {
    "v": "1.4.97",
    "data": "2026-12-13",
