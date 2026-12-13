@@ -1,26 +1,38 @@
 {
- "versao": "1.4.94",
+ "versao": "1.4.95",
  "ficheiro": "index.html",
- "sha256": "c4175802d99fbc8aaba5780d73c62285655cf1c8ab3583ea8864fe4b71ff2336",
- "novidades": "Tempo numa linha, sem repetidos no Início.",
+ "sha256": "5cbbe2df922070eee4d3bef8e4c45718f2f3ab0843e060f1080c4cf958702ff7",
+ "novidades": "Quadrados arrumados e O teu dia mais limpo.",
  "itens": [
   {
-   "ic": "🌤",
-   "t": "Tempo numa linha",
-   "d": "Toca para ver a previsão completa."
+   "ic": "🔲",
+   "t": "Quadrados arrumados",
+   "d": "Ícone ao lado do texto, sem espaços vazios."
   },
   {
-   "ic": "🧹",
-   "t": "Sem repetidos",
-   "d": "«Podes gastar hoje» e «Próximo pagamento» saem do «Agora» (já estão no Pode gastar e em O teu dinheiro)."
-  },
-  {
-   "ic": "🔧",
-   "t": "Barra vazia corrigida",
-   "d": "O aviso de backup já não aparece vazio quando não há aviso."
+   "ic": "🎯",
+   "t": "O teu dia mais limpo",
+   "d": "Saiu a caixa das prioridades (continuam no Foco)."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.95",
+   "data": "2026-12-13",
+   "t": "Quadrados arrumados e O teu dia mais limpo.",
+   "itens": [
+    {
+     "ic": "🔲",
+     "t": "Quadrados arrumados",
+     "d": "Ícone ao lado do texto, sem espaços vazios."
+    },
+    {
+     "ic": "🎯",
+     "t": "O teu dia mais limpo",
+     "d": "Saiu a caixa das prioridades (continuam no Foco)."
+    }
+   ]
+  },
   {
    "v": "1.4.94",
    "data": "2026-12-13",
