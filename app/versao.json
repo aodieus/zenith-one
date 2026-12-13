@@ -1,41 +1,68 @@
 {
- "versao": "1.4.106",
+ "versao": "1.4.107",
  "ficheiro": "index.html",
- "sha256": "1d3c46a9c2891bd84b51524aae35cef2f6c8387b8238326499bf8c39f5455b66",
- "novidades": "Pílulas numa linha em toda a app, calendário corrigido e informação em linhas claras.",
+ "sha256": "9a1dc99b8c9e4d9d75871b58043b440f86038039bf0bbbd42d4705adeac1075f",
+ "novidades": "Manual organizado, uma só fila de atalhos e mensagem de cobrança que se pode esconder.",
  "itens": [
   {
+   "ic": "📖",
+   "t": "Manual «i» organizado",
+   "d": "Cada função numa linha própria com ícone, título e explicação; textos longos em pontos."
+  },
+  {
    "ic": "↔️",
-   "t": "Botões-pílula numa linha",
-   "d": "Atalhos, filtros e períodos deslizam de ponta a ponta em toda a app, sem quebrar nem cortar."
+   "t": "Uma só fila de atalhos",
+   "d": "No Planeamento e Orçamentos saiu a fila de cima (Previsão / Fixos / Dívidas)."
   },
   {
-   "ic": "📅",
-   "t": "Calendário de pagamentos",
-   "d": "Mês sempre visível, pontos verdes/vermelhos nos dias e a lista do mês aberta, organizada."
+   "ic": "⏳",
+   "t": "Idade do dinheiro explicada",
+   "d": "Frase curta e a meta de 30 dias por baixo do número."
   },
   {
-   "ic": "🪙",
-   "t": "Arredondamentos",
-   "d": "Cada compra numa linha: nome, valor → arredondado e o ganho em destaque."
+   "ic": "🔕",
+   "t": "Mensagem de cobrança",
+   "d": "Botão «Não mostrar hoje» e já não abre com qualquer outro aviso do telemóvel."
   },
   {
-   "ic": "🎯",
-   "t": "Metas: quando chegas lá",
-   "d": "Ritmo, data prevista, prazo e quanto falta por mês em linhas claras."
-  },
-  {
-   "ic": "✂️",
-   "t": "Subscrições e pagamentos repetidos",
-   "d": "Nome em destaque, detalhe por baixo, valores sem vermelho."
-  },
-  {
-   "ic": "🤝",
-   "t": "Empréstimos e crédito",
-   "d": "Prestação, TAN, próxima data e fim em ficha de valores, em vez de texto corrido."
+   "ic": "🏷️",
+   "t": "Orçamentos excedidos",
+   "d": "Na revisão semanal aparecem como etiquetas, não como texto corrido."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.107",
+   "data": "2026-12-13",
+   "t": "Manual organizado, uma só fila de atalhos e mensagem de cobrança que se pode esconder.",
+   "itens": [
+    {
+     "ic": "📖",
+     "t": "Manual «i» organizado",
+     "d": "Cada função numa linha própria com ícone, título e explicação; textos longos em pontos."
+    },
+    {
+     "ic": "↔️",
+     "t": "Uma só fila de atalhos",
+     "d": "No Planeamento e Orçamentos saiu a fila de cima (Previsão / Fixos / Dívidas)."
+    },
+    {
+     "ic": "⏳",
+     "t": "Idade do dinheiro explicada",
+     "d": "Frase curta e a meta de 30 dias por baixo do número."
+    },
+    {
+     "ic": "🔕",
+     "t": "Mensagem de cobrança",
+     "d": "Botão «Não mostrar hoje» e já não abre com qualquer outro aviso do telemóvel."
+    },
+    {
+     "ic": "🏷️",
+     "t": "Orçamentos excedidos",
+     "d": "Na revisão semanal aparecem como etiquetas, não como texto corrido."
+    }
+   ]
+  },
   {
    "v": "1.4.106",
    "data": "2026-12-13",
