@@ -1,16 +1,78 @@
 {
- "versao": "1.4.96",
+ "versao": "1.4.97",
  "ficheiro": "index.html",
- "sha256": "636646848ccffd6feceb9995afb91b5b98a806066e02c0ce8696f1ad25259561",
- "novidades": "Pode gastar em cartões que deslizam.",
+ "sha256": "225f256ea5e2db0409cacc9eab1fe40606e19873c91b86790c70a7e287ebff95",
+ "novidades": "Início sem piscar, mais rápida, cópias arrumadas e O meu dia afinado.",
  "itens": [
   {
-   "ic": "💳",
-   "t": "Pode gastar em cartões",
-   "d": "Cartão verde com o que podes gastar; desliza para o azul com a sobra prevista. Sem mascote."
+   "ic": "✨",
+   "t": "Início sem piscar",
+   "d": "Ao voltar ao Início já não pisca (tempo, cartões e dinheiro aparecem logo certos)."
+  },
+  {
+   "ic": "⚡",
+   "t": "Mais rápida",
+   "d": "Arranque cerca de 12% mais rápido e o Início abre cerca de 19% mais depressa."
+  },
+  {
+   "ic": "💾",
+   "t": "Cópias arrumadas",
+   "d": "No máximo uma cópia «Antes de substituir» por dia (as últimas 3). «Criar cópia agora» mostra que está a criar."
+  },
+  {
+   "ic": "⚠️",
+   "t": "Avisos num só",
+   "d": "«Precisa de atenção» entra nos Avisos."
+  },
+  {
+   "ic": "🧹",
+   "t": "Início mais limpo",
+   "d": "Sem «O meu sistema» e «Os meus princípios» (voltam em Personalizar ordem); «Primeiros passos» só para quem começa; «Últimos registos» sem coisas do sistema."
+  },
+  {
+   "ic": "🕘",
+   "t": "O meu dia afinado",
+   "d": "Cada bloco mostra «até HH:MM»; o que passou fica esbatido em vez de «passou da hora»; espaços livres discretos."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.97",
+   "data": "2026-12-13",
+   "t": "Início sem piscar, mais rápida, cópias arrumadas e O meu dia afinado.",
+   "itens": [
+    {
+     "ic": "✨",
+     "t": "Início sem piscar",
+     "d": "Ao voltar ao Início já não pisca (tempo, cartões e dinheiro aparecem logo certos)."
+    },
+    {
+     "ic": "⚡",
+     "t": "Mais rápida",
+     "d": "Arranque cerca de 12% mais rápido e o Início abre cerca de 19% mais depressa."
+    },
+    {
+     "ic": "💾",
+     "t": "Cópias arrumadas",
+     "d": "No máximo uma cópia «Antes de substituir» por dia (as últimas 3). «Criar cópia agora» mostra que está a criar."
+    },
+    {
+     "ic": "⚠️",
+     "t": "Avisos num só",
+     "d": "«Precisa de atenção» entra nos Avisos."
+    },
+    {
+     "ic": "🧹",
+     "t": "Início mais limpo",
+     "d": "Sem «O meu sistema» e «Os meus princípios» (voltam em Personalizar ordem); «Primeiros passos» só para quem começa; «Últimos registos» sem coisas do sistema."
+    },
+    {
+     "ic": "🕘",
+     "t": "O meu dia afinado",
+     "d": "Cada bloco mostra «até HH:MM»; o que passou fica esbatido em vez de «passou da hora»; espaços livres discretos."
+    }
+   ]
+  },
   {
    "v": "1.4.96",
    "data": "2026-12-13",
