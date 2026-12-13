@@ -1,46 +1,48 @@
 {
- "versao": "1.4.103",
+ "versao": "1.4.104",
  "ficheiro": "index.html",
- "sha256": "4037317960661cb9c6782f36b6a27312e72ae14eb2a7aaecf4376831abde816f",
- "novidades": "Notícias legíveis, cabeçalhos alinhados e textos sem cortes.",
+ "sha256": "75f55a91fdea0c7ebf4e687003704fd2ed83d8bc07022e0bbce28031104bef0c",
+ "novidades": "Rotina sem duplicar, filtros do Mundo inteiros e cabeçalhos com espaço.",
  "itens": [
   {
-   "ic": "📰",
-   "t": "Notícias legíveis",
-   "d": "Cada notícia numa linha limpa, título maior e fonte curta."
+   "ic": "🕘",
+   "t": "Rotina sem duplicar",
+   "d": "Com «☰ Lista» ligada vês só a lista; desligada, só a linha do tempo."
   },
   {
-   "ic": "🏠",
-   "t": "Cabeçalhos alinhados",
-   "d": "Botões como Critérios e ＋ Casa ficam à direita, sem partir."
+   "ic": "🌍",
+   "t": "Filtros do Mundo",
+   "d": "Todos os filtros visíveis, sem cortar à direita."
   },
   {
-   "ic": "⚙️",
-   "t": "Atalhos de Definições",
-   "d": "Esconder valores, Tema escuro, Bloqueio e Backup numa lista, sem texto cortado."
-  },
-  {
-   "ic": "🔤",
-   "t": "Sem maiúsculas",
-   "d": "Rótulos de Crédito, Empréstimos, Energia e Estatísticas em texto normal e maior."
-  },
-  {
-   "ic": "⚠️",
-   "t": "Avisos calmos",
-   "d": "Avisos longos em caixa suave em vez de texto vermelho pequeno."
-  },
-  {
-   "ic": "⏰",
-   "t": "Horas completas",
-   "d": "Campos de hora na Contenção já não aparecem cortados."
-  },
-  {
-   "ic": "🗂️",
-   "t": "Revisões anteriores",
-   "d": "Seta no sítio certo e resumo legível."
+   "ic": "📐",
+   "t": "Cabeçalhos com espaço",
+   "d": "Botões como Critérios já não encostam ao conteúdo."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.104",
+   "data": "2026-12-13",
+   "t": "Rotina sem duplicar, filtros do Mundo inteiros e cabeçalhos com espaço.",
+   "itens": [
+    {
+     "ic": "🕘",
+     "t": "Rotina sem duplicar",
+     "d": "Com «☰ Lista» ligada vês só a lista; desligada, só a linha do tempo."
+    },
+    {
+     "ic": "🌍",
+     "t": "Filtros do Mundo",
+     "d": "Todos os filtros visíveis, sem cortar à direita."
+    },
+    {
+     "ic": "📐",
+     "t": "Cabeçalhos com espaço",
+     "d": "Botões como Critérios já não encostam ao conteúdo."
+    }
+   ]
+  },
   {
    "v": "1.4.103",
    "data": "2026-12-13",
