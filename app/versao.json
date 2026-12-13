@@ -1,31 +1,28 @@
 {
- "versao": "1.4.108",
+ "versao": "1.4.109",
  "ficheiro": "index.html",
- "sha256": "c2e718738af3b81a1cb3e04135f6acc3eb7ef63e6ef930dce58d6642f99042b3",
- "novidades": "Abre sempre no topo, valores escondidos nos arredondamentos e previstos legíveis.",
+ "sha256": "130bab595d36c0ecc8c4fd5a28c41d639ede24c6bce1d8943de5067c39b3a9d9",
+ "novidades": "Abrir a app pede sempre a impressão digital.",
  "itens": [
   {
-   "ic": "⬆️",
-   "t": "Abre sempre no topo",
-   "d": "Ao abrir a app, já não desce sozinha e o topo fica visível."
-  },
-  {
-   "ic": "🙈",
-   "t": "Arredondamentos escondidos",
-   "d": "Com «esconder valores» ligado, os montantes dos arredondamentos também ficam ••••."
-  },
-  {
-   "ic": "📋",
-   "t": "Previstos legíveis",
-   "d": "O valor passa para baixo do nome; nomes como «Desemprego - SS» já não partem."
-  },
-  {
-   "ic": "🔤",
-   "t": "Dias da semana maiores",
-   "d": "Cabeçalho do calendário com letra maior."
+   "ic": "🔒",
+   "t": "Bloqueio ao abrir",
+   "d": "Fechar e voltar a abrir a app pede sempre a impressão digital, mesmo que tenha passado pouco tempo."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.109",
+   "data": "2026-12-13",
+   "t": "Abrir a app pede sempre a impressão digital.",
+   "itens": [
+    {
+     "ic": "🔒",
+     "t": "Bloqueio ao abrir",
+     "d": "Fechar e voltar a abrir a app pede sempre a impressão digital, mesmo que tenha passado pouco tempo."
+    }
+   ]
+  },
   {
    "v": "1.4.108",
    "data": "2026-12-13",
