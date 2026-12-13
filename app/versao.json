@@ -1,31 +1,48 @@
 {
- "versao": "1.4.98",
+ "versao": "1.4.99",
  "ficheiro": "index.html",
- "sha256": "e986493da3a4b404644c6d8e278d3a59b1c3ed2e78b306d959a61bf627e4a95b",
- "novidades": "Repetidos juntos em páginas com separadores.",
+ "sha256": "40ea40bbd0352e0ccbd849b5b6e8137dab9e3e04c30ab46e3c4f6bf7e85595f5",
+ "novidades": "Cartões mais limpos, algoritmo legível e Agenda sem menu a dobrar.",
  "itens": [
   {
-   "ic": "🧩",
-   "t": "Repetidos juntos",
-   "d": "Revisões, Previsão, Fixos e subscrições, Dívidas, Metas, Relatórios, Património, Eu, Prioridades, Agenda e Gastos frequentes: cada um numa só página com separadores. Nas páginas que fazem parte aparece «Juntos:»."
+   "ic": "🧾",
+   "t": "Cartões mais limpos",
+   "d": "Títulos mais pequenos, subtítulos discretos, menos espaço vazio e botões iguais."
   },
   {
-   "ic": "🔔",
-   "t": "Definições mais simples",
-   "d": "Avisos num só quadrado (telemóvel, sino, Início) e Aparência num só (tema, idioma, cor). Saíram as opções antigas."
-  },
-  {
-   "ic": "🙂",
-   "t": "Um só registo diário",
-   "d": "Humor e energia registam-se no cartão Olá; Energia e Equilíbrio mostram o histórico."
+   "ic": "🧬",
+   "t": "O teu algoritmo legível",
+   "d": "Cada ponto com título, frase e base em linhas separadas."
   },
   {
    "ic": "📅",
-   "t": "Calendário .ics só na Agenda",
-   "d": "Saiu de Dados."
+   "t": "Agenda sem menu a dobrar",
+   "d": "Sai a barra «Juntos» da Agenda e do Calendário (já têm Mês | Agenda)."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.99",
+   "data": "2026-12-13",
+   "t": "Cartões mais limpos, algoritmo legível e Agenda sem menu a dobrar.",
+   "itens": [
+    {
+     "ic": "🧾",
+     "t": "Cartões mais limpos",
+     "d": "Títulos mais pequenos, subtítulos discretos, menos espaço vazio e botões iguais."
+    },
+    {
+     "ic": "🧬",
+     "t": "O teu algoritmo legível",
+     "d": "Cada ponto com título, frase e base em linhas separadas."
+    },
+    {
+     "ic": "📅",
+     "t": "Agenda sem menu a dobrar",
+     "d": "Sai a barra «Juntos» da Agenda e do Calendário (já têm Mês | Agenda)."
+    }
+   ]
+  },
   {
    "v": "1.4.98",
    "data": "2026-12-13",
