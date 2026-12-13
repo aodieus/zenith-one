@@ -1,36 +1,58 @@
 {
- "versao": "1.4.107",
+ "versao": "1.4.108",
  "ficheiro": "index.html",
- "sha256": "9a1dc99b8c9e4d9d75871b58043b440f86038039bf0bbbd42d4705adeac1075f",
- "novidades": "Manual organizado, uma só fila de atalhos e mensagem de cobrança que se pode esconder.",
+ "sha256": "c2e718738af3b81a1cb3e04135f6acc3eb7ef63e6ef930dce58d6642f99042b3",
+ "novidades": "Abre sempre no topo, valores escondidos nos arredondamentos e previstos legíveis.",
  "itens": [
   {
-   "ic": "📖",
-   "t": "Manual «i» organizado",
-   "d": "Cada função numa linha própria com ícone, título e explicação; textos longos em pontos."
+   "ic": "⬆️",
+   "t": "Abre sempre no topo",
+   "d": "Ao abrir a app, já não desce sozinha e o topo fica visível."
   },
   {
-   "ic": "↔️",
-   "t": "Uma só fila de atalhos",
-   "d": "No Planeamento e Orçamentos saiu a fila de cima (Previsão / Fixos / Dívidas)."
+   "ic": "🙈",
+   "t": "Arredondamentos escondidos",
+   "d": "Com «esconder valores» ligado, os montantes dos arredondamentos também ficam ••••."
   },
   {
-   "ic": "⏳",
-   "t": "Idade do dinheiro explicada",
-   "d": "Frase curta e a meta de 30 dias por baixo do número."
+   "ic": "📋",
+   "t": "Previstos legíveis",
+   "d": "O valor passa para baixo do nome; nomes como «Desemprego - SS» já não partem."
   },
   {
-   "ic": "🔕",
-   "t": "Mensagem de cobrança",
-   "d": "Botão «Não mostrar hoje» e já não abre com qualquer outro aviso do telemóvel."
-  },
-  {
-   "ic": "🏷️",
-   "t": "Orçamentos excedidos",
-   "d": "Na revisão semanal aparecem como etiquetas, não como texto corrido."
+   "ic": "🔤",
+   "t": "Dias da semana maiores",
+   "d": "Cabeçalho do calendário com letra maior."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.108",
+   "data": "2026-12-13",
+   "t": "Abre sempre no topo, valores escondidos nos arredondamentos e previstos legíveis.",
+   "itens": [
+    {
+     "ic": "⬆️",
+     "t": "Abre sempre no topo",
+     "d": "Ao abrir a app, já não desce sozinha e o topo fica visível."
+    },
+    {
+     "ic": "🙈",
+     "t": "Arredondamentos escondidos",
+     "d": "Com «esconder valores» ligado, os montantes dos arredondamentos também ficam ••••."
+    },
+    {
+     "ic": "📋",
+     "t": "Previstos legíveis",
+     "d": "O valor passa para baixo do nome; nomes como «Desemprego - SS» já não partem."
+    },
+    {
+     "ic": "🔤",
+     "t": "Dias da semana maiores",
+     "d": "Cabeçalho do calendário com letra maior."
+    }
+   ]
+  },
   {
    "v": "1.4.107",
    "data": "2026-12-13",
