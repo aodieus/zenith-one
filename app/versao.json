@@ -1,26 +1,48 @@
 {
- "versao": "1.4.99",
+ "versao": "1.4.100",
  "ficheiro": "index.html",
- "sha256": "40ea40bbd0352e0ccbd849b5b6e8137dab9e3e04c30ab46e3c4f6bf7e85595f5",
- "novidades": "Cartões mais limpos, algoritmo legível e Agenda sem menu a dobrar.",
+ "sha256": "53114d27f888323b4910636ed5fbbbf56f4216472dd7926a48d82ced24cb46ba",
+ "novidades": "Aspeto profissional em toda a APP.",
  "itens": [
   {
-   "ic": "🧾",
-   "t": "Cartões mais limpos",
-   "d": "Títulos mais pequenos, subtítulos discretos, menos espaço vazio e botões iguais."
+   "ic": "✨",
+   "t": "Aspeto profissional",
+   "d": "Letra legível em toda a APP, estados em etiquetas (Feito, Atrasado, Previsto), datas em bloco, números em quadrados."
   },
   {
-   "ic": "🧬",
-   "t": "O teu algoritmo legível",
-   "d": "Cada ponto com título, frase e base em linhas separadas."
+   "ic": "📜",
+   "t": "Linha do tempo e Metas",
+   "d": "Linha do tempo com meses e pontos; metas com barra de progresso."
   },
   {
-   "ic": "📅",
-   "t": "Agenda sem menu a dobrar",
-   "d": "Sai a barra «Juntos» da Agenda e do Calendário (já têm Mês | Agenda)."
+   "ic": "🧹",
+   "t": "Menos texto",
+   "d": "Explicações passam para o «i»; «Personalizar ordem» passa para o botão ⇅ no topo."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.100",
+   "data": "2026-12-13",
+   "t": "Aspeto profissional em toda a APP.",
+   "itens": [
+    {
+     "ic": "✨",
+     "t": "Aspeto profissional",
+     "d": "Letra legível em toda a APP, estados em etiquetas (Feito, Atrasado, Previsto), datas em bloco, números em quadrados."
+    },
+    {
+     "ic": "📜",
+     "t": "Linha do tempo e Metas",
+     "d": "Linha do tempo com meses e pontos; metas com barra de progresso."
+    },
+    {
+     "ic": "🧹",
+     "t": "Menos texto",
+     "d": "Explicações passam para o «i»; «Personalizar ordem» passa para o botão ⇅ no topo."
+    }
+   ]
+  },
   {
    "v": "1.4.99",
    "data": "2026-12-13",
