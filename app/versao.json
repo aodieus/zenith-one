@@ -1,26 +1,38 @@
 {
- "versao": "1.4.104",
+ "versao": "1.4.105",
  "ficheiro": "index.html",
- "sha256": "75f55a91fdea0c7ebf4e687003704fd2ed83d8bc07022e0bbce28031104bef0c",
- "novidades": "Rotina sem duplicar, filtros do Mundo inteiros e cabeçalhos com espaço.",
+ "sha256": "69f54f45791139ebd13140dda4b6c27618344988b4dbf5b80e1de72b6476ad26",
+ "novidades": "Filtros do Mundo numa linha e Energia sem valores repetidos.",
  "itens": [
   {
-   "ic": "🕘",
-   "t": "Rotina sem duplicar",
-   "d": "Com «☰ Lista» ligada vês só a lista; desligada, só a linha do tempo."
-  },
-  {
    "ic": "🌍",
-   "t": "Filtros do Mundo",
-   "d": "Todos os filtros visíveis, sem cortar à direita."
+   "t": "Filtros do Mundo numa linha",
+   "d": "Deslizam de ponta a ponta do cartão, sem quebrar em duas linhas."
   },
   {
-   "ic": "📐",
-   "t": "Cabeçalhos com espaço",
-   "d": "Botões como Critérios já não encostam ao conteúdo."
+   "ic": "⚡",
+   "t": "Energia sem repetidos",
+   "d": "Saiu o segundo bloco Nível / Pico / Protegido, que repetia o de cima."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.105",
+   "data": "2026-12-13",
+   "t": "Filtros do Mundo numa linha e Energia sem valores repetidos.",
+   "itens": [
+    {
+     "ic": "🌍",
+     "t": "Filtros do Mundo numa linha",
+     "d": "Deslizam de ponta a ponta do cartão, sem quebrar em duas linhas."
+    },
+    {
+     "ic": "⚡",
+     "t": "Energia sem repetidos",
+     "d": "Saiu o segundo bloco Nível / Pico / Protegido, que repetia o de cima."
+    }
+   ]
+  },
   {
    "v": "1.4.104",
    "data": "2026-12-13",
