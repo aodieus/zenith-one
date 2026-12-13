@@ -1,46 +1,58 @@
 {
- "versao": "1.4.101",
+ "versao": "1.4.102",
  "ficheiro": "index.html",
- "sha256": "125699fe60feb50b2003238931683794538654db1f36879794876c9ed3f687b0",
- "novidades": "Listas limpas, Matriz 2×2, relatórios simples e mais páginas arrumadas.",
+ "sha256": "0cbc15f31ae545bb2ad35c6d4da6e1264fc7290f17ff3e5117d7852734ce275b",
+ "novidades": "Sem Trabalho, letra legível em todo o lado e Matriz arrumada.",
  "itens": [
   {
-   "ic": "📋",
-   "t": "Listas em vez de quadrados apertados",
-   "d": "Definições, Perfil e Mais no Início em lista: ícone, título, uma linha de nota e ›."
+   "ic": "🧹",
+   "t": "Sem «Trabalho»",
+   "d": "Saem as ofertas de emprego e candidaturas de todo o lado (Mundo, Agora, Hoje, Definições)."
   },
   {
-   "ic": "💾",
-   "t": "Backup arrumado",
-   "d": "Ações em lista; o texto longo passa para o «i»."
+   "ic": "🔠",
+   "t": "Letra legível em todo o lado",
+   "d": "Nada abaixo de 13 e sem letras pequenas em maiúsculas."
   },
   {
    "ic": "🧩",
-   "t": "Matriz 2×2",
-   "d": "Os 4 quadrantes em grelha, cada um com a sua cor."
+   "t": "Matriz numa coluna",
+   "d": "Cada quadrante com cor; tarefa à esquerda, quadrante à direita."
   },
   {
-   "ic": "📊",
-   "t": "Relatórios com «Abrir»",
-   "d": "Um botão Abrir e ⋯ para personalizar e PDF."
-  },
-  {
-   "ic": "🔁",
-   "t": "Stop / Start / Continue",
-   "d": "Parar, Começar e Continuar em linhas com cor."
-  },
-  {
-   "ic": "🙂",
-   "t": "Check-ins com emoji",
-   "d": "Histórico com data em bloco e o humor em emoji."
-  },
-  {
-   "ic": "🛡",
-   "t": "Contenção por passos",
-   "d": "1 Modelos · 2 Duração · 3 Regras."
+   "ic": "🔧",
+   "t": "Correções",
+   "d": "Agora, filtros do Mundo e botões das ofertas voltam ao normal; sem palavras cortadas."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.102",
+   "data": "2026-12-13",
+   "t": "Sem Trabalho, letra legível em todo o lado e Matriz arrumada.",
+   "itens": [
+    {
+     "ic": "🧹",
+     "t": "Sem «Trabalho»",
+     "d": "Saem as ofertas de emprego e candidaturas de todo o lado (Mundo, Agora, Hoje, Definições)."
+    },
+    {
+     "ic": "🔠",
+     "t": "Letra legível em todo o lado",
+     "d": "Nada abaixo de 13 e sem letras pequenas em maiúsculas."
+    },
+    {
+     "ic": "🧩",
+     "t": "Matriz numa coluna",
+     "d": "Cada quadrante com cor; tarefa à esquerda, quadrante à direita."
+    },
+    {
+     "ic": "🔧",
+     "t": "Correções",
+     "d": "Agora, filtros do Mundo e botões das ofertas voltam ao normal; sem palavras cortadas."
+    }
+   ]
+  },
   {
    "v": "1.4.101",
    "data": "2026-12-13",
