@@ -1,21 +1,28 @@
 {
- "versao": "1.4.95",
+ "versao": "1.4.96",
  "ficheiro": "index.html",
- "sha256": "5cbbe2df922070eee4d3bef8e4c45718f2f3ab0843e060f1080c4cf958702ff7",
- "novidades": "Quadrados arrumados e O teu dia mais limpo.",
+ "sha256": "636646848ccffd6feceb9995afb91b5b98a806066e02c0ce8696f1ad25259561",
+ "novidades": "Pode gastar em cartões que deslizam.",
  "itens": [
   {
-   "ic": "🔲",
-   "t": "Quadrados arrumados",
-   "d": "Ícone ao lado do texto, sem espaços vazios."
-  },
-  {
-   "ic": "🎯",
-   "t": "O teu dia mais limpo",
-   "d": "Saiu a caixa das prioridades (continuam no Foco)."
+   "ic": "💳",
+   "t": "Pode gastar em cartões",
+   "d": "Cartão verde com o que podes gastar; desliza para o azul com a sobra prevista. Sem mascote."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.96",
+   "data": "2026-12-13",
+   "t": "Pode gastar em cartões que deslizam.",
+   "itens": [
+    {
+     "ic": "💳",
+     "t": "Pode gastar em cartões",
+     "d": "Cartão verde com o que podes gastar; desliza para o azul com a sobra prevista. Sem mascote."
+    }
+   ]
+  },
   {
    "v": "1.4.95",
    "data": "2026-12-13",
