@@ -1,16 +1,28 @@
 {
- "versao": "1.4.120",
+ "versao": "1.4.121",
  "ficheiro": "index.html",
- "sha256": "de7ee276dac82f1cc0267dff1c3b3ead44906f6b4b41917175051c2b8cf2e2b6",
- "novidades": "Ideias de empréstimo arrumadas.",
+ "sha256": "fdc9fc4c98a78056081d24a57c2788f13db42916a1ed753a85d7547b54991a6a",
+ "novidades": "Empréstimos: fichas a toda a largura e ⋯ no canto.",
  "itens": [
   {
    "ic": "🤝",
-   "t": "Ideias de empréstimo",
-   "d": "Texto já não aparece uma palavra por linha; «Ativar» na sua própria linha; ⋯ dentro do ecrã."
+   "t": "Empréstimos a toda a largura",
+   "d": "As fichas de cada empréstimo ocupam a largura toda; o ⋯ fica no canto, ao lado do nome."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.121",
+   "data": "2026-12-14",
+   "t": "Empréstimos: fichas a toda a largura e ⋯ no canto.",
+   "itens": [
+    {
+     "ic": "🤝",
+     "t": "Empréstimos a toda a largura",
+     "d": "As fichas de cada empréstimo ocupam a largura toda; o ⋯ fica no canto, ao lado do nome."
+    }
+   ]
+  },
   {
    "v": "1.4.120",
    "data": "2026-12-14",
