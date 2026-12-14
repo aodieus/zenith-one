@@ -1,16 +1,68 @@
 {
- "versao": "1.4.121",
+ "versao": "1.4.122",
  "ficheiro": "index.html",
- "sha256": "fdc9fc4c98a78056081d24a57c2788f13db42916a1ed753a85d7547b54991a6a",
- "novidades": "Empréstimos: fichas a toda a largura e ⋯ no canto.",
+ "sha256": "29ad1af142317e2a4f25e2b207e405384dcd10b77b676888826f6b9a6d4437c9",
+ "novidades": "Cabeçalho curto, Hoje com hábitos, Olá limpo, calendário de pagamentos novo.",
  "itens": [
   {
-   "ic": "🤝",
-   "t": "Empréstimos a toda a largura",
-   "d": "As fichas de cada empréstimo ocupam a largura toda; o ⋯ fica no canto, ao lado do nome."
+   "ic": "🧭",
+   "t": "Cabeçalho mais curto",
+   "d": "Saiu a frase repetida «Construir. Evoluir. Crescer.» do topo (fica no cartão Olá)."
+  },
+  {
+   "ic": "✅",
+   "t": "Cartão Hoje",
+   "d": "«Atenção: atrasos» (igual ao sino) passa a Hábitos feitos hoje."
+  },
+  {
+   "ic": "👤",
+   "t": "Olá mais limpo",
+   "d": "As linhas dos pontos e dos dias vividos passam para o Perfil."
+  },
+  {
+   "ic": "📅",
+   "t": "Calendário de pagamentos novo",
+   "d": "Dias em quadrados limpos, pontos verde/coral para entradas e saídas, dias abaixo de zero em tom suave e legenda."
+  },
+  {
+   "ic": "🎯",
+   "t": "Prioridades sem saltos",
+   "d": "Ao abrir Prioridades/Matriz, o resto da página já não aparece por instantes."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.122",
+   "data": "2026-12-14",
+   "t": "Cabeçalho curto, Hoje com hábitos, Olá limpo, calendário de pagamentos novo.",
+   "itens": [
+    {
+     "ic": "🧭",
+     "t": "Cabeçalho mais curto",
+     "d": "Saiu a frase repetida «Construir. Evoluir. Crescer.» do topo (fica no cartão Olá)."
+    },
+    {
+     "ic": "✅",
+     "t": "Cartão Hoje",
+     "d": "«Atenção: atrasos» (igual ao sino) passa a Hábitos feitos hoje."
+    },
+    {
+     "ic": "👤",
+     "t": "Olá mais limpo",
+     "d": "As linhas dos pontos e dos dias vividos passam para o Perfil."
+    },
+    {
+     "ic": "📅",
+     "t": "Calendário de pagamentos novo",
+     "d": "Dias em quadrados limpos, pontos verde/coral para entradas e saídas, dias abaixo de zero em tom suave e legenda."
+    },
+    {
+     "ic": "🎯",
+     "t": "Prioridades sem saltos",
+     "d": "Ao abrir Prioridades/Matriz, o resto da página já não aparece por instantes."
+    }
+   ]
+  },
   {
    "v": "1.4.121",
    "data": "2026-12-14",
