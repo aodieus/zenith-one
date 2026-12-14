@@ -1,26 +1,38 @@
 {
- "versao": "1.4.112",
+ "versao": "1.4.113",
  "ficheiro": "index.html",
- "sha256": "03dd4341167d498d1d7aff4fc4607b9040ac30aa81217cfc4f2d49209828e345",
- "novidades": "Hábitos: histórico por mês, dias claros e resumo com barra.",
+ "sha256": "c6c65817af7f60cdb3a9c0a737eef7b03ba1fa4efedbbac54b6cc40e9936f392",
+ "novidades": "Projetos em grelha e revisões anteriores em linhas limpas.",
  "itens": [
   {
-   "ic": "📅",
-   "t": "Histórico de hábitos por mês",
-   "d": "Calendário do mês com dias coloridos (‹ › muda de mês) e barras dos últimos 6 meses, em vez da grelha anual."
+   "ic": "💼",
+   "t": "Projetos",
+   "d": "Próximo passo, Investimento, Prazo e Por mês numa grelha; «›» ao lado do nome abre os detalhes."
   },
   {
-   "ic": "✅",
-   "t": "Dias dos hábitos claros",
-   "d": "Dia da semana por cima, feito = verde cheio, hoje = contorno verde (sem riscado nem vermelho)."
-  },
-  {
-   "ic": "📊",
-   "t": "Resumo com barra",
-   "d": "Percentagem dos últimos 7 dias em destaque com barra de progresso."
+   "ic": "🗂️",
+   "t": "Revisões anteriores",
+   "d": "Linhas limpas sem caixas dentro de caixas; ✕ discreto."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.113",
+   "data": "2026-12-14",
+   "t": "Projetos em grelha e revisões anteriores em linhas limpas.",
+   "itens": [
+    {
+     "ic": "💼",
+     "t": "Projetos",
+     "d": "Próximo passo, Investimento, Prazo e Por mês numa grelha; «›» ao lado do nome abre os detalhes."
+    },
+    {
+     "ic": "🗂️",
+     "t": "Revisões anteriores",
+     "d": "Linhas limpas sem caixas dentro de caixas; ✕ discreto."
+    }
+   ]
+  },
   {
    "v": "1.4.112",
    "data": "2026-12-14",
