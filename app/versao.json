@@ -1,41 +1,58 @@
 {
- "versao": "1.4.110",
+ "versao": "1.4.111",
  "ficheiro": "index.html",
- "sha256": "7d5096da84271b3a2fc963e5fe9e1e06ad5aa87beaeec35eec7fd832a760128d",
- "novidades": "Projetos e objetivos arrumados, sugestões que se retiram e formulários compactos.",
+ "sha256": "b88d603bb4f86e63c6bd9b5635333daac4360c9d38b74efd8a628ebed1f3590e",
+ "novidades": "Registo rápido no movimento, A receber/A pagar, Limpar tudo no sino e tarefas feitas fora da lista.",
  "itens": [
   {
-   "ic": "💼",
-   "t": "Projetos arrumados",
-   "d": "Colunas como secções, cada projeto numa linha limpa com «Detalhes ›»."
+   "ic": "✍️",
+   "t": "Registo rápido dentro do movimento",
+   "d": "«Escrever em frase» no topo de «Registar movimento»; a caixa solta saiu do Início e das Finanças."
   },
   {
-   "ic": "🎯",
-   "t": "Objetivos",
-   "d": "Horizonte, Prazo e Faltam numa faixa; ⋯ no topo."
+   "ic": "📥",
+   "t": "A receber / A pagar",
+   "d": "Nos Movimentos: Todos · A receber · A pagar, num toque."
   },
   {
-   "ic": "✕",
-   "t": "Sugestões da época",
-   "d": "Retira as que não fazem sentido com ✕ ou a deslizar para o lado."
+   "ic": "🔔",
+   "t": "Limpar tudo",
+   "d": "No sino: esconde tudo 1 hora e limpa os lembretes concluídos; concluídos saem sozinhos após 24 h."
   },
   {
-   "ic": "⚡",
-   "t": "«Agora» sem espaço vazio",
-   "d": "Com 1–2 cartões ficam lado a lado, sem «desliza →»."
-  },
-  {
-   "ic": "📝",
-   "t": "Formulários compactos",
-   "d": "Campos e caixas de texto mais baixos, menos scroll."
-  },
-  {
-   "ic": "🔤",
-   "t": "Títulos sem emoji a meio",
-   "d": "O emoji fica só no início do título."
+   "ic": "✅",
+   "t": "Tarefas feitas saem da lista",
+   "d": "Ao marcar, a tarefa passa para «Concluídas (n)» no fim, sem a tela mexer."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.111",
+   "data": "2026-12-14",
+   "t": "Registo rápido no movimento, A receber/A pagar, Limpar tudo no sino e tarefas feitas fora da lista.",
+   "itens": [
+    {
+     "ic": "✍️",
+     "t": "Registo rápido dentro do movimento",
+     "d": "«Escrever em frase» no topo de «Registar movimento»; a caixa solta saiu do Início e das Finanças."
+    },
+    {
+     "ic": "📥",
+     "t": "A receber / A pagar",
+     "d": "Nos Movimentos: Todos · A receber · A pagar, num toque."
+    },
+    {
+     "ic": "🔔",
+     "t": "Limpar tudo",
+     "d": "No sino: esconde tudo 1 hora e limpa os lembretes concluídos; concluídos saem sozinhos após 24 h."
+    },
+    {
+     "ic": "✅",
+     "t": "Tarefas feitas saem da lista",
+     "d": "Ao marcar, a tarefa passa para «Concluídas (n)» no fim, sem a tela mexer."
+    }
+   ]
+  },
   {
    "v": "1.4.110",
    "data": "2026-12-13",
