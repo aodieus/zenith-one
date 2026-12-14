@@ -1,31 +1,48 @@
 {
- "versao": "1.4.115",
+ "versao": "1.4.116",
  "ficheiro": "index.html",
- "sha256": "e254180e77bc0529f60e5909c3d080d7919bd96f2f7fecc23d027c897377aaac",
- "novidades": "Tempo fixo, humor numa linha, hábitos compactos.",
+ "sha256": "a9bb25191ea18605db76a026c7dfdd62029eeb4a4026a4c43c2c3da1367a4a5c",
+ "novidades": "Perfil: pontos explicados, lista limpa e atalhos de resumo.",
  "itens": [
   {
-   "ic": "⛅",
-   "t": "Tempo sempre visível",
-   "d": "Fixo no cartão Olá: agora, Hoje e Amanhã em dois quadros."
+   "ic": "⭐",
+   "t": "Pontos explicados",
+   "d": "Cada linha diz em palavras de onde vêm os pontos (ex.: 44 hábitos × 10 pontos) e o valor à direita."
   },
   {
-   "ic": "🙂",
-   "t": "Humor numa linha",
-   "d": "«Hoje estás…» ocupa uma linha com «mudar ›», sem quadro gigante."
+   "ic": "👤",
+   "t": "Perfil sem caixas a mais",
+   "d": "Lista sem caixa dentro de caixa; «1/12» na mesma linha de Conquistas."
   },
   {
-   "ic": "🔁",
-   "t": "Hábitos compactos",
-   "d": "Títulos e quadrados dos dias mais pequenos, menos scroll."
-  },
-  {
-   "ic": "✕",
-   "t": "Sugestões da época",
-   "d": "Deslizar para retirar já não muda de página."
+   "ic": "📊",
+   "t": "O teu 2026 / Mês passado",
+   "d": "Dois atalhos iguais, lado a lado, com ›."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.116",
+   "data": "2026-12-14",
+   "t": "Perfil: pontos explicados, lista limpa e atalhos de resumo.",
+   "itens": [
+    {
+     "ic": "⭐",
+     "t": "Pontos explicados",
+     "d": "Cada linha diz em palavras de onde vêm os pontos (ex.: 44 hábitos × 10 pontos) e o valor à direita."
+    },
+    {
+     "ic": "👤",
+     "t": "Perfil sem caixas a mais",
+     "d": "Lista sem caixa dentro de caixa; «1/12» na mesma linha de Conquistas."
+    },
+    {
+     "ic": "📊",
+     "t": "O teu 2026 / Mês passado",
+     "d": "Dois atalhos iguais, lado a lado, com ›."
+    }
+   ]
+  },
   {
    "v": "1.4.115",
    "data": "2026-12-14",
