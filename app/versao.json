@@ -1,16 +1,38 @@
 {
- "versao": "1.4.117",
+ "versao": "1.4.118",
  "ficheiro": "index.html",
- "sha256": "e5b0f835ef6ad91882f3a0a422e57288e51b20994673591a89a602b9289d012f",
- "novidades": "Versões novas chegam logo após serem publicadas.",
+ "sha256": "7e3c9022c29419f860660246574c67a7d5f7051b8a0175300747bde8d7bcd7a5",
+ "novidades": "Registar movimento mais limpo e orçamento da época arrumado.",
  "itens": [
   {
-   "ic": "⚡",
-   "t": "Atualização imediata",
-   "d": "A app pergunta diretamente ao GitHub pela versão nova, sem a espera de até 5 minutos do servidor de ficheiros."
+   "ic": "✍️",
+   "t": "Registar movimento mais limpo",
+   "d": "Frase com o botão dentro da caixa, separador «ou preenche os campos» e QR / Captura / Recibo numa linha."
+  },
+  {
+   "ic": "🎄",
+   "t": "Orçamento da época",
+   "d": "Valor à direita com €, e «10,00 € por semana até 25/12» por baixo do título."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.118",
+   "data": "2026-12-14",
+   "t": "Registar movimento mais limpo e orçamento da época arrumado.",
+   "itens": [
+    {
+     "ic": "✍️",
+     "t": "Registar movimento mais limpo",
+     "d": "Frase com o botão dentro da caixa, separador «ou preenche os campos» e QR / Captura / Recibo numa linha."
+    },
+    {
+     "ic": "🎄",
+     "t": "Orçamento da época",
+     "d": "Valor à direita com €, e «10,00 € por semana até 25/12» por baixo do título."
+    }
+   ]
+  },
   {
    "v": "1.4.117",
    "data": "2026-12-14",
