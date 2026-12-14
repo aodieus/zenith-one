@@ -1,16 +1,58 @@
 {
- "versao": "1.4.114",
+ "versao": "1.4.115",
  "ficheiro": "index.html",
- "sha256": "a43cfbe1c402c637d632ec7e726c17386ccd1a18560ec80b25c96fc2171764b4",
- "novidades": "Atualizações procuradas ao abrir a app.",
+ "sha256": "e254180e77bc0529f60e5909c3d080d7919bd96f2f7fecc23d027c897377aaac",
+ "novidades": "Tempo fixo, humor numa linha, hábitos compactos.",
  "itens": [
   {
-   "ic": "🔄",
-   "t": "Atualizações mais rápidas",
-   "d": "A app procura versão nova sempre que abre e quando voltas a ela passados 15 min (antes só de 6 em 6 horas)."
+   "ic": "⛅",
+   "t": "Tempo sempre visível",
+   "d": "Fixo no cartão Olá: agora, Hoje e Amanhã em dois quadros."
+  },
+  {
+   "ic": "🙂",
+   "t": "Humor numa linha",
+   "d": "«Hoje estás…» ocupa uma linha com «mudar ›», sem quadro gigante."
+  },
+  {
+   "ic": "🔁",
+   "t": "Hábitos compactos",
+   "d": "Títulos e quadrados dos dias mais pequenos, menos scroll."
+  },
+  {
+   "ic": "✕",
+   "t": "Sugestões da época",
+   "d": "Deslizar para retirar já não muda de página."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.115",
+   "data": "2026-12-14",
+   "t": "Tempo fixo, humor numa linha, hábitos compactos.",
+   "itens": [
+    {
+     "ic": "⛅",
+     "t": "Tempo sempre visível",
+     "d": "Fixo no cartão Olá: agora, Hoje e Amanhã em dois quadros."
+    },
+    {
+     "ic": "🙂",
+     "t": "Humor numa linha",
+     "d": "«Hoje estás…» ocupa uma linha com «mudar ›», sem quadro gigante."
+    },
+    {
+     "ic": "🔁",
+     "t": "Hábitos compactos",
+     "d": "Títulos e quadrados dos dias mais pequenos, menos scroll."
+    },
+    {
+     "ic": "✕",
+     "t": "Sugestões da época",
+     "d": "Deslizar para retirar já não muda de página."
+    }
+   ]
+  },
   {
    "v": "1.4.114",
    "data": "2026-12-14",
