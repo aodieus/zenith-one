@@ -1,21 +1,78 @@
 {
- "versao": "1.4.118",
+ "versao": "1.4.119",
  "ficheiro": "index.html",
- "sha256": "7e3c9022c29419f860660246574c67a7d5f7051b8a0175300747bde8d7bcd7a5",
- "novidades": "Registar movimento mais limpo e orçamento da época arrumado.",
+ "sha256": "0b6e582b451fbfffb376703030ae0456e9930a45590e3d22cec7704b2fe95136",
+ "novidades": "Deslizar avisos, manual certo, nada a sair do ecrã, interruptores e matriz compacta.",
  "itens": [
   {
-   "ic": "✍️",
-   "t": "Registar movimento mais limpo",
-   "d": "Frase com o botão dentro da caixa, separador «ou preenche os campos» e QR / Captura / Recibo numa linha."
+   "ic": "👉",
+   "t": "Deslizar para dispensar avisos",
+   "d": "Em toda a app, os avisos saem a deslizar o dedo para o lado (o ícone passa a ✕ Dispensar)."
   },
   {
-   "ic": "🎄",
-   "t": "Orçamento da época",
-   "d": "Valor à direita com €, e «10,00 € por semana até 25/12» por baixo do título."
+   "ic": "📖",
+   "t": "Manual «i» certo e completo",
+   "d": "O «i» abre sempre o manual da página onde estás; Projetos, Hábitos, Objetivos, Movimentos, Rotina, Início e Perfil atualizados."
+  },
+  {
+   "ic": "📐",
+   "t": "Nada sai do ecrã",
+   "d": "Corrigido o deslocamento para o lado que cortava títulos e cartões (ex.: Empréstimos, Contenção)."
+  },
+  {
+   "ic": "🔘",
+   "t": "Interruptores",
+   "d": "Na Contenção e Definições, caixas azuis passam a interruptores; dias escolhidos a verde."
+  },
+  {
+   "ic": "🧩",
+   "t": "Matriz compacta",
+   "d": "A escolha do quadrante fica ao lado do nome da tarefa."
+  },
+  {
+   "ic": "✕",
+   "t": "Fechar no Registar movimento",
+   "d": "Botão ✕ alinhado com o título."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.119",
+   "data": "2026-12-14",
+   "t": "Deslizar avisos, manual certo, nada a sair do ecrã, interruptores e matriz compacta.",
+   "itens": [
+    {
+     "ic": "👉",
+     "t": "Deslizar para dispensar avisos",
+     "d": "Em toda a app, os avisos saem a deslizar o dedo para o lado (o ícone passa a ✕ Dispensar)."
+    },
+    {
+     "ic": "📖",
+     "t": "Manual «i» certo e completo",
+     "d": "O «i» abre sempre o manual da página onde estás; Projetos, Hábitos, Objetivos, Movimentos, Rotina, Início e Perfil atualizados."
+    },
+    {
+     "ic": "📐",
+     "t": "Nada sai do ecrã",
+     "d": "Corrigido o deslocamento para o lado que cortava títulos e cartões (ex.: Empréstimos, Contenção)."
+    },
+    {
+     "ic": "🔘",
+     "t": "Interruptores",
+     "d": "Na Contenção e Definições, caixas azuis passam a interruptores; dias escolhidos a verde."
+    },
+    {
+     "ic": "🧩",
+     "t": "Matriz compacta",
+     "d": "A escolha do quadrante fica ao lado do nome da tarefa."
+    },
+    {
+     "ic": "✕",
+     "t": "Fechar no Registar movimento",
+     "d": "Botão ✕ alinhado com o título."
+    }
+   ]
+  },
   {
    "v": "1.4.118",
    "data": "2026-12-14",
