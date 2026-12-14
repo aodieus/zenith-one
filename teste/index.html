@@ -93,7 +93,19 @@ function check(mech,url,headers,body){var net=NET.test(mech);if(!armed()&&!net)r
 window.__check150=check;
 /* fetch: com credenciais na memória, o corpo é lido a partir de uma CÓPIA (Request.clone) — o original segue intacto.
    Se a cópia não puder ser lida integralmente como texto, o pedido é recusado. */
-var F=window.fetch.bind(window);
+/* CAPACITOR (base do AppMint): o Capacitor pode desviar fetch/XMLHttpRequest para o HTTP nativo do Android
+   (CapacitorHttp), que NÃO respeita a CSP, e guarda as versões originais do WebView em variáveis globais
+   (CapacitorWebFetch, CapacitorWebXMLHttpRequest) e o acesso original aos cookies (CapacitorCookiesDescriptor).
+   Aqui: a rede volta a passar pelo fetch/XMLHttpRequest ORIGINAIS do WebView (a CSP volta a aplicar-se) e as três
+   variáveis globais são anuladas, para ninguém contornar os invólucros. */
+var CAPF=(typeof window.CapacitorWebFetch==='function')?window.CapacitorWebFetch:null;
+var CAPX=(window.CapacitorWebXMLHttpRequest&&typeof window.CapacitorWebXMLHttpRequest==='object')?window.CapacitorWebXMLHttpRequest:null;
+var CAPC=(window.CapacitorCookiesDescriptor&&typeof window.CapacitorCookiesDescriptor.get==='function')?window.CapacitorCookiesDescriptor:null;
+window.__CAP150={fetch:CAPF?'reposto o original do WebView':'sem desvio',xhr:CAPX?'reposto o original do WebView':'sem desvio',neutral:[],fail:[]};
+if(CAPX){try{if(typeof CAPX.fullObject==='function'&&window.XMLHttpRequest!==CAPX.fullObject)window.XMLHttpRequest=CAPX.fullObject;}catch(e){window.__CAP150.fail.push('XMLHttpRequest');}
+ ['open','send','setRequestHeader','abort','getAllResponseHeaders','getResponseHeader','overrideMimeType'].forEach(function(k){if(typeof CAPX[k]==='function'){try{XMLHttpRequest.prototype[k]=CAPX[k];}catch(e){window.__CAP150.fail.push('XMLHttpRequest.'+k);}}});}
+['CapacitorWebFetch','CapacitorWebXMLHttpRequest','CapacitorCookiesDescriptor'].forEach(function(k){if(!(k in window))return;try{Object.defineProperty(window,k,{configurable:false,writable:false,value:undefined});if(window[k]===undefined)window.__CAP150.neutral.push(k);else window.__CAP150.fail.push(k);}catch(e){window.__CAP150.fail.push(k);}});
+var F=(CAPF||window.fetch).bind(window);
 window.fetch=async function(u,opt){opt=opt||{};var isReq=typeof Request!=='undefined'&&u instanceof Request;var url=isReq?u.url:String(u);
  var hd=Object.assign({},normH(isReq?u.headers:null),normH(opt.headers));
  var why=check('fetch',url,hd,null);if(why)throw new TypeError('bloqueado: '+why);
@@ -175,16 +187,26 @@ function deepWhy(x,n,seen){return deepScan(x,n||0,seen||[]).w;}
 window.__deepClone150=function(args){return deepScan(args,0,[]);};
 window.__deepWhy150=deepWhy;
 function bridgeNames(W){var out=[],o=W,seen={};for(var d=0;o&&d<4&&o!==Object.prototype;d++){try{Object.getOwnPropertyNames(o).forEach(function(k){if(!seen[k]&&k!=='constructor'){seen[k]=1;out.push(k);}});}catch(e){}o=Object.getPrototypeOf(o);}try{for(var k in W)if(!seen[k]){seen[k]=1;out.push(k);}}catch(e){}return out;}
-function wrapObj(W,path,depth){var wrap={},inv=[],safe=true;bridgeNames(W).forEach(function(k){var v;try{v=W[k];}catch(e){inv.push(path+'.'+k+' (ilegível, NÃO INSPECIONADO)');safe=false;return;}
-  if(typeof v==='function'){inv.push(path+'.'+k+'()');wrap[k]=function(){var a=Array.prototype.slice.call(arguments);var sc=deepScan(a,0,[]);var why=sc.w;if(why){window.__REQ150.push({mech:path+'.'+k,net:false,host:'appmint',auth:false,ok:false,why:why});window.__BLOCK150.push(path+'.'+k+': '+why);return null;}return v.apply(W,armed()?sc.v:a);};}
-  else if(v&&typeof v==='object'&&depth<3){var r=wrapObj(v,path+'.'+k,depth+1);wrap[k]=r.wrap;inv=inv.concat(r.inv);if(!r.safe)safe=false;}
+var FIXED150={'CapacitorHttpAndroidInterface.isEnabled':false};
+function wrapObj(W,path,depth,off){var wrap={},inv=[],safe=true;bridgeNames(W).forEach(function(k){var v;try{v=W[k];}catch(e){inv.push(path+'.'+k+' (ilegível, NÃO INSPECIONADO)');safe=false;return;}
+  if(typeof v==='function'){inv.push(path+'.'+k+'()');wrap[k]=function(){var a=Array.prototype.slice.call(arguments);if((path+'.'+k) in FIXED150)return FIXED150[path+'.'+k];var sc=deepScan(a,0,[]);var why=sc.w||(off&&armed()?'ponte desligada enquanto há credenciais':null);if(why){window.__REQ150.push({mech:path+'.'+k,net:false,host:'appmint',auth:false,ok:false,why:why});window.__BLOCK150.push(path+'.'+k+': '+why);return null;}return v.apply(W,armed()?sc.v:a);};}
+  else if(v&&typeof v==='object'&&depth<3){var r=wrapObj(v,path+'.'+k,depth+1,off);wrap[k]=r.wrap;inv=inv.concat(r.inv);if(!r.safe)safe=false;}
   else if(v&&(typeof v==='object'||typeof v==='symbol')){inv.push(path+'.'+k+' (NÃO INSPECIONADO)');safe=false;}
   else{inv.push(path+'.'+k+' (valor)');wrap[k]=v;}});
  try{if(Object.getOwnPropertySymbols(W).length){inv.push(path+' (membros com símbolo NÃO INSPECIONADOS)');safe=false;}}catch(e){safe=false;}
  return {wrap:wrap,inv:inv,safe:safe};}
-function wrapBridges(){['WebToApk','AppMint'].forEach(function(name){var W=window[name];var st=window.__BRIDGE150[name];if(!W){if(!st)window.__BRIDGE150[name]={present:false,protected:true,methods:[]};return;}if(W.__w150)return;
- var r=wrapObj(W,name,0);var w=Object.freeze(Object.assign(r.wrap,{__w150:1}));var okI=false;try{Object.defineProperty(window,name,{configurable:false,writable:false,value:w});okI=window[name]===w;}catch(e){okI=false;}
- window.__BRIDGE150[name]={present:true,protected:okI&&r.safe,methods:r.inv};});}
+/* pontes conhecidas: WebToApk/AppMint (inspeção profunda) e as do Capacitor/Android vistas no AppMint real
+   (inspeção profunda E desligadas por completo enquanto há credenciais na memória: a página de testes não precisa delas) */
+var BRIDGES150=[['WebToApk',false],['AppMint',false],['androidBridge',true],['CapacitorCookiesAndroidInterface',true],['CapacitorHttpAndroidInterface',true],['CapacitorSystemBarsAndroidInterface',true],['MiWebViewDetector',true]];
+function wrapBridges(){BRIDGES150.forEach(function(B){var name=B[0],off=B[1];var W=window[name];var st=window.__BRIDGE150[name];if(!W){if(!st&&!off)window.__BRIDGE150[name]={present:false,protected:true,methods:[]};return;}if(W.__w150)return;
+ var r=wrapObj(W,name,0,off);var w=Object.freeze(Object.assign(r.wrap,{__w150:1}));var okI=false;try{Object.defineProperty(window,name,{configurable:false,writable:false,value:w});okI=window[name]===w;}catch(e){okI=false;}
+ window.__BRIDGE150[name]={present:true,protected:okI&&r.safe,methods:r.inv,off:off};});
+ wrapCapJS();}
+/* Capacitor (JavaScript): toNative/nativeCallback/nativePromise passam a ser inspecionados e recusados com credenciais
+   (defesa adicional: a última passagem para o Android é sempre o androidBridge, já protegido) */
+function wrapCapJS(){var C=window.Capacitor;if(!C||C.__w150)return;var done=[],fail=[];['toNative','nativeCallback','nativePromise'].forEach(function(k){var f=C[k];if(typeof f!=='function')return;
+ var w=function(){var sc=deepScan(Array.prototype.slice.call(arguments),0,[]);var why=sc.w||(armed()?'Capacitor desligado enquanto há credenciais':null);if(why){window.__BLOCK150.push('Capacitor.'+k+': '+why);if(k==='nativePromise')return Promise.reject(new Error('bloqueado: '+why));return null;}return f.apply(C,arguments);};
+ try{C[k]=w;if(C[k]===w)done.push(k);else fail.push(k);}catch(e){fail.push(k);}});try{C.__w150=1;}catch(e){}window.__BRIDGE150['Capacitor (JS)']={present:true,protected:true,methods:done.map(function(k){return 'Capacitor.'+k+'()';}).concat(fail.map(function(k){return 'Capacitor.'+k+' (não substituível; coberto pelo androidBridge)';})),off:true};}
 /* pontes desconhecidas: qualquer objeto global sem etiqueta própria ([object Object]) com funções nativas é tratado
    como ponte nativa; se não for uma das duas pontes conhecidas e protegidas, bloqueia os testes com credenciais */
 var KNOWN_NATIVE={chrome:1};
@@ -217,7 +239,7 @@ if(window.navigation&&navigation.addEventListener){navigation.addEventListener('
 if(navigator.serviceWorker){try{navigator.serviceWorker.register=function(){return Promise.reject(new Error('bloqueado: Service Worker desligado nesta página'));};}catch(e){}}
 try{Object.defineProperty(window,'caches',{configurable:true,value:undefined});}catch(e){}
 ['BroadcastChannel','MessageChannel','WebTransport','PaymentRequest'].forEach(function(k){try{Object.defineProperty(window,k,{configurable:true,value:undefined});}catch(e){}});
-(function(){var CK=Object.getOwnPropertyDescriptor(Document.prototype,'cookie');if(CK)Object.defineProperty(Document.prototype,'cookie',{configurable:true,get:CK.get,set:function(v){if(check('cookie','',null,String(v)))return;CK.set.call(this,v);}});
+(function(){var CK=CAPC||Object.getOwnPropertyDescriptor(Document.prototype,'cookie');if(CAPC){try{Object.defineProperty(document,'cookie',{configurable:true,get:function(){return CAPC.get.call(document);},set:function(v){if(check('cookie','',null,String(v)))return;CAPC.set.call(document,v);}});window.__CAP150.cookie='reposto o original do WebView';}catch(e){window.__CAP150.cookie='não substituível (coberto pela ponte de cookies desligada)';}}if(CK)Object.defineProperty(Document.prototype,'cookie',{configurable:true,get:CK.get,set:function(v){if(check('cookie','',null,String(v)))return;CK.set.call(this,v);}});
  var WN=Object.getOwnPropertyDescriptor(window,'name');if(WN&&WN.set)Object.defineProperty(window,'name',{configurable:true,get:WN.get,set:function(v){if(check('window.name','',null,String(v)))return;WN.set.call(window,v);}});
  ['pushState','replaceState'].forEach(function(k){var f=History.prototype[k];History.prototype[k]=function(st,t,u){if(u!=null&&check('history.'+k,u,null,null))return;if(deepWhy(st,0,[]))return;return f.apply(this,arguments);};});
  var PM=window.postMessage;window.postMessage=function(m){var sc=deepScan(m,0,[]);if(sc.w)return;var a=Array.prototype.slice.call(arguments);if(armed())a[0]=sc.v;return PM.apply(window,a);};
@@ -248,6 +270,7 @@ window.__health150=async function(){var R=[];var add=function(n,ok,x){R.push({n:
  add('EventSource protegido',!window.EventSource||(window.EventSource===INST.es&&ours(INST.es,'bloqueado')));
  add('Partilha protegida ou desligada',!navigator.share||(navigator.share===INST.share&&(ours(INST.share,'asyncBodyCheck')||ours(INST.share,'desligada'))));
  add('Workers protegidos',(!window.Worker||(window.Worker===INST.worker&&ours(INST.worker,'bloqueado')))&&(!window.SharedWorker||(window.SharedWorker===INST.sworker&&ours(INST.sworker,'bloqueado'))));
+ var CP=window.__CAP150||{};add('Capacitor: rede pelo WebView (CSP ativa) e cópias originais anuladas',!(CP.fail&&CP.fail.length),'fetch: '+CP.fetch+' · XHR: '+CP.xhr+(CP.cookie?' · cookies: '+CP.cookie:'')+(CP.neutral&&CP.neutral.length?' · anuladas: '+CP.neutral.join(', '):'')+(CP.fail&&CP.fail.length?' · FALHOU: '+CP.fail.join(', '):''));
  var bc=window.__bridgeCheck150();add('Pontes nativas verificadas agora (conhecidas protegidas, nenhuma desconhecida)',bc.length===0,bc.join(' · '));
  Object.keys(window.__BRIDGE150).forEach(function(k){var b=window.__BRIDGE150[k];add('Ponte '+k+(b.present?' ('+b.methods.length+' itens)':' (não existe aqui)'),b.protected,b.methods.join(', '));});
  add('Proteção de navegação (API de navegação)',!!(window.navigation&&navigation.addEventListener),window.navigation?'disponível':'NÃO disponível neste motor');
