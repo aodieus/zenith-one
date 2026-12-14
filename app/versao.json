@@ -1,31 +1,48 @@
 {
- "versao": "1.4.111",
+ "versao": "1.4.112",
  "ficheiro": "index.html",
- "sha256": "b88d603bb4f86e63c6bd9b5635333daac4360c9d38b74efd8a628ebed1f3590e",
- "novidades": "Registo rápido no movimento, A receber/A pagar, Limpar tudo no sino e tarefas feitas fora da lista.",
+ "sha256": "03dd4341167d498d1d7aff4fc4607b9040ac30aa81217cfc4f2d49209828e345",
+ "novidades": "Hábitos: histórico por mês, dias claros e resumo com barra.",
  "itens": [
   {
-   "ic": "✍️",
-   "t": "Registo rápido dentro do movimento",
-   "d": "«Escrever em frase» no topo de «Registar movimento»; a caixa solta saiu do Início e das Finanças."
-  },
-  {
-   "ic": "📥",
-   "t": "A receber / A pagar",
-   "d": "Nos Movimentos: Todos · A receber · A pagar, num toque."
-  },
-  {
-   "ic": "🔔",
-   "t": "Limpar tudo",
-   "d": "No sino: esconde tudo 1 hora e limpa os lembretes concluídos; concluídos saem sozinhos após 24 h."
+   "ic": "📅",
+   "t": "Histórico de hábitos por mês",
+   "d": "Calendário do mês com dias coloridos (‹ › muda de mês) e barras dos últimos 6 meses, em vez da grelha anual."
   },
   {
    "ic": "✅",
-   "t": "Tarefas feitas saem da lista",
-   "d": "Ao marcar, a tarefa passa para «Concluídas (n)» no fim, sem a tela mexer."
+   "t": "Dias dos hábitos claros",
+   "d": "Dia da semana por cima, feito = verde cheio, hoje = contorno verde (sem riscado nem vermelho)."
+  },
+  {
+   "ic": "📊",
+   "t": "Resumo com barra",
+   "d": "Percentagem dos últimos 7 dias em destaque com barra de progresso."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.112",
+   "data": "2026-12-14",
+   "t": "Hábitos: histórico por mês, dias claros e resumo com barra.",
+   "itens": [
+    {
+     "ic": "📅",
+     "t": "Histórico de hábitos por mês",
+     "d": "Calendário do mês com dias coloridos (‹ › muda de mês) e barras dos últimos 6 meses, em vez da grelha anual."
+    },
+    {
+     "ic": "✅",
+     "t": "Dias dos hábitos claros",
+     "d": "Dia da semana por cima, feito = verde cheio, hoje = contorno verde (sem riscado nem vermelho)."
+    },
+    {
+     "ic": "📊",
+     "t": "Resumo com barra",
+     "d": "Percentagem dos últimos 7 dias em destaque com barra de progresso."
+    }
+   ]
+  },
   {
    "v": "1.4.111",
    "data": "2026-12-14",
