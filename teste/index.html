@@ -41,7 +41,25 @@ L.setItem('sp_wl139',JSON.stringify({on:0}));window.__wel141=1;window.__TESTE150
    Camada 2 (aqui): enquanto há credenciais na memória, cada saída é inspecionada — endereço, cabeçalhos e conteúdo —
    e é recusada se levar o token ou a palavra-passe (em claro, codificados no endereço ou em base64),
    exceto o cabeçalho «Authorization: Bearer <token>» enviado por HTTPS a api.github.com. */
-window.__REQ150=[];window.__SECRETS150=[];window.__BLOCK150=[];
+window.__REQ150=[];window.__BLOCK150=[];
+/* CREDENCIAIS E BLOQUEIO CENTRAL (camada de rede)
+   - a lista de credenciais vive numa variável interna; window.__SECRETS150 é só uma janela para ela:
+     ler devolve uma cópia; esvaziar ou retirar uma credencial ativa o BLOQUEIO; não é possível trocar a lista.
+   - BLOQUEIO: uma vez ativado, fica até a página ser recarregada. Recusa toda a rede e qualquer saída da página,
+     cancela os pedidos em curso e mantém as pontes nativas desligadas. Não há função para o desligar. */
+var SEC=[],LOCK=null,INFL=new Set(),XINF=new Set(),WINF=new Set();
+function lockNet(r){if(LOCK)return LOCK;LOCK=String(r||'interrompido');window.__BLOCK150.push('BLOQUEIO: '+LOCK);
+ INFL.forEach(function(a){try{a.abort();}catch(e){}});INFL.clear();XINF.forEach(function(x){try{x.abort();}catch(e){}});XINF.clear();WINF.forEach(function(w){try{w.close();}catch(e){}});WINF.clear();return LOCK;}
+Object.defineProperty(window,'__SECRETS150',{configurable:false,enumerable:false,get:function(){return SEC.slice();},
+ set:function(v){var a=(Array.isArray(v)?v:[]).filter(function(x){return typeof x==='string'&&x.length>0;});
+  if(!a.length){if(SEC.length)lockNet('credenciais retiradas da memória');SEC=[];return;}
+  if(LOCK)throw new Error('bloqueado: recarrega a página antes de um novo teste');
+  if(SEC.length&&!SEC.every(function(x){return a.indexOf(x)>=0;})){lockNet('lista de credenciais alterada');a=SEC.concat(a);}
+  SEC=a.slice();}});
+Object.defineProperty(window,'__lock150',{configurable:false,writable:false,value:function(r){return lockNet(r);}});
+Object.defineProperty(window,'__locked150',{configurable:false,get:function(){return LOCK;}});
+Object.defineProperty(window,'__inflight150',{configurable:false,writable:false,value:function(){return INFL.size+XINF.size+WINF.size;}});
+var FV=null,BC=null,ST=null;
 /* deteção de credenciais num texto: em claro, escapadas em JSON, codificadas no endereço e em base64 (normal e URL-safe),
    SOZINHAS OU NO MEIO DE OUTROS DADOS: (1) procura os fragmentos de base64 das credenciais nos 3 alinhamentos possíveis;
    (2) descodifica todos os trechos com aspeto de base64 e de codificação de endereço e volta a procurar, até 3 níveis. */
@@ -51,7 +69,7 @@ function b64(bytes){var t='';for(var i=0;i<bytes.length;i++)t+=String.fromCharCo
 function plainForms(s){var f=[s];try{f.push(encodeURIComponent(s));}catch(e){}try{var j=JSON.stringify(s).slice(1,-1);if(j!==s)f.push(j);}catch(e){}return f;}
 function b64Frags(s){var out=[];plainForms(s).forEach(function(p){var b=u8(p);for(var off=0;off<3;off++){var pad=new Uint8Array(off+b.length);pad.set(b,off);var e=b64(pad);var start=[0,2,3][off];var stable=Math.floor((off+b.length)/3)*4-start-4;if(stable<6)continue;var fr=e.slice(start,start+stable);out.push(fr);out.push(fr.replace(/\+/g,'-').replace(/\//g,'_'));}});return out;}
 var CACHE={k:'',v:[]};
-function allForms(){var k=window.__SECRETS150.join('\u0000');if(CACHE.k===k)return CACHE.v;var v=[];window.__SECRETS150.forEach(function(s){if(!s)return;plainForms(s).forEach(function(x){if(x.length>=4)v.push(x);});b64Frags(s).forEach(function(x){v.push(x);});});CACHE={k:k,v:v};return v;}
+function allForms(){var k=SEC.join('\u0000');if(CACHE.k===k)return CACHE.v;var v=[];SEC.forEach(function(s){if(!s)return;plainForms(s).forEach(function(x){if(x.length>=4)v.push(x);});b64Frags(s).forEach(function(x){v.push(x);});});CACHE={k:k,v:v};return v;}
 function direct(t){var F=allForms();for(var i=0;i<F.length;i++)if(t.indexOf(F[i])>=0)return true;return false;}
 function decB64(r){try{var x=r.replace(/-/g,'+').replace(/_/g,'/').replace(/=+$/,'');while(x.length%4)x+='=';var bin=atob(x),a=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)a[i]=bin.charCodeAt(i);return a;}catch(e){return null;}}
 function bytesHave(a){var t;try{t=new TextDecoder('utf-8',{fatal:false}).decode(a);}catch(e){return false;}return direct(t)?true:t;}
@@ -61,7 +79,7 @@ function deep(t,n){if(direct(t))return true;if(n>=MAXN)return false;
  for(var i=0;i<runs.length;i++){var a=decB64(runs[i]);if(!a||!a.length)continue;var r=bytesHave(a);if(r===true)return true;if(typeof r==='string'&&deep(r,n+1))return true;}
  return false;}
 function has(t){if(t==null||!armed())return false;return deep(String(t),0);}
-function armed(){return window.__SECRETS150.some(function(s){return !!s;});}
+function armed(){return LOCK!==null||SEC.some(function(s){return !!s;});}
 function hostOf(u){try{var x=new URL(String(u),location.href);return {host:x.host,https:x.protocol==='https:'};}catch(e){return {host:'?',https:false};}}
 function normH(h){var o={};if(!h)return o;try{if(typeof Headers!=='undefined'&&h instanceof Headers){h.forEach(function(v,k){o[k.toLowerCase()]=v;});return o;}if(Array.isArray(h)){h.forEach(function(p){o[String(p[0]).toLowerCase()]=String(p[1]);});return o;}Object.keys(h).forEach(function(k){o[k.toLowerCase()]=String(h[k]);});}catch(e){}return o;}
 /* conteúdo síncrono (XMLHttpRequest, sendBeacon, WebSocket): texto é inspecionado; o que não é texto não pode ser lido
@@ -81,16 +99,20 @@ async function asyncBodyCheck(x){if(x==null)return null;if(!armed())return null;
  return has(t)?'credencial no conteúdo':null;}
 var NET=/^(fetch|XMLHttpRequest|WebSocket|sendBeacon|EventSource)/;
 function schemeOf(u){try{return new URL(String(u),location.href).protocol;}catch(e){return '';}}
-function check(mech,url,headers,body){var net=NET.test(mech);if(!armed()&&!net)return null;var h=hostOf(url),H=normH(headers),why=null;
- if(has(url))why='credencial no endereço';
+function lockWhy(mech,url){if(!LOCK)return null;if(NET.test(mech))return 'rede bloqueada até recarregar a página ('+LOCK+')';if(url==null||url==='')return null;
+ try{var x=new URL(String(url),location.href);if(/^(data|blob|about):$/.test(x.protocol))return null;if(x.origin===location.origin&&x.pathname===location.pathname&&x.search===location.search)return null;}catch(e){}
+ return 'saída bloqueada até recarregar a página ('+LOCK+')';}
+function check(mech,url,headers,body,quiet){var net=NET.test(mech);if(!armed()&&!net)return null;var h=hostOf(url),H=normH(headers),why=null;
+ why=lockWhy(mech,url);
+ if(!why&&has(url))why='credencial no endereço';
  if(!why&&armed()&&url&&!/^(https?|blob|data|about):$/.test(schemeOf(url)))why='esquema não permitido com credenciais ('+schemeOf(url)+')';
- if(!why)Object.keys(H).some(function(k){if(!has(H[k]))return false;var tok=window.__SECRETS150[0];
-  if(k==='authorization'&&tok&&H[k]==='Bearer '+tok&&h.host==='api.github.com'&&h.https)return false;why='credencial no cabeçalho '+k;return true;});
+ if(!why)Object.keys(H).some(function(k){if(!has(H[k]))return false;var tok=SEC[0];
+  if(k==='authorization'&&!LOCK&&tok&&H[k]==='Bearer '+tok&&h.host==='api.github.com'&&h.https)return false;why='credencial no cabeçalho '+k;return true;});
  if(!why&&H.authorization&&h.host!=='api.github.com')why='autorização para outro servidor';
  if(!why)why=bodyCheck(body);
- if(net||why)window.__REQ150.push({mech:mech,net:net,host:h.host,auth:!!H.authorization,ok:!why,why:why||''});
+ if((net&&!quiet)||why)window.__REQ150.push({mech:mech,net:net,host:h.host,auth:!!H.authorization,ok:!why,why:why||''});
  if(why)window.__BLOCK150.push(mech+' → '+h.host+': '+why);return why;}
-window.__check150=check;
+
 /* fetch: com credenciais na memória, o corpo é lido a partir de uma CÓPIA (Request.clone) — o original segue intacto.
    Se a cópia não puder ser lida integralmente como texto, o pedido é recusado. */
 /* CAPACITOR (base do AppMint): o Capacitor pode desviar fetch/XMLHttpRequest para o HTTP nativo do Android
@@ -106,29 +128,60 @@ if(CAPX){try{if(typeof CAPX.fullObject==='function'&&window.XMLHttpRequest!==CAP
  ['open','send','setRequestHeader','abort','getAllResponseHeaders','getResponseHeader','overrideMimeType'].forEach(function(k){if(typeof CAPX[k]==='function'){try{XMLHttpRequest.prototype[k]=CAPX[k];}catch(e){window.__CAP150.fail.push('XMLHttpRequest.'+k);}}});}
 ['CapacitorWebFetch','CapacitorWebXMLHttpRequest','CapacitorCookiesDescriptor'].forEach(function(k){if(!(k in window))return;try{Object.defineProperty(window,k,{configurable:false,writable:false,value:undefined});if(window[k]===undefined)window.__CAP150.neutral.push(k);else window.__CAP150.fail.push(k);}catch(e){window.__CAP150.fail.push(k);}});
 var F=(CAPF||window.fetch).bind(window);
+/* Com credenciais (ou bloqueio) o pedido enviado é RECONSTRUÍDO a partir de cópias tiradas no momento da chamada
+   (endereço, método, cabeçalhos, corpo): é exatamente o que foi verificado. O objeto original nunca é enviado.
+   Conteúdo que não possa ser copiado de forma exata (FormData, stream, outro) é recusado.
+   Depois de cada espera: bloqueio, credenciais, conteúdo e integridade voltam a ser verificados, sem nova espera
+   antes do envio. Cada pedido fica registado e é cancelado se o bloqueio for ativado. */
+function bytesCheck(a){var t;try{t=new TextDecoder('utf-8',{fatal:true}).decode(a);}catch(e){return 'conteúdo não verificável (binário)';}return has(t)?'credencial no conteúdo':null;}
+async function snapBody(isReq,u,opt){var src=null;
+ if(opt.body!==undefined&&opt.body!==null)src=opt.body;
+ else if(isReq&&u.body){if(u.bodyUsed)return {why:'conteúdo já consumido'};var pc;try{pc=u.clone().arrayBuffer();}catch(e){return {why:'conteúdo não verificável ('+e.message+')'};}try{return {v:new Uint8Array(await pc)};}catch(e){return {why:'conteúdo não verificável ('+e.message+')'};}}
+ if(src===null)return {v:null};
+ if(typeof src==='string')return {v:src};
+ if(typeof URLSearchParams!=='undefined'&&src instanceof URLSearchParams)return {v:src.toString(),ct:'application/x-www-form-urlencoded;charset=UTF-8'};
+ if(src instanceof ArrayBuffer)return {v:new Uint8Array(src.slice(0))};
+ if(ArrayBuffer.isView(src))return {v:new Uint8Array(src.buffer.slice(src.byteOffset,src.byteOffset+src.byteLength))};
+ if(typeof Blob!=='undefined'&&src instanceof Blob){var bt=src.type,bp=src.arrayBuffer();try{return {v:new Uint8Array(await bp),ct:bt||null};}catch(e){return {why:'conteúdo não verificável'};}}
+ return {why:'conteúdo que não pode ser reproduzido de forma exata (FormData, stream ou outro)'};}
+function abortFrom(msg){lockNet(msg);try{if(window.__onAbort150)window.__onAbort150(LOCK);}catch(e){}}
 window.fetch=async function(u,opt){opt=opt||{};var isReq=typeof Request!=='undefined'&&u instanceof Request;var url=isReq?u.url:String(u);
  var hd=Object.assign({},normH(isReq?u.headers:null),normH(opt.headers));
  var why=check('fetch',url,hd,null);if(why)throw new TypeError('bloqueado: '+why);
- if(armed()){var src=null;
-  if(opt.body!==undefined&&opt.body!==null)src=opt.body;
-  else if(isReq&&u.body){if(u.bodyUsed){why='conteúdo já consumido';}else{try{src=new Uint8Array(await u.clone().arrayBuffer());}catch(e){why='conteúdo não verificável ('+e.message+')';}}}
-  if(!why&&src!==null)why=await asyncBodyCheck(src);
-  if(why){window.__REQ150.push({mech:'fetch',net:true,host:hostOf(url).host,auth:!!hd.authorization,ok:false,why:why});window.__BLOCK150.push('fetch → '+hostOf(url).host+': '+why);throw new TypeError('bloqueado: '+why);}}
- return F(u,opt);};
+ if(!armed())return F(u,opt);
+ /* cópias tiradas já, antes de qualquer espera */
+ var init={method:String(opt.method||(isReq?u.method:'GET')).toUpperCase()};
+ ['mode','credentials','cache','redirect','integrity'].forEach(function(k){var v=opt[k]!==undefined?opt[k]:(isReq?u[k]:undefined);if(typeof v==='string')init[k]=v;});
+ var usig=opt.signal||(isReq?u.signal:null)||null;var auth=!!hd.authorization;
+ var snap=await snapBody(isReq,u,opt);why=snap.why||null;
+ if(!why&&snap.v!=null)why=await asyncBodyCheck(snap.v);
+ if(!why&&auth){if(LOCK)why='bloqueio ativo';else if(typeof FV!=='function'||window.__fullVerify150!==FV)why='verificação indisponível ou substituída';
+  else{var fv;try{fv=await FV();}catch(e){fv=['verificação não concluída'];}if(!Array.isArray(fv))fv=['resultado da verificação inválido'];if(fv.length)why='verificação das pontes falhou: '+fv.join(' · ');}
+  if(why)abortFrom('antes de um pedido com o token: '+why);}
+ /* depois das esperas: tudo outra vez, de forma síncrona, e envio imediato */
+ if(!why)why=check('fetch',url,hd,null,true);
+ if(!why&&snap.v!=null)why=(typeof snap.v==='string')?bodyCheck(snap.v):bytesCheck(snap.v);
+ if(!why&&auth){var bc=(typeof BC==='function'&&window.__bridgeCheck150===BC)?BC():['verificação indisponível ou substituída'];if(bc.length){why='integridade: '+bc.join(' · ');abortFrom('antes de um pedido com o token: '+why);}}
+ if(!why&&usig&&usig.aborted)why='pedido cancelado';
+ if(why){window.__REQ150.push({mech:'fetch',net:true,host:hostOf(url).host,auth:auth,ok:false,why:why});window.__BLOCK150.push('fetch → '+hostOf(url).host+': '+why);throw new TypeError('bloqueado: '+why);}
+ if(snap.ct&&!hd['content-type'])hd['content-type']=snap.ct;
+ var ac=new AbortController();if(usig)usig.addEventListener('abort',function(){ac.abort();});
+ init.headers=hd;if(snap.v!=null)init.body=snap.v;init.signal=ac.signal;init.referrerPolicy='no-referrer';init.keepalive=false;
+ INFL.add(ac);try{return await F(url,init);}finally{INFL.delete(ac);}};
 /* XMLHttpRequest */
 var XO=XMLHttpRequest.prototype.open,XH=XMLHttpRequest.prototype.setRequestHeader,XS=XMLHttpRequest.prototype.send;
 XMLHttpRequest.prototype.open=function(m,u){this.__u150=String(u);this.__h150={};return XO.apply(this,arguments);};
 XMLHttpRequest.prototype.setRequestHeader=function(k,v){(this.__h150=this.__h150||{})[k]=v;return XH.apply(this,arguments);};
-XMLHttpRequest.prototype.send=function(b){var why=check('XMLHttpRequest',this.__u150,this.__h150,b);if(why){try{this.abort();}catch(e){}throw new Error('bloqueado: '+why);}return XS.apply(this,arguments);};
+XMLHttpRequest.prototype.send=function(b){var why=check('XMLHttpRequest',this.__u150,this.__h150,b);if(!why&&armed()&&normH(this.__h150).authorization)why='pedido com autorização por XMLHttpRequest não verificável de forma síncrona';if(why){try{this.abort();}catch(e){}throw new Error('bloqueado: '+why);}if(armed()){var xs=this;XINF.add(xs);xs.addEventListener('loadend',function(){XINF.delete(xs);});}return XS.apply(this,arguments);};
 /* WebSocket */
 if(window.WebSocket){var WS=window.WebSocket,WSS=WS.prototype.send;var wsW=function(u,p){var why=check('WebSocket',u,null,null);
  if(!why&&p!==undefined){var ps=Array.isArray(p)?p:[p];for(var j=0;j<ps.length;j++){if(typeof ps[j]!=='string'){if(armed()){why='protocolo não verificável';break;}}else if(has(ps[j])){why='credencial no protocolo';break;}}if(why){window.__REQ150.push({mech:'WebSocket',net:true,host:hostOf(u).host,auth:false,ok:false,why:why});window.__BLOCK150.push('WebSocket → '+hostOf(u).host+': '+why);}}
- if(why)throw new Error('bloqueado: '+why);return p===undefined?new WS(u):new WS(u,p);};wsW.prototype=WS.prototype;['CONNECTING','OPEN','CLOSING','CLOSED'].forEach(function(k){wsW[k]=WS[k];});try{Object.defineProperty(window,'WebSocket',{configurable:true,writable:true,value:wsW});}catch(e){}
+ if(why)throw new Error('bloqueado: '+why);var ws=p===undefined?new WS(u):new WS(u,p);if(armed()){WINF.add(ws);ws.addEventListener('close',function(){WINF.delete(ws);});}return ws;};wsW.prototype=WS.prototype;['CONNECTING','OPEN','CLOSING','CLOSED'].forEach(function(k){wsW[k]=WS[k];});try{Object.defineProperty(window,'WebSocket',{configurable:true,writable:true,value:wsW});}catch(e){}
  WS.prototype.send=function(x){var why=check('WebSocket.send',this.url,null,x);if(why)throw new Error('bloqueado: '+why);return WSS.apply(this,arguments);};}
 /* sendBeacon */
 if(navigator.sendBeacon){var SB2=navigator.sendBeacon.bind(navigator);var sbW=function(u,b){return check('sendBeacon',u,null,b)?false:SB2(u,b);};try{Object.defineProperty(navigator,'sendBeacon',{configurable:true,writable:true,value:sbW});}catch(e){}if(navigator.sendBeacon!==sbW){try{Object.defineProperty(navigator,'sendBeacon',{configurable:true,value:function(){return false;}});}catch(e){}}}
 /* EventSource */
-if(window.EventSource){var ES=window.EventSource;window.EventSource=function(u,o){var why=check('EventSource',u,null,null);if(why)throw new Error('bloqueado: '+why);return new ES(u,o);};window.EventSource.prototype=ES.prototype;}
+if(window.EventSource){var ES=window.EventSource;window.EventSource=function(u,o){var why=check('EventSource',u,null,null);if(why)throw new Error('bloqueado: '+why);var es=new ES(u,o);if(armed())WINF.add(es);return es;};window.EventSource.prototype=ES.prototype;}
 /* abrir janelas e navegar por ligações */
 var WO=window.open;window.open=function(u){if(u&&check('window.open',u,null,null))return null;return WO.apply(window,arguments);};
 document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href]');if(a&&check('ligação',a.href,null,null)){e.preventDefault();e.stopImmediatePropagation();}},true);
@@ -160,7 +213,7 @@ if(window.Notification){var NO=window.Notification;window.Notification=function(
    invólucro que inspeciona TODOS os argumentos, incluindo objetos e estruturas aninhadas (até 6 níveis). Com credenciais
    na memória, um argumento que não seja verificável (função, binário, estrutura demasiado funda) é recusado.
    Se a ponte não puder ser substituída, fica registada como NÃO PROTEGIDA e o painel não liga as credenciais. */
-window.__BRIDGE150={};
+window.__BRIDGE150={};var BRS=window.__BRIDGE150;
 /* deepWhy: só são aceites, com credenciais na memória, texto, números, booleanos, null/undefined, listas simples e objetos
    simples (protótipo Object ou nenhum) cujas propriedades sejam TODAS enumeráveis, sem símbolos e sem getters/setters.
    Tudo o resto (Map, Set, WeakMap, Date, RegExp, classes, Proxy detetável, binário, funções, símbolos, propriedades
@@ -217,8 +270,10 @@ function unknownBridges(){var out=[];Object.getOwnPropertyNames(window).forEach(
  if(!v||typeof v!=='object'||v===window||v===document)return;var tag;try{tag=Object.prototype.toString.call(v);}catch(e){return;}if(tag!=='[object Object]')return;
  var fns=[];try{var o=v;for(var dd=0;o&&o!==Object.prototype&&dd<3;dd++){Object.getOwnPropertyNames(o).forEach(function(n){var f;try{f=o[n];}catch(e){return;}if(nativeFn(f))fns.push(n);});o=Object.getPrototypeOf(o);}}catch(e){}
  if(fns.length)out.push(k+' ('+fns.slice(0,8).join(', ')+')');});return out;}
-window.__bridgeCheck150=function(){wrapBridges();var bad=[];Object.keys(window.__BRIDGE150).forEach(function(k){var b=window.__BRIDGE150[k];if(b.present&&!b.protected)bad.push(k+' não protegida');if(b.present&&window[k]&&window[k].__w150!==1)bad.push(k+' foi trocada');});
- ['WebToApk','AppMint'].forEach(function(k){if(window[k]&&!window.__BRIDGE150[k])bad.push(k+' por verificar');});var u=unknownBridges();if(u.length)bad.push('ponte desconhecida: '+u.join('; '));var ng=(window.__newGlobals150?window.__newGlobals150():[]);if(ng.length)bad.push('objeto global novo depois do arranque: '+ng.join(', '));return bad;};
+window.__bridgeCheck150=function(){wrapBridges();var bad=[];Object.keys(BRS).forEach(function(k){var b=BRS[k];if(b.present&&!b.protected)bad.push(k+' não protegida');if(b.present&&window[k]&&window[k].__w150!==1)bad.push(k+' foi trocada');});
+ ['WebToApk','AppMint'].forEach(function(k){if(window[k]&&!window.__BRIDGE150[k])bad.push(k+' por verificar');});Object.keys(ROOT150).forEach(function(name){var rootNow=(name==='Capacitor (JS)')?window.Capacitor:window[name];if(rootNow!==ROOT150[name])bad.push(name+' substituída');});
+ Object.keys(EXP150).forEach(function(path){var parts=path.split('.'),o=window,okp=true;try{for(var i=0;i<parts.length;i++){o=o[parts[i]];if(o==null){okp=false;break;}}}catch(e){okp=false;}if(!okp||o!==EXP150[path])bad.push(path+' não é a versão protegida');});
+ var u=unknownBridges();if(u.length)bad.push('ponte desconhecida: '+u.join('; '));var ng=newGlobals();if(ng.length)bad.push('objeto global novo depois do arranque: '+ng.join(', '));bad=bad.concat(netIntegrity());if(window.__BRIDGE150!==BRS)bad.push('registo das pontes substituído');return bad;};
 wrapBridges();document.addEventListener('DOMContentLoaded',wrapBridges);window.addEventListener('load',wrapBridges);
 /* estilos e conteúdo HTML: nenhum texto com credenciais entra na página (CSS pode pedir imagens e fontes) */
 (function(){var CP=CSSStyleDeclaration.prototype,sp=CP.setProperty;CP.setProperty=function(n,v){if(check('CSS '+n,'',null,String(v)))return;return sp.apply(this,arguments);};
@@ -247,7 +302,20 @@ try{Object.defineProperty(window,'caches',{configurable:true,value:undefined});}
  var PM=window.postMessage;window.postMessage=function(m){var sc=deepScan(m,0,[]);if(sc.w)return;var a=Array.prototype.slice.call(arguments);if(armed())a[0]=sc.v;return PM.apply(window,a);};
  if(navigator.credentials){try{navigator.credentials.store=function(){return Promise.reject(new Error('bloqueado'));};}catch(e){}}
  try{Object.defineProperty(window,'PasswordCredential',{configurable:true,value:undefined});}catch(e){}})();
-var INST={fetch:window.fetch,xhr:XMLHttpRequest.prototype.send,ws:window.WebSocket,sb:navigator.sendBeacon,es:window.EventSource,share:navigator.share,worker:window.Worker,sworker:window.SharedWorker};
+var INST={fetch:window.fetch,xhr:XMLHttpRequest.prototype.send,ws:window.WebSocket,sb:navigator.sendBeacon,es:window.EventSource,share:navigator.share,worker:window.Worker,sworker:window.SharedWorker,
+ xc:window.XMLHttpRequest,xo:XMLHttpRequest.prototype.open,xh:XMLHttpRequest.prototype.setRequestHeader,wss:window.WebSocket?window.WebSocket.prototype.send:undefined,open:window.open};
+/* integridade, verificada em cada verificação leve (vigilância e antes de cada uso): APIs de rede protegidas e funções de verificação */
+/* a app envolve window.open (para registar a saída) e chama a versão protegida: a referência é fixada com a lista de globais */
+var OPENB=null;window.addEventListener('load',function(){setTimeout(function(){OPENB=window.open;},2000);});
+var VFN={};function netIntegrity(){var bad=[];var t=function(n,ok){if(!ok)bad.push(n+' substituída ou ausente');};
+ t('fetch',window.fetch===INST.fetch);t('XMLHttpRequest',window.XMLHttpRequest===INST.xc);t('XMLHttpRequest.open',XMLHttpRequest.prototype.open===INST.xo);
+ t('XMLHttpRequest.send',XMLHttpRequest.prototype.send===INST.xhr);t('XMLHttpRequest.setRequestHeader',XMLHttpRequest.prototype.setRequestHeader===INST.xh);
+ t('WebSocket',window.WebSocket===INST.ws);if(INST.ws)t('WebSocket.send',window.WebSocket&&window.WebSocket.prototype.send===INST.wss);
+ t('sendBeacon',navigator.sendBeacon===INST.sb);t('EventSource',window.EventSource===INST.es);t('share',navigator.share===INST.share);
+ t('Worker',window.Worker===INST.worker);t('SharedWorker',window.SharedWorker===INST.sworker);t('window.open',window.open===INST.open||(OPENB!==null&&window.open===OPENB));
+ Object.keys(VFN).forEach(function(n){t(n,window[n]===VFN[n]&&typeof VFN[n]==='function');});
+ var sd=Object.getOwnPropertyDescriptor(window,'__SECRETS150');t('__SECRETS150',!!(sd&&sd.get&&sd.configurable===false));
+ return bad;}
 function ours(f,mark){return !!f&&String(f).indexOf(mark)>=0;}
 /* JANELAS NATIVAS: alert/confirm/prompt são entregues ao código Android do AppMint (canal clássico de ponte).
    Com credenciais na memória, um texto com credenciais é recusado. */
@@ -269,8 +337,8 @@ window.__newGlobals150=newGlobals;
    3) confirma que a rede passa pelo WebView: um pedido para um servidor não autorizado tem de ser recusado pela CSP
    (o HTTP nativo do Capacitor não aplica CSP); 4) desliga o marcador e apaga os registos do autoteste. */
 function fnsOf(o,path,out,depth){if(!o||depth>3)return out;Object.keys(o).forEach(function(k){if(k==='__w150')return;var v=o[k];if(typeof v==='function')out.push([path+'.'+k,v,o]);else if(v&&typeof v==='object')fnsOf(v,path+'.'+k,out,depth+1);});return out;}
-window.__bridgeSelfTest150=async function(){var mk='AUTOTESTE150marcador'+Math.random().toString(36).slice(2,8);var save=window.__SECRETS150;var b0=window.__BLOCK150.length,r0=window.__REQ150.length;var res={pontes:[],rede:{},ok:true};
- window.__SECRETS150=[mk];
+window.__bridgeSelfTest150=async function(){var mk='AUTOTESTE150marcador'+Math.random().toString(36).slice(2,8);var b0=window.__BLOCK150.length,r0=window.__REQ150.length;var res={pontes:[],rede:{},ok:true};
+ SEC=SEC.concat([mk]);
  try{Object.keys(window.__BRIDGE150).forEach(function(name){var st=window.__BRIDGE150[name];if(!st.present)return;var W=(name==='Capacitor (JS)')?window.Capacitor:window[name];
   var row={nome:name,inspecionada:!!st.protected,neutralizada:!!st.off,metodos:0,recusados:0,falhas:[]};
   if(!st.protected||!W){row.falhas.push('não protegida');}
@@ -283,7 +351,7 @@ window.__bridgeSelfTest150=async function(){var mk='AUTOTESTE150marcador'+Math.r
      else if(!PROT150.has(e[1])||EXP150[path]!==e[1])why='função não é a versão protegida';
      else if(name==='Capacitor (JS)'&&rootNow[path.slice(10)]!==e[1])why='função substituída';
      else if(!st.off)why='ponte não neutralizada';
-     else if(window.__SECRETS150.indexOf(mk)<0)why='proteção não ativa';
+     else if(SEC.indexOf(mk)<0)why='proteção não ativa';
      else idOk=true;}catch(x){why='identidade não verificável';}
     if(!idOk){row.falhas.push(path+' NÃO executada: '+why);return;}
     if(path in FIXED150){var rv;try{rv=e[1].call(e[2],mk);}catch(x){rv='erro';}if(rv===FIXED150[path])row.recusados++;else row.falhas.push(path+' devolveu '+rv);return;}
@@ -293,7 +361,8 @@ window.__bridgeSelfTest150=async function(){var mk='AUTOTESTE150marcador'+Math.r
   row.ok=row.falhas.length===0;if(!row.ok)res.ok=false;res.pontes.push(row);});
   /* cookies: com a proteção ativa, um cookie com o marcador é recusado */
   var c0=window.__BLOCK150.length;try{document.cookie='autoteste150='+mk;}catch(x){}res.cookie=window.__BLOCK150.slice(c0).some(function(t){return t.indexOf('cookie')===0;});if(!res.cookie)res.ok=false;
- }finally{window.__SECRETS150=save;}
+ }finally{SEC=SEC.filter(function(x){return x!==mk;});window.__BLOCK150.splice(b0);window.__REQ150.splice(r0);}
+ var r1=window.__REQ150.length;
  /* rede pelo WebView: sem marcador, pedido limpo para um servidor não autorizado tem de dar violação da CSP (fetch e XHR) */
  var V=[];var lis=function(e){if(e.violatedDirective&&e.violatedDirective.indexOf('connect-src')===0)V.push(e.blockedURI||'');};document.addEventListener('securitypolicyviolation',lis);
  try{await window.fetch('https://example.com/autoteste150-fetch').catch(function(){});}catch(x){}
@@ -302,7 +371,11 @@ window.__bridgeSelfTest150=async function(){var mk='AUTOTESTE150marcador'+Math.r
  res.rede={fetch:V.some(function(u){return u.indexOf('autoteste150-fetch')>=0;}),xhr:V.some(function(u){return u.indexOf('autoteste150-xhr')>=0;})};
  if(!res.rede.fetch||!res.rede.xhr)res.ok=false;
  res.anuladas=(window.__CAP150&&window.__CAP150.neutral)||[];res.falhaAnular=(window.__CAP150&&window.__CAP150.fail)||[];if(res.falhaAnular.length)res.ok=false;
- window.__BLOCK150.splice(b0);window.__REQ150.splice(r0);window.__bridgeTest150=res;return res;};
+ for(var qi=window.__REQ150.length-1;qi>=r1;qi--){var q=window.__REQ150[qi];if(q&&q.host==='example.com')window.__REQ150.splice(qi,1);}window.__bridgeTest150=res;return res;};
+/* verificação completa: identidade e integridade de todas as pontes + autoteste completo (marcador fictício) */
+window.__fullVerify150=async function(){var f=BC();if(f.length)return f;var r;try{r=await ST();}catch(e){return ['autoteste das pontes não concluído'];}
+ if(!r||!r.ok){var m=[];(r&&r.pontes||[]).forEach(function(p){if(!p.ok)m.push(p.nome+': '+p.falhas.join(', '));});if(r&&!r.cookie)m.push('cookie');if(r&&(!r.rede.fetch||!r.rede.xhr))m.push('rede não passa pelo WebView');if(r&&r.falhaAnular&&r.falhaAnular.length)m.push('cópias não anuladas');return m.length?m:['autoteste das pontes falhou'];}
+ f=BC();return f;};
 /* VERIFICAÇÃO DE SAÚDE: confirma que cada proteção ficou instalada. O painel só liga as credenciais se tudo estiver OK. */
 window.__health150=async function(){var R=[];var add=function(n,ok,x){R.push({n:n,ok:!!ok,x:x||''});};
  add('fetch protegido',window.fetch===INST.fetch&&ours(INST.fetch,'bloqueado'));
@@ -326,9 +399,32 @@ window.__health150=async function(){var R=[];var add=function(n,ok,x){R.push({n:
    a página recarrega com o marcador e fica registado que a proteção NÃO funciona neste motor */
 (function(){var mk='NAVTESTE150';if(location.search.indexOf(mk)>=0){window.__navTest150='FALHOU: a navegação não foi cancelada';try{history.replaceState(null,'',location.pathname);}catch(e){}window.__navFail150=1;}})();
 window.__runNavTest150=function(){if(window.__navFail150){return Promise.resolve(window.__navTest150);}if(!window.navigation){window.__navTest150='FALHOU: sem API de navegação';return Promise.resolve(window.__navTest150);}
- var save=window.__SECRETS150;window.__SECRETS150=['NAVTESTE150marcador'];var n0=window.__BLOCK150.length,r0=window.__REQ150.length;
+ SEC=SEC.concat(['NAVTESTE150marcador']);var n0=window.__BLOCK150.length,r0=window.__REQ150.length;
  try{location.href=location.pathname+'?x=NAVTESTE150marcador';}catch(e){}
- return new Promise(function(r){setTimeout(function(){window.__SECRETS150=save;var got=window.__BLOCK150.splice(n0);window.__REQ150.splice(r0);window.__navTest150=got.some(function(b){return b.indexOf('navegação')===0;})?'ok':'FALHOU: não detetada';r(window.__navTest150);},600);});};
+ return new Promise(function(r){setTimeout(function(){SEC=SEC.filter(function(x){return x!=='NAVTESTE150marcador';});var got=window.__BLOCK150.splice(n0);window.__REQ150.splice(r0);window.__navTest150=got.some(function(b){return b.indexOf('navegação')===0;})?'ok':'FALHOU: não detetada';r(window.__navTest150);},600);});};
+/* LIMPEZA: procura o token e a palavra-passe (em claro ou codificados) em todo o armazenamento desta página
+   (localStorage, sessionStorage, IndexedDB, armazenamento real do navegador), nos dados da app e nos campos */
+window.__scan150=async function(){var hits=[];if(!SEC.length)return ['sem credenciais para procurar'];
+ var chk=function(where,v){try{var t=typeof v==='string'?v:JSON.stringify(v);if(t&&has(t))hits.push(where);}catch(e){hits.push(where+' (ilegível)');}};
+ LB.keys().forEach(function(k){chk('localStorage: '+k,LB.get(k));});SB.keys().forEach(function(k){chk('sessionStorage: '+k,SB.get(k));});
+ try{for(var i=0;i<realLS.length;i++){var k=realLS.key(i);chk('armazenamento do navegador: '+k,realLS.getItem(k));}}catch(e){}
+ try{chk('dados da app (memória)',window.d);}catch(e){}
+ Array.prototype.forEach.call(document.querySelectorAll('input,textarea'),function(el){chk('campo '+(el.id||el.name||el.type),el.value);});
+ try{chk('texto da página',document.body.innerText);}catch(e){}
+ if(dbs){var list=[];try{list=await dbs();}catch(e){hits.push('IndexedDB (lista ilegível)');}
+  for(var j=0;j<list.length;j++){var nm=list[j].name;if(nm.indexOf(P)!==0)continue;
+   await new Promise(function(res){var q;try{q=o(nm);}catch(e){hits.push('IndexedDB '+nm+' (ilegível)');res();return;}
+    q.onerror=function(){hits.push('IndexedDB '+nm+' (ilegível)');res();};
+    q.onsuccess=function(){var db=q.result;var stores=Array.prototype.slice.call(db.objectStoreNames);if(!stores.length){db.close();res();return;}
+     var tx;try{tx=db.transaction(stores,'readonly');}catch(e){db.close();hits.push('IndexedDB '+nm+' (ilegível)');res();return;}
+     stores.forEach(function(sn){var g=tx.objectStore(sn).getAll();g.onsuccess=function(){(g.result||[]).forEach(function(v,ix){chk('IndexedDB '+nm.slice(P.length)+'/'+sn+' #'+ix,v);});};});
+     tx.oncomplete=function(){db.close();res();};tx.onerror=tx.onabort=function(){db.close();hits.push('IndexedDB '+nm+' (ilegível)');res();};};});}}
+ else hits.push('IndexedDB não enumerável neste motor');
+ return hits;};
+/* FUNÇÕES DE VERIFICAÇÃO FIXAS: não podem ser substituídas nem apagadas; o código interno usa as referências próprias */
+BC=window.__bridgeCheck150;FV=window.__fullVerify150;ST=window.__bridgeSelfTest150;window.__check150=check;
+['__check150','__bridgeCheck150','__fullVerify150','__bridgeSelfTest150','__health150','__runNavTest150','__newGlobals150','__scan150','__BRIDGE150','__lock150','__inflight150'].forEach(function(n){var v=window[n];
+ if(n!=='__lock150'&&n!=='__inflight150')Object.defineProperty(window,n,{configurable:false,enumerable:false,writable:false,value:v});if(typeof v==='function')VFN[n]=v;});
 /* consola: nunca mostra as credenciais */
 ['log','info','warn','error','debug'].forEach(function(k){var c=console[k];console[k]=function(){var a=Array.prototype.map.call(arguments,function(x){var t;try{t=typeof x==='string'?x:JSON.stringify(x);}catch(e){t=String(x);}if(!has(t))return x;return '[mensagem ocultada: continha credenciais]';});return c.apply(console,a);};});
 })();
@@ -13706,44 +13802,61 @@ setSec('perfil','Pontos e nível','Ganhas pontos nos últimos 30 dias: hábitos 
 <script>/* PÁGINA DE TESTES · painel */
 (function(){
 var st=document.createElement('style');st.textContent='#tp150{position:fixed;inset:0;z-index:2147483646;background:#f4f1ea;color:#1d2a22;overflow:auto;font:16px/1.45 system-ui,sans-serif;padding:16px}#tp150 .w{max-width:640px;margin:0 auto}#tp150 h1{font-size:22px;margin:4px 0 6px}#tp150 .tag{display:inline-block;background:#c0392b;color:#fff;border-radius:8px;padding:3px 10px;font-weight:700;font-size:13px}#tp150 label{display:block;font-weight:600;margin:12px 0 4px}#tp150 input{width:100%;box-sizing:border-box;font-size:16px;padding:11px 12px;border:1px solid #c9c4b8;border-radius:12px;background:#fff}#tp150 button{font-size:16px;font-weight:700;border:0;border-radius:14px;padding:13px 16px;margin:14px 8px 0 0;background:#1e4d36;color:#fff}#tp150 button.s{background:#e3ddd0;color:#1d2a22}#tp150 ol{padding-left:20px}#tp150 .r{padding:9px 0;border-bottom:1px solid #e0dacd;display:flex;gap:10px}#tp150 .r b{min-width:22px}#tp150 .ok b{color:#1e7a46}#tp150 .no b{color:#c0392b}#tp150 .nv b{color:#8a6d1f}#tp150 .sum{font-size:18px;font-weight:700;margin:14px 0 4px}#tp150 small{color:#5d665f}';document.head.appendChild(st);
-var o=document.createElement('div');o.id='tp150';o.innerHTML='<div class="w"><span class="tag">PÁGINA DE TESTES · FASE 0</span><h1>Zenith One 1.4.124 — testes de segurança</h1><p>Dados fictícios. Nada fica guardado neste navegador: ao fechar a página tudo é apagado. O token e a palavra-passe ficam só na memória desta página e só seguem para o GitHub, no cabeçalho de autorização.</p><p><b>Usa um repositório privado novo e vazio, só para testes</b> (ex.: <i>zenith-teste</i>), e um token só para esse repositório. A página recusa um repositório que já tenha dados da Zenith One.</p><label>Repositório de testes (utilizador/nome)</label><input id="tp_r" autocomplete="off" placeholder="aodieus/zenith-teste"><label>Token desse repositório</label><input id="tp_t" type="password" autocomplete="new-password" placeholder="github_pat_…"><label>Palavra-passe de teste (inventa uma)</label><input id="tp_p" type="password" autocomplete="new-password"><button id="tp_go">Correr testes</button><button id="tp_cp" class="s" hidden>Copiar resultados</button><div id="tp_hl"></div><div id="tp_out"></div><h1 style="margin-top:28px">Teste no AppMint: chave do aparelho</h1><p>Valida a chave não exportável no próprio AppMint: guarda, fechar e reabrir, perda da chave e recuperação. Usa dados fictícios e uma palavra-passe de teste gerada ao acaso, que nunca é mostrada e só fica guardada cifrada. Não usa token nem GitHub.</p><div id="tp_am"></div><div id="tp_amout"></div></div>';
+var o=document.createElement('div');o.id='tp150';o.innerHTML='<div class="w"><span class="tag">PÁGINA DE TESTES · FASE 0</span><h1>Zenith One 1.4.124 — testes de segurança</h1><p>Dados fictícios. Nada fica guardado neste navegador: ao fechar a página tudo é apagado. O token e a palavra-passe ficam só na memória desta página e só seguem para o GitHub, no cabeçalho de autorização.</p><p><b>Usa um repositório privado novo e vazio, só para testes</b> (ex.: <i>zenith-teste</i>), e um token só para esse repositório. A página recusa um repositório que já tenha dados da Zenith One.</p><div id="tp_cred"><p><small>A verificar as proteções. Os campos do token e da palavra-passe só aparecem se TODAS forem aprovadas.</small></p></div><button id="tp_cp" class="s" hidden>Copiar resultados</button><div id="tp_hl"></div><div id="tp_out"></div><h1 style="margin-top:28px">Teste no AppMint: chave do aparelho</h1><p>Valida a chave não exportável no próprio AppMint: guarda, fechar e reabrir, perda da chave e recuperação. Usa dados fictícios e uma palavra-passe de teste gerada ao acaso, que nunca é mostrada e só fica guardada cifrada. Não usa token nem GitHub.</p><div id="tp_am"></div><div id="tp_amout"></div></div>';
 document.body.appendChild(o);
 var $=function(i){return document.getElementById(i);};
 var out=[];function line(c,t,x){out.push((c===1?'PASSOU':c===0?'FALHOU':'NÃO VERIFICADO')+'  '+t+(x?' — '+x:''));var d=document.createElement('div');d.className='r '+(c===1?'ok':c===0?'no':'nv');d.innerHTML='<b>'+(c===1?'✓':c===0?'✗':'?')+'</b><span>'+t+(x?'<br><small>'+String(x).replace(/</g,'&lt;')+'</small>':'')+'</span>';$('tp_out').appendChild(d);}
 function sleep(ms){return new Promise(function(r){setTimeout(r,ms);});}
 function b64dec(c){return decodeURIComponent(escape(atob(String(c).replace(/\n/g,''))));}
-async function api(R,T,path,opt){opt=opt||{};var r=await fetch('https://api.github.com/repos/'+R+'/contents/'+path,{method:opt.method||'GET',cache:'no-store',headers:{'Authorization':'Bearer '+T,'Accept':'application/vnd.github+json'},body:opt.body?JSON.stringify(opt.body):undefined});if(r.status===404)return null;if(!r.ok)throw new Error('GitHub '+r.status);return r.json();}
+async function api(R,T,path,opt){opt=opt||{};if(!GATE)throw new Error('PARAGEM150');await GATE('antes de usar o token no GitHub');var r=await fetch('https://api.github.com/repos/'+R+'/contents/'+path,{method:opt.method||'GET',cache:'no-store',headers:{'Authorization':'Bearer '+T,'Accept':'application/vnd.github+json'},body:opt.body?JSON.stringify(opt.body):undefined});if(r.status===404)return null;if(!r.ok)throw new Error('GitHub '+r.status);return r.json();}
 function counts(x){return {tx:(x.transactions||[]).length,acc:(x.accounts||[]).length,loans:(x.loans||[]).length,tasks:(x.tasks||[]).length};}
 function same(a,b){return JSON.stringify(a)===JSON.stringify(b);}
 function fake(){var A=[{id:'tA',name:'Conta teste A',balance:1000,type:'ordem'},{id:'tB',name:'Conta teste B',balance:250,type:'poupanca'}];var X=[];for(var i=0;i<20;i++)X.push({id:'tx_t'+i,type:i%4?'despesa':'receita',desc:'Movimento fictício '+i,value:10+i,date:'2026-12-'+String(1+i%13).padStart(2,'0'),accountId:i%3?'tA':'tB',category:'Outros',paid:true,createdAt:new Date().toISOString()});
  d.accounts=A;d.transactions=X;d.loans=[{id:'ln_t1',direction:'credito',person:'Pessoa fictícia',initial:100,paid:40,installment:20,kind:'pessoal'}];d.tasks=[{id:'k_t1',name:'Tarefa fictícia',time:'',category:'Pessoal',done:false,completedAt:null,date:today(),q:''}];d.profile=Object.assign({},d.profile,{name:'Teste'});save();}
-async function run(){var R=$('tp_r').value.trim(),T=$('tp_t').value.trim(),P=$('tp_p').value;$('tp_out').innerHTML='';out=[];
+var GATE=null;
+async function run(){var R=$('tp_r').value.trim(),T=$('tp_t').value.trim(),P=$('tp_p').value;$('tp_t').value='';$('tp_p').value='';$('tp_out').innerHTML='';out=[];
+ var ABORT=null,MON=null,WIPE=null,ARMED=false;
+ /* limpeza aguardada: memória do painel, campos, token na app e palavra-passe cifrada */
+ var wipeNow=async function(){T=P=null;try{$('tp_t').value='';$('tp_p').value='';}catch(e){}try{if(d.set122)d.set122.ghTok='';save();}catch(e){}try{await PWK150.set('');}catch(e){}};
+ /* interrupção: PRIMEIRO o bloqueio central da rede (permanente até recarregar), depois a limpeza */
+ var abortNow=function(m){if(!ABORT){ABORT=m;try{window.__lock150(m);}catch(e){}WIPE=wipeNow();}return WIPE;};
+ /* travão: verificação completa (identidade de todas as pontes + autoteste) ANTES de cada uso do token ou da palavra-passe */
+ window.__onAbort150=function(m){abortNow(m);};
+ var gate=async function(lbl){if(ABORT||window.__locked150){await abortNow(ABORT||window.__locked150);throw new Error('PARAGEM150');}
+  if(typeof window.__fullVerify150!=='function'||typeof window.__bridgeCheck150!=='function'){await abortNow(lbl+': verificação indisponível');throw new Error('PARAGEM150');}
+  var f;try{f=await window.__fullVerify150();}catch(e){f=['verificação não concluída'];}if(!Array.isArray(f))f=['resultado da verificação inválido'];
+  if(ABORT||window.__locked150){await abortNow(ABORT||window.__locked150);throw new Error('PARAGEM150');}
+  var still=T&&P&&window.__SECRETS150.indexOf(T)>=0&&window.__SECRETS150.indexOf(P)>=0;if(!still)f=f.concat(['proteção das credenciais não ativa']);
+  if(f.length){await abortNow(lbl+': '+f.join(' · '));throw new Error('PARAGEM150');}};GATE=gate;
  if(window.__persist150){line(0,'Termina primeiro o teste no AppMint («Terminar e apagar tudo»)');return;}
+ if(window.__locked150){line(0,'Página bloqueada depois de um teste com credenciais: recarrega a página para um novo teste',window.__locked150);return;}
  var nt=await window.__runNavTest150();try{await window.__bridgeSelfTest150();}catch(e){window.__bridgeTest150=null;}var HL=await window.__health150();var bad=HL.filter(function(h){return !h.ok;});
  HL.forEach(function(h){line(h.ok?1:0,'Proteção: '+h.n,h.x);});
  if(bad.length){line(0,'Proteções incompletas neste motor: os testes com credenciais ficam DESLIGADOS',bad.map(function(h){return h.n;}).join('; '));return;}if(!/^[\w.-]+\/[\w.-]+$/.test(R)||!T||!P){line(0,'Preenche o repositório, o token e a palavra-passe');return;}
- window.__SECRETS150=[T,P];$('tp_go').disabled=true;
+ window.__SECRETS150=[T,P];ARMED=true;$('tp_go').disabled=true;
+ /* vigilância contínua enquanto há credenciais: qualquer substituição detetada interrompe e limpa de imediato */
+ MON=setInterval(function(){if(ABORT)return;if(window.__locked150){abortNow('bloqueio: '+window.__locked150);return;}var f;try{f=typeof window.__bridgeCheck150==='function'?window.__bridgeCheck150():['verificação indisponível'];}catch(e){f=['verificação falhou'];}if(f.length)abortNow('vigilância: '+f.join(' · '));},200);
  try{
  /* 0 segurança do repositório */
- var bb0=window.__bridgeCheck150();if(bb0.length){line(0,'Ponte nativa nova ou não protegida antes de usar o token: testes interrompidos',bb0.join(' · '));return;}
  var ex=await api(R,T,'sync/zenith.json.enc').catch(function(e){return 'erro '+e.message;});
- if(typeof ex==='string'){line(0,'Acesso ao repositório com o token',ex);return;}
- if(!ex){ex=await api(R,T,'backups').catch(function(){return null;});}if(ex){line(0,'Repositório vazio de dados da Zenith One','já tem dados da Zenith One (sync ou backups) — usa um repositório só de testes');return;}
+ if(typeof ex==='string'){if(ABORT)line(0,'Testes INTERROMPIDOS e credenciais apagadas',ABORT);else line(0,'Acesso ao repositório com o token',ex);return;}
+ if(!ex){ex=await api(R,T,'backups').catch(function(){return null;});}if(ABORT){line(0,'Testes INTERROMPIDOS e credenciais apagadas',ABORT);return;}if(ex){line(0,'Repositório vazio de dados da Zenith One','já tem dados da Zenith One (sync ou backups) — usa um repositório só de testes');return;}
  line(1,'Acesso ao repositório com o token (repositório sem dados da Zenith One)');
  fake();var base=counts(d),bal=d.accounts.map(function(a){return balAt(a.id).toFixed(2);}).join('/');
  /* 1 palavra-passe cifrada */
- var bb=window.__bridgeCheck150();if(bb.length){line(0,'Ponte nativa nova ou não protegida antes de ativar a palavra-passe: testes interrompidos',bb.join(' · '));return;}
- var ok=await PWK150.set(P);line(ok&&PWK150.state()==='ok'?1:0,'Palavra-passe guardada cifrada e verificada',PWK150.state()+' '+PWK150.err());
+ await gate('antes de ativar a palavra-passe');var ok=await PWK150.set(P);line(ok&&PWK150.state()==='ok'?1:0,'Palavra-passe guardada cifrada e verificada',PWK150.state()+' '+PWK150.err());
  var plain=[];for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);if((localStorage.getItem(k)||'').indexOf(P)>=0)plain.push(k);}line(plain.length?0:1,'Palavra-passe em texto simples em lado nenhum',plain.join(', '));
  var key=await new Promise(function(r){var q=indexedDB.open('zenith_kc150');q.onsuccess=function(){var db=q.result,g=db.transaction('k').objectStore('k').get('pw');g.onsuccess=function(){db.close();r(g.result);};};});
  var exp='exportou';try{await crypto.subtle.exportKey('raw',key);}catch(e){exp='recusou';}line(key&&key.extractable===false&&exp==='recusou'?1:0,'Chave do aparelho não exportável');
  /* 2 ligar o GitHub */
- bb=window.__bridgeCheck150();if(bb.length){line(0,'Ponte nativa nova ou não protegida antes de ativar o token: testes interrompidos',bb.join(' · '));return;}
+ await gate('antes de ativar o token');
  d.set122=Object.assign({},d.set122||{},{ghRepo:R,ghTok:T,bkOn:1});d.set133=Object.assign({},d.set133||{},{sync:1});save();
  /* 3 exportar / partilhar / descarregar */
  var cap=[],oc=URL.createObjectURL;URL.createObjectURL=function(b){cap.push(b);return oc.call(URL,b);};var clk=HTMLAnchorElement.prototype.click;HTMLAnchorElement.prototype.click=function(){};
  tab('dados');await sleep(500);document.getElementById('exportBackup').click();await sleep(1200);
- var sh=null;navigator.canShare=function(){return true;};navigator.share=async function(x){sh=await x.files[0].text();};document.getElementById('shareBackup').click();await sleep(1200);
+ /* partilha: o botão envia o resultado de buildBackup() sem alterações; o conteúdo é lido diretamente dessa função,
+    sem substituir navigator.share (API protegida e vigiada) e sem abrir o menu de partilha do telemóvel */
+ var sh=null;try{sh=await (await buildBackup()).text();}catch(e){sh=null;}
  var dl=document.querySelector('[data-fl141="dl"]');if(dl){dl.click();await sleep(1200);}
  URL.createObjectURL=oc;HTMLAnchorElement.prototype.click=clk;
  var texts=[];for(var j=0;j<cap.length;j++){try{texts.push(await cap[j].text());}catch(e){}}if(sh)texts.push(sh);
@@ -13753,33 +13866,44 @@ async function run(){var R=$('tp_r').value.trim(),T=$('tp_t').value.trim(),P=$('
  line(files.length&&files.every(function(t){try{return same(counts(JSON.parse(t)),base);}catch(e){return false;}})?1:0,'Backup exportado: dados completos');
  line(d.set122.ghTok===T?1:0,'Depois de exportar, o token continua no aparelho');
  /* 4 backup no GitHub */
- await window.backup122(true);await sleep(800);
+ await gate('antes do backup');await window.backup122(true);await sleep(800);
  var L=await api(R,T,'backups');var bf=(L||[]).filter(function(x){return /^zenith-.*\.json\.enc$/.test(x.name);}).pop();
  line(bf?1:0,'Backup automático cifrado: ficheiro criado no GitHub',bf?bf.name:'');
- if(bf){var f=await api(R,T,'backups/'+bf.name);var txt=await crypt122.decrypt(b64dec(f.content),P);line(txt.indexOf(T)<0?1:0,'Backup no GitHub: sem token dentro');line(same(counts(JSON.parse(txt)),base)?1:0,'Backup no GitHub: decifra e tem os dados completos');}
+ if(bf){var f=await api(R,T,'backups/'+bf.name);var txt=await (async function(c,p){await gate('antes de decifrar');return crypt122.decrypt(c,p);})(b64dec(f.content),P);line(txt.indexOf(T)<0?1:0,'Backup no GitHub: sem token dentro');line(same(counts(JSON.parse(txt)),base)?1:0,'Backup no GitHub: decifra e tem os dados completos');}
  /* 5 sincronizar */
- await window.sync133(true);await sleep(800);var sf=await api(R,T,'sync/zenith.json.enc');line(sf?1:0,'Sincronização: ficheiro enviado');
- if(sf){var st=await crypt122.decrypt(b64dec(sf.content),P);line(st.indexOf(T)<0?1:0,'Sincronização: sem token dentro');
+ await gate('antes de sincronizar');await window.sync133(true);await sleep(800);var sf=await api(R,T,'sync/zenith.json.enc');line(sf?1:0,'Sincronização: ficheiro enviado');
+ if(sf){var st=await (async function(c,p){await gate('antes de decifrar');return crypt122.decrypt(c,p);})(b64dec(sf.content),P);line(st.indexOf(T)<0?1:0,'Sincronização: sem token dentro');
   var other=JSON.parse(st);other.tasks.push({id:'k_remota',name:'TAREFA DO OUTRO APARELHO',time:'',category:'Pessoal',done:false,completedAt:null,date:today(),q:''});other.updatedAt=new Date(Date.now()+60000).toISOString();
-  var enc=await crypt122.encrypt(JSON.stringify(other),P);await api(R,T,'sync/zenith.json.enc',{method:'PUT',body:{message:'teste: outro aparelho',content:btoa(unescape(encodeURIComponent(enc))),sha:sf.sha}});
-  await window.sync133(true);await sleep(800);line(d.tasks.some(function(t){return t.id==='k_remota';})?1:0,'Sincronização: alteração do outro aparelho chega');line(d.set122.ghTok===T?1:0,'Sincronização: o token deste aparelho mantém-se');}
+  var enc=await (async function(c,p){await gate('antes de cifrar');return crypt122.encrypt(c,p);})(JSON.stringify(other),P);await api(R,T,'sync/zenith.json.enc',{method:'PUT',body:{message:'teste: outro aparelho',content:btoa(unescape(encodeURIComponent(enc))),sha:sf.sha}});
+  await gate('antes de sincronizar');await window.sync133(true);await sleep(800);line(d.tasks.some(function(t){return t.id==='k_remota';})?1:0,'Sincronização: alteração do outro aparelho chega');line(d.set122.ghTok===T?1:0,'Sincronização: o token deste aparelho mantém-se');}
  /* 6 link para o computador */
  var lk=await window.mk136();line(lk.link&&lk.link.indexOf(T)<0&&lk.link.indexOf(P)<0&&/#ligar=r\./.test(lk.link)?1:0,'Link «Ligar o computador» sem credenciais',lk.link);
  /* 7 perda da chave */
  await PWK150.forgetKeyForTest();await PWK150.reinit();var lost=PWK150.state();var bal2=d.accounts.map(function(a){return balAt(a.id).toFixed(2);}).join('/');
  line(lost==='lost'?1:0,'Perda da chave: detetada',lost);line(same(counts(d),Object.assign({},base,{tasks:base.tasks+1}))&&bal2===bal?1:0,'Perda da chave: dados e saldos intactos',bal2);
- ok=await PWK150.set(P);line(ok?1:0,'Perda da chave: voltar a escrever a palavra-passe repõe');
- d.tasks.push({id:'k_depois',name:'DEPOIS DA CHAVE',time:'',category:'Pessoal',done:false,completedAt:null,date:today(),q:''});save();await window.sync133(true);await sleep(800);sf=await api(R,T,'sync/zenith.json.enc');
- var st2=await crypt122.decrypt(b64dec(sf.content),P).catch(function(){return '';});line(st2.indexOf('k_depois')>=0?1:0,'Perda da chave: sincronização volta a funcionar');
+ await gate('antes de repor a palavra-passe');ok=await PWK150.set(P);line(ok?1:0,'Perda da chave: voltar a escrever a palavra-passe repõe');
+ d.tasks.push({id:'k_depois',name:'DEPOIS DA CHAVE',time:'',category:'Pessoal',done:false,completedAt:null,date:today(),q:''});save();await gate('antes de sincronizar');await window.sync133(true);await sleep(800);sf=await api(R,T,'sync/zenith.json.enc');
+ var st2=await (async function(c,p){await gate('antes de decifrar');return crypt122.decrypt(c,p);})(b64dec(sf.content),P).catch(function(){return '';});line(st2.indexOf('k_depois')>=0?1:0,'Perda da chave: sincronização volta a funcionar');
  /* 8 pedidos e registos */
  var Q=window.__REQ150;line(Q.every(function(q){return q.ok||/desligad/.test(q.why);})?1:0,'Nenhuma saída levou o token ou a palavra-passe (endereço, cabeçalhos ou conteúdo)',Q.filter(function(q){return q.net;}).length+' pedidos de rede verificados'+(window.__BLOCK150.length?' · bloqueadas: '+window.__BLOCK150.join('; '):''));
  line(Q.every(function(q){return !q.auth||q.host==='api.github.com';})?1:0,'Credenciais só enviadas a api.github.com');
  line(JSON.stringify(d.log||[]).indexOf(T)<0&&JSON.stringify(d.log||[]).indexOf(P)<0?1:0,'Registos da app sem credenciais');
  line(-1,'Importar backup e restaurar cópia local','testados no ambiente de testes (recarregam a página; aqui apagariam a sessão)');
- }catch(e){line(0,'Erro inesperado',e.message);}
- finally{var n=out.filter(function(x){return x.indexOf('PASSOU')===0;}).length,f2=out.filter(function(x){return x.indexOf('FALHOU')===0;}).length;var s=document.createElement('div');s.className='sum';s.textContent=n+' passaram · '+f2+' falharam';$('tp_out').prepend(s);
-  $('tp_t').value='';$('tp_p').value='';T=P=null;window.__SECRETS150=[];try{d.set122.ghTok='';save();await PWK150.set('');}catch(e){}$('tp_go').disabled=false;$('tp_cp').hidden=false;
-  var e2=document.createElement('p');e2.innerHTML='<small>Token e palavra-passe apagados desta página. No fim: apaga o repositório de testes e revoga o token de testes no GitHub.</small>';$('tp_out').appendChild(e2);}
+ }catch(e){if(ABORT||String(e.message).indexOf('PARAGEM150')>=0)line(0,'Testes INTERROMPIDOS e credenciais apagadas',ABORT||'verificação falhou');else line(0,'Erro inesperado',e.message);}
+ finally{if(MON)clearInterval(MON);GATE=null;
+  if(ARMED){try{window.__lock150(ABORT||'teste terminado');}catch(e){}
+   /* operações em curso: a rede já não as deixa sair; espera que terminem (máx. 10 s) para limpar depois delas */
+   var t0=Date.now(),calm=0;while(Date.now()-t0<10000){await sleep(250);calm=window.__inflight150()===0?calm+250:0;if(calm>=1500)break;}
+   if(WIPE)await WIPE;await wipeNow();
+   var sc=[];try{sc=await window.__scan150();}catch(e){sc=['procura não concluída: '+e.message];}
+   if(sc.length){await wipeNow();try{sc=await window.__scan150();}catch(e){sc=['procura não concluída'];}}
+   line(sc.length?0:1,'Limpeza: nenhuma cópia local guarda o token ou a palavra-passe',sc.join(' · '));
+   window.__onAbort150=null;window.__SECRETS150=[];
+   line(window.__locked150?1:0,'Bloqueio central ativo: nenhuma saída da página até a recarregar',window.__locked150||'NÃO ativo');}
+  else window.__onAbort150=null;
+  var n=out.filter(function(x){return x.indexOf('PASSOU')===0;}).length,f2=out.filter(function(x){return x.indexOf('FALHOU')===0;}).length;var s=document.createElement('div');s.className='sum';s.textContent=n+' passaram · '+f2+' falharam';$('tp_out').prepend(s);
+  $('tp_t').value='';$('tp_p').value='';T=P=null;window.__SECRETS150=[];$('tp_go').disabled=!!window.__locked150;$('tp_cp').hidden=false;
+  var e2=document.createElement('p');e2.innerHTML='<small>Token e palavra-passe apagados desta página. No fim: apaga o repositório de testes e revoga o token de testes no GitHub.</small>'+(window.__locked150?' <button id="tp_rl" class="s">Recarregar a página</button>':'');$('tp_out').appendChild(e2);if($('tp_rl'))$('tp_rl').onclick=function(){location.reload();};}
 }
 
 async function sha(t){var b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t));return Array.from(new Uint8Array(b)).map(function(x){return x.toString(16).padStart(2,'0');}).join('');}
@@ -13811,14 +13935,18 @@ async function amFlow(){
  if(fase==='2'){await amCheck('Passo 4 (depois da recuperação e de reabrir)');am(-1,'Teste concluído. Copia os resultados e carrega em «Terminar e apagar tudo».');amBtns(end);bind();}
 }
 amFlow();
-(async function(){try{await new Promise(function(r){setTimeout(r,2600);});try{await window.__runNavTest150();}catch(e){}try{await window.__bridgeSelfTest150();}catch(e){}var HL=await window.__health150();var el=$('tp_hl');var mv=(navigator.userAgent.match(/Chrome\/[\d.]+/)||['desconhecido'])[0]+(/; wv\)/.test(navigator.userAgent)?' · Android WebView':'');el.innerHTML='<p style="margin:14px 0 4px;font-weight:700">Proteções desta página (verificadas agora)</p><p style="margin:0 0 6px"><small>Motor: '+mv+'</small></p>';var BT=window.__bridgeTest150;if(BT){var y=function(b){return b?'✓':'✗';};var h='<p style="margin:14px 0 4px;font-weight:700">Pontes nativas — autoteste com marcador fictício</p>';
+(async function(){try{await new Promise(function(r){setTimeout(r,2600);});try{await window.__runNavTest150();}catch(e){}try{await window.__bridgeSelfTest150();}catch(e){}var HL=await window.__health150();var badL=HL.filter(function(h){return !h.ok;});showCred(!badL.length,badL.map(function(h){return h.n;}).join('; '));var el=$('tp_hl');var mv=(navigator.userAgent.match(/Chrome\/[\d.]+/)||['desconhecido'])[0]+(/; wv\)/.test(navigator.userAgent)?' · Android WebView':'');el.innerHTML='<p style="margin:14px 0 4px;font-weight:700">Proteções desta página (verificadas agora)</p><p style="margin:0 0 6px"><small>Motor: '+mv+'</small></p>';var BT=window.__bridgeTest150;if(BT){var y=function(b){return b?'✓':'✗';};var h='<p style="margin:14px 0 4px;font-weight:700">Pontes nativas — autoteste com marcador fictício</p>';
  BT.pontes.forEach(function(r){h+='<div class="r '+(r.ok?'ok':'no')+'"><b>'+y(r.ok)+'</b><span>'+r.nome+'<br><small>'+y(r.inspecionada)+' identificada e inspecionada · '+(r.neutralizada?'✓ neutralizada com credenciais':'— só inspeção (credenciais nos argumentos são recusadas)')+' · '+y(r.ok)+' autoteste: '+r.recusados+'/'+r.metodos+' chamadas recusadas'+(r.falhas.length?' — '+r.falhas.join(', '):'')+'</small></span></div>';});
  if(!BT.pontes.length)h+='<div class="r nv"><b>•</b><span>Nenhuma ponte nativa presente</span></div>';
  h+='<div class="r '+(BT.cookie?'ok':'no')+'"><b>'+y(BT.cookie)+'</b><span>Cookies com credenciais recusados</span></div>';
  h+='<div class="r '+(BT.falhaAnular.length?'no':'ok')+'"><b>'+y(!BT.falhaAnular.length)+'</b><span>Cópias nativas anuladas<br><small>'+(BT.anuladas.length?BT.anuladas.join(', '):'nenhuma presente')+(BT.falhaAnular.length?' — FALHOU: '+BT.falhaAnular.join(', '):'')+'</small></span></div>';
  h+='<div class="r '+(BT.rede.fetch&&BT.rede.xhr?'ok':'no')+'"><b>'+y(BT.rede.fetch&&BT.rede.xhr)+'</b><span>Rede encaminhada pelo WebView (CSP aplicada)<br><small>fetch: '+(BT.rede.fetch?'sim':'NÃO')+' · XMLHttpRequest: '+(BT.rede.xhr?'sim':'NÃO')+'</small></span></div>';
  el.innerHTML+=h+'<p style="margin:14px 0 4px;font-weight:700">Todas as proteções</p>';}HL.forEach(function(h){var dv=document.createElement('div');dv.className='r '+(h.n==='Autoteste de navegação'&&!h.ok&&h.x==='por fazer'?'nv':h.ok?'ok':'no');dv.innerHTML='<b>'+(h.ok?'✓':h.x==='por fazer'?'•':'✗')+'</b><span>'+h.n+(h.x?'<br><small>'+String(h.x).replace(/</g,'&lt;').slice(0,400)+'</small>':'')+'</span>';el.appendChild(dv);});}catch(e){}})();
-$('tp_go').onclick=async function(){$('tp_go').disabled=true;try{await run();}finally{$('tp_t').value='';$('tp_p').value='';window.__SECRETS150=[];$('tp_go').disabled=false;$('tp_cp').hidden=false;}};if(window.__persist150){$('tp_go').hidden=true;['tp_r','tp_t','tp_p'].forEach(function(i){$(i).disabled=true;});}$('tp_cp').onclick=function(){var t='Zenith One 1.4.124 · testes Fase 0\n'+out.join('\n');try{navigator.clipboard.writeText(t);}catch(e){prompt('Copia:',t);}};
+function showCred(okAll,why){var c=$('tp_cred');if(window.__persist150){c.innerHTML='<p><small>Teste no AppMint em curso: os campos de credenciais ficam indisponíveis até «Terminar e apagar tudo».</small></p>';return;}
+ if(!okAll){c.innerHTML='<div class="r no"><b>✗</b><span>Proteções incompletas: os campos de credenciais NÃO são apresentados<br><small>'+String(why||'').replace(/</g,'&lt;')+'</small></span></div>';return;}
+ c.innerHTML='<label>Repositório de testes (utilizador/nome)</label><input id="tp_r" autocomplete="off" placeholder="aodieus/zenith-teste"><label>Token desse repositório</label><input id="tp_t" type="password" autocomplete="new-password" placeholder="github_pat_…"><label>Palavra-passe de teste (inventa uma)</label><input id="tp_p" type="password" autocomplete="new-password"><button id="tp_go">Correr testes</button>';
+ $('tp_go').onclick=async function(){$('tp_go').disabled=true;try{await run();}finally{$('tp_t').value='';$('tp_p').value='';window.__SECRETS150=[];$('tp_go').disabled=!!window.__locked150;$('tp_cp').hidden=false;}};}
+window.__showCred150=showCred;$('tp_cp').onclick=function(){var t='Zenith One 1.4.124 · testes Fase 0\n'+out.join('\n');try{navigator.clipboard.writeText(t);}catch(e){prompt('Copia:',t);}};
 })();
 </script>
 </body>
