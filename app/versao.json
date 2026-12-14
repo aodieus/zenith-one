@@ -1,21 +1,28 @@
 {
- "versao": "1.4.113",
+ "versao": "1.4.114",
  "ficheiro": "index.html",
- "sha256": "c6c65817af7f60cdb3a9c0a737eef7b03ba1fa4efedbbac54b6cc40e9936f392",
- "novidades": "Projetos em grelha e revisões anteriores em linhas limpas.",
+ "sha256": "a43cfbe1c402c637d632ec7e726c17386ccd1a18560ec80b25c96fc2171764b4",
+ "novidades": "Atualizações procuradas ao abrir a app.",
  "itens": [
   {
-   "ic": "💼",
-   "t": "Projetos",
-   "d": "Próximo passo, Investimento, Prazo e Por mês numa grelha; «›» ao lado do nome abre os detalhes."
-  },
-  {
-   "ic": "🗂️",
-   "t": "Revisões anteriores",
-   "d": "Linhas limpas sem caixas dentro de caixas; ✕ discreto."
+   "ic": "🔄",
+   "t": "Atualizações mais rápidas",
+   "d": "A app procura versão nova sempre que abre e quando voltas a ela passados 15 min (antes só de 6 em 6 horas)."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.114",
+   "data": "2026-12-14",
+   "t": "Atualizações procuradas ao abrir a app.",
+   "itens": [
+    {
+     "ic": "🔄",
+     "t": "Atualizações mais rápidas",
+     "d": "A app procura versão nova sempre que abre e quando voltas a ela passados 15 min (antes só de 6 em 6 horas)."
+    }
+   ]
+  },
   {
    "v": "1.4.113",
    "data": "2026-12-14",
