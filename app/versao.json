@@ -1,26 +1,28 @@
 {
- "versao": "1.4.116",
+ "versao": "1.4.117",
  "ficheiro": "index.html",
- "sha256": "a9bb25191ea18605db76a026c7dfdd62029eeb4a4026a4c43c2c3da1367a4a5c",
- "novidades": "Perfil: pontos explicados, lista limpa e atalhos de resumo.",
+ "sha256": "e5b0f835ef6ad91882f3a0a422e57288e51b20994673591a89a602b9289d012f",
+ "novidades": "Versões novas chegam logo após serem publicadas.",
  "itens": [
   {
-   "ic": "⭐",
-   "t": "Pontos explicados",
-   "d": "Cada linha diz em palavras de onde vêm os pontos (ex.: 44 hábitos × 10 pontos) e o valor à direita."
-  },
-  {
-   "ic": "👤",
-   "t": "Perfil sem caixas a mais",
-   "d": "Lista sem caixa dentro de caixa; «1/12» na mesma linha de Conquistas."
-  },
-  {
-   "ic": "📊",
-   "t": "O teu 2026 / Mês passado",
-   "d": "Dois atalhos iguais, lado a lado, com ›."
+   "ic": "⚡",
+   "t": "Atualização imediata",
+   "d": "A app pergunta diretamente ao GitHub pela versão nova, sem a espera de até 5 minutos do servidor de ficheiros."
   }
  ],
  "historico": [
+  {
+   "v": "1.4.117",
+   "data": "2026-12-14",
+   "t": "Versões novas chegam logo após serem publicadas.",
+   "itens": [
+    {
+     "ic": "⚡",
+     "t": "Atualização imediata",
+     "d": "A app pergunta diretamente ao GitHub pela versão nova, sem a espera de até 5 minutos do servidor de ficheiros."
+    }
+   ]
+  },
   {
    "v": "1.4.116",
    "data": "2026-12-14",
