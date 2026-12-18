@@ -1,66 +1,66 @@
 {
  "v": 1,
- "at": "2026-12-18T07:22:36.970Z",
+ "at": "2026-12-18T17:20:42.759Z",
  "fontes": {
   "combustiveis": {
    "ok": true,
-   "ms": 1426
+   "ms": 1368
   },
   "previsao": {
    "ok": true,
-   "ms": 873
+   "ms": 451
   },
   "mercados": {
    "ok": true,
-   "ms": 267
+   "ms": 398
   },
   "cambios": {
    "ok": true,
-   "ms": 243
+   "ms": 200
   },
   "euribor": {
    "ok": true,
-   "ms": 6668
+   "ms": 7686
   },
   "inflacao": {
    "ok": true,
-   "ms": 1203
+   "ms": 677
   },
   "dormidas": {
    "ok": true,
-   "ms": 207
+   "ms": 150
   },
   "rss:portugal": {
    "ok": true,
-   "ms": 418
+   "ms": 153
   },
   "rss:economia": {
    "ok": true,
-   "ms": 489
+   "ms": 384
   },
   "rss:mundo": {
    "ok": true,
-   "ms": 168
+   "ms": 9
   },
   "rss:hotelaria": {
    "ok": true,
-   "ms": 608
+   "ms": 564
   },
   "emprego": {
    "ok": true,
-   "ms": 5968
+   "ms": 3586
   },
   "ipma": {
    "ok": true,
-   "ms": 891
+   "ms": 636
   },
   "renda": {
    "ok": true,
-   "ms": 1641
+   "ms": 760
   },
   "eventos": {
    "ok": true,
-   "ms": 10604
+   "ms": 13792
   }
  },
  "combustiveis": {
@@ -95,7 +95,7 @@
      "at": "2026-12-14 09:55"
     }
    ],
-   "semana": -0.062
+   "semana": -0.064
   },
   "gasolina": {
    "media": 1.88,
@@ -125,83 +125,83 @@
      "at": "2026-12-15 12:30"
     }
    ],
-   "semana": -0.012
+   "semana": -0.01
   }
  },
  "mercados": [
   {
    "s": "PSI20.LS",
    "n": "PSI",
-   "v": 9396.61,
-   "d": 0.6,
+   "v": 9437.37,
+   "d": 0.43,
    "moeda": "EUR",
-   "at": "2026-12-17T17:05:02.000Z"
+   "at": "2026-12-18T17:05:02.000Z"
   },
   {
    "s": "^GSPC",
    "n": "S&P 500",
-   "v": 7196.6,
-   "d": 3.19,
+   "v": 7311.41,
+   "d": 1.6,
    "moeda": "USD",
-   "at": "2026-12-17T22:04:54.000Z"
+   "at": "2026-12-18T17:20:43.000Z"
   },
   {
    "s": "^STOXX50E",
    "n": "Euro Stoxx 50",
-   "v": 6051.28,
-   "d": 1.72,
-   "moeda": "EUR",
-   "at": "2026-12-17T17:00:00.000Z"
+   "v": 6120.59,
+   "d": 1.15,
+   "moeda": null,
+   "at": "2026-12-18T17:00:00.000Z"
   },
   {
    "s": "BZ=F",
    "n": "Brent",
-   "v": 87.47,
-   "d": -2.44,
+   "v": 87.9,
+   "d": -1.96,
    "moeda": "USD",
-   "at": "2026-12-18T07:11:51.000Z"
+   "at": "2026-12-18T17:10:27.000Z"
   },
   {
    "s": "GC=F",
    "n": "Ouro",
-   "v": 3690.6,
-   "d": -1.18,
+   "v": 3666.7,
+   "d": -1.82,
    "moeda": "USD",
-   "at": "2026-12-18T07:12:32.000Z"
+   "at": "2026-12-18T17:10:43.000Z"
   },
   {
    "s": "BTC-EUR",
    "n": "Bitcoin",
-   "v": 41759.71,
-   "d": 0.08,
+   "v": 42437.79,
+   "d": 1.71,
    "moeda": "EUR",
-   "at": "2026-12-18T07:22:17.000Z"
+   "at": "2026-12-18T17:20:41.000Z"
   }
  ],
  "cambios": [
   {
    "c": "BRL",
-   "v": 6.1274,
-   "d": -0.5,
-   "at": "2026-12-17"
+   "v": 6.0752,
+   "d": -0.85,
+   "at": "2026-12-18"
   },
   {
    "c": "CHF",
-   "v": 0.9302,
-   "d": -0.26,
-   "at": "2026-12-17"
+   "v": 0.9293,
+   "d": -0.1,
+   "at": "2026-12-18"
   },
   {
    "c": "GBP",
-   "v": 0.83848,
-   "d": -0.04,
-   "at": "2026-12-17"
+   "v": 0.83648,
+   "d": -0.24,
+   "at": "2026-12-18"
   },
   {
    "c": "USD",
-   "v": 1.0711,
-   "d": 0.07,
-   "at": "2026-12-17"
+   "v": 1.0704,
+   "d": -0.07,
+   "at": "2026-12-18"
   }
  ],
  "euribor": [
@@ -240,34 +240,34 @@
    "url": "https://www.rtp.pt/noticias/rss/pais",
    "itens": [
     {
-     "t": "Imigrantes criticam AIMA e denunciam discriminação",
-     "url": "https://www.rtp.pt/noticias/pais/imigrantes-criticam-aima-e-denunciam-discriminacao_n1786293",
-     "txt": "Metade dos imigrantes criticam a experiência com a Agência para a Integração, Migrações e Asilo (AIMA), apontam experiências de discriminação e critica desigualdades.",
-     "at": "2026-12-18T06:59:15.000Z"
+     "t": "Atividade gripal aumenta e leva a maior procura dos serviços do SNS e do INEM",
+     "url": "https://www.rtp.pt/noticias/pais/atividade-gripal-aumenta-e-leva-a-maior-procura-dos-servicos-do-sns-e-do-inem_n1786543",
+     "txt": "O aumento da atividade gripal está a refletir-se numa maior procura do Serviço Nacional de Saúde, com mais atendimentos na Linha SNS 24, no INEM, nos centros de saúde e nas urgências hospitalares, revelam hoje dados da DGS.",
+     "at": "2026-12-18T17:14:49.000Z"
     },
     {
-     "t": "Maioria dos imigrantes satisfeitos com Portugal mas denunciam desigualdades",
-     "url": "https://www.rtp.pt/noticias/pais/maioria-dos-imigrantes-satisfeitos-com-portugal-mas-denunciam-desigualdades_n1786292",
-     "txt": "A maioria dos imigrantes em Portugal faz um balanço positivo da vinda para Portugal e quer ficar no país, mas aponta experiências desiguais no seu processo de integração.",
-     "at": "2026-12-18T06:58:00.000Z"
+     "t": "Governo e guardas prisionais chegam a acordo que põe fim à greve",
+     "url": "https://www.rtp.pt/noticias/pais/governo-e-guardas-prisionais-chegam-a-acordo-que-poe-fim-a-greve_n1786523",
+     "txt": "O Ministério da Justiça e o Sindicato Nacional do Corpo da Guarda Prisional (SNCGP) chegaram a acordo, permitindo desconvocar a greve em curso a partir de dia 21 e repor \"a normalidade dos serviços e das atividades\" nas prisões.",
+     "at": "2026-12-18T16:49:45.000Z"
     },
     {
-     "t": "Estudo retrata imigrantes. Trabalham muito, ganham pouco e maioria não depende de subsídios",
-     "url": "https://www.rtp.pt/noticias/pais/estudo-retrata-imigrantes-trabalham-muito-ganham-pouco-e-maioria-nao-depende-de-subsidios_v1786323",
-     "txt": "Um novo estudo vem contrariar mitos associados à imigração em Portugal.",
-     "at": "2026-12-18T06:56:47.000Z"
+     "t": "PJ detém cinco pessoas e apreende lancha rápida e cinco toneladas de haxixe",
+     "url": "https://www.rtp.pt/noticias/pais/pj-detem-cinco-pessoas-e-apreende-lancha-rapida-e-cinco-toneladas-de-haxixe_n1786512",
+     "txt": "A Polícia Judiciária (PJ) deteve cinco cidadãos espanhóis e apreendeu cinco toneladas de haxixe e uma lancha rápida numa operação conjunta com a Autoridade Marítima Nacional que envolveu meios da Marinha e da Força Aérea.",
+     "at": "2026-12-18T16:44:07.000Z"
     },
     {
-     "t": "Barómetro da Imigração mostra experiências muito diversas de integração",
-     "url": "https://www.rtp.pt/noticias/pais/barometro-da-imigracao-mostra-experiencias-muito-diversas-de-integracao_n1786294",
-     "txt": "Um dos autores do Barómetro da Imigração, hoje divulgado, destaca que os imigrantes em Portugal têm experiências muito diversas, coexistindo sentimentos muito positivos, queixas de discriminação e sobre a Agência para a Integração, Migrações e Asilo (AIMA).",
-     "at": "2026-12-18T06:42:59.000Z"
+     "t": "Proteção Civil alerta população para chuva persistente e vento forte sobretudo no Norte e Centro",
+     "url": "https://www.rtp.pt/noticias/pais/protecao-civil-alerta-populacao-para-chuva-persistente-e-vento-forte-sobretudo-no-norte-e-centro_n1786519",
+     "txt": "A Autoridade Nacional de Emergência e Proteção Civil (ANEPC) alertou hoje para o perigo de ondulação forte e galgamentos costeiros, chuva e vento intensos, que podem provocar inundações em áreas urbanas, sobretudo nas regiões Norte e Centro do país.",
+     "at": "2026-12-18T16:12:44.000Z"
     },
     {
-     "t": "Operações de Natal e Ano Novo arrancam hoje com reforço da prevenção, fiscalização e socorro",
-     "url": "https://www.rtp.pt/noticias/pais/operacoes-de-natal-e-ano-novo-arrancam-hoje-com-reforco-da-prevencao-fiscalizacao-e-socorro_n1786309",
-     "txt": "A campanha de segurança rodoviária de Natal e Ano Novo arranca hoje em todo o país com ações de sensibilização sobre velocidade e álcool ao volante e reforço da fiscalização e socorro nas principais estradas.",
-     "at": "2026-12-18T06:40:18.000Z"
+     "t": "Elevador da Glória. Carris constituída arguida pelo Ministério Público",
+     "url": "https://www.rtp.pt/noticias/pais/elevador-da-gloria-carris-constituida-arguida-pelo-ministerio-publico_n1786509",
+     "txt": "O Ministério Público constituiu a Carris como arguida no caso do acidente com o Elevador da Glória. O desastre, ocorrido em setembro de 2025, causou a morte de 16 pessoas.",
+     "at": "2026-12-18T15:14:59.000Z"
     }
    ]
   },
@@ -276,34 +276,34 @@
    "url": "https://eco.sapo.pt/feed/",
    "itens": [
     {
-     "t": "Circulação de comboios deverá ser muito afetada pela greve",
-     "url": "https://eco.sapo.pt/2026/12/18/circulacao-de-comboios-devera-ser-hoje-muito-afetada-pela-greve-dos-maquinistas/",
-     "txt": "O primeiro dia da paralisação, que ocorreu na quinta-feira, já obrigou ao cancelamento de uma parte da circulação de comboios de longo curso (Alfa e Intercidades) e regionais, mas esta sexta-feira a g",
-     "at": "2026-12-18T07:10:20.000Z"
+     "t": "Imigração abrandou mais de 30%, mas população aumentou",
+     "url": "https://eco.sapo.pt/2026/12/18/imigracao-abrandou-mais-de-30-o-ano-passado-mas-populacao-aumentou/",
+     "txt": "No ano passado, a imigração terá regressado a níveis próximos de 2021 e a emigração abrandou, após quatro anos de crescimento. A população estrangeira a residir em Portugal mais do que duplicou.",
+     "at": "2026-12-18T17:17:16.000Z"
     },
     {
-     "t": "O dia em direto nos mercados e na economia – 18 de dezembro",
-     "url": "https://eco.sapo.pt/2026/12/18/o-dia-em-direto-nos-mercados-e-na-economia-18-de-dezembro-4/",
-     "txt": "Ao longo desta sexta-feira, 18 de dezembro, o ECO traz-lhe as principais notícias com impacto nos mercados e nas economias. Acompanhe aqui em direto.",
-     "at": "2026-12-18T07:03:54.000Z"
+     "t": "Memória curta",
+     "url": "https://eco.sapo.pt/opiniao/memoria-curta/",
+     "txt": "Lisboa assume as suas responsabilidades. Neste processo, aguardamos as orientações do Ministério do Ambiente. Fazer obra em Lisboa pressupõe contar com Lisboa. Desde logo, na escolha da solução.",
+     "at": "2026-12-18T17:11:10.000Z"
     },
     {
-     "t": "“A maior parte dos influencers não faz ideia que tem regras”",
-     "url": "https://eco.sapo.pt/2026/12/18/a-maior-parte-dos-influencers-nao-faz-a-minima-ideia-que-tem-regras/",
-     "txt": "A ARP vai lançar em breve cursos online para influenciadores para combater o desconhecimento das regras. No debate da APECOM, os criadores avisaram que a etiqueta “pub” afasta o público.",
-     "at": "2026-12-18T07:00:55.000Z"
+     "t": "Recrutamento num mercado perto do pleno emprego",
+     "url": "https://eco.sapo.pt/opiniao/qual-o-papel-do-recrutamento-num-mercado-perto-do-pleno-emprego/",
+     "txt": "Num mercado perto do pleno emprego, encontrar candidatos disponíveis torna-se mais difícil. Para as empresas de recrutamento, o desafio é ajudar as organizações a identificar e mobilizar talento.",
+     "at": "2026-12-18T17:05:07.000Z"
     },
     {
-     "t": "Investigações internas ganham terreno. PLMJ aposta na área",
-     "url": "https://eco.sapo.pt/2026/12/18/investigacoes-internas-ganham-terreno-nas-empresas-plmj-aposta-na-area/",
-     "txt": "Raquel Cardoso Nunes, de Resolução de Litígios, Marta Salgado Areias, de TMT e Pedro Rosa, de Laboral, explicam que as empresas estão a passar de uma lógica de reação para uma abordagem preventiva.",
-     "at": "2026-12-18T06:50:20.000Z"
+     "t": "Lisboa aprova requalificação do Palacete Iglésias em hotel",
+     "url": "https://eco.sapo.pt/2026/12/18/camara-de-lisboa-da-aval-a-requalificacao-do-palacete-iglesias-no-chiado-para-se-criar-hotel/",
+     "txt": "Proposta foi viabilizada com votos a favor de PSD/CDS-PP/IL e do vereador do Chega, e os votos contra de PS, Livre, BE e PCP.",
+     "at": "2026-12-18T17:02:28.000Z"
     },
     {
-     "t": "Grupo de Lousada ‘estrutura’ megacontrato em fábrica chinesa",
-     "url": "https://eco.sapo.pt/2026/12/18/grupo-de-lousada-estrutura-contrato-de-oito-milhoes-com-fabrica-chinesa-em-espanha/",
-     "txt": "Liderado por Nuno Oliveira, Grupo Soma instala as estruturas metálicas para a construção da fábrica da Hunan Yuneng em Espanha, que irá produzir componentes para baterias de veículos elétricos.",
-     "at": "2026-12-18T06:49:55.000Z"
+     "t": "Carris só tinha um técnico com know-how para os elevadores",
+     "url": "https://eco.sapo.pt/2026/12/18/carris-constituida-arguida-devido-a-acidente-no-elevador-da-gloria-em-2019-so-tinha-uma-pessoa-com-know-how-de-elevadores/",
+     "txt": "A Carris, empresa de transportes da Câmara de Lisboa, foi constituída arguida no caso do acidente no Elevador da Glória, que vitimou 16 pessoas. Em 2019 alertava-se para um único técnico com know-how.",
+     "at": "2026-12-18T16:51:16.000Z"
     }
    ]
   },
@@ -312,34 +312,34 @@
    "url": "https://www.rtp.pt/noticias/rss/mundo",
    "itens": [
     {
-     "t": "Operadores postais em Moçambique obrigados a reforçar segurança a partir de fevereiro",
-     "url": "https://www.rtp.pt/noticias/mundo/operadores-postais-em-mocambique-obrigados-a-reforcar-seguranca-a-partir-de-fevereiro_n1786315",
-     "txt": "Os operadores postais em Moçambique vão ser obrigados, a partir de fevereiro, a rastrear encomendas em todas as fases, reforçar a segurança física e digital das operações e comunicar incidentes às autoridades, segundo novo Regulamento de Segurança Postal.",
-     "at": "2026-12-18T07:09:38.000Z"
+     "t": "Luigi Mangione conhece hoje a sentença no caso do homicídio de um executivo de seguros",
+     "url": "https://www.rtp.pt/noticias/mundo/luigi-mangione-conhece-hoje-a-sentenca-no-caso-do-homicidio-de-um-executivo-de-seguros_n1786524",
+     "txt": "Os procuradores pedem prisão perpétua, enquanto a defesa solicita, no máximo, 25 anos de prisão.",
+     "at": "2026-12-18T16:34:24.000Z"
     },
     {
-     "t": "Hong Kong tratou críticas após incêndio mortal como \"ameaças à segurança\"",
-     "url": "https://www.rtp.pt/noticias/mundo/hong-kong-tratou-criticas-apos-incendio-mortal-como-ameacas-a-seguranca_n1786313",
-     "txt": "O parlamento dos Estados Unidos (EUA) acusou Hong Kong de reprimir as críticas públicas devido ao pior incêndio residencial no mundo desde 1980, que foram tratadas como \"potenciais ameaças à segurança\".",
-     "at": "2026-12-18T07:07:21.000Z"
+     "t": "Adiamento da discussão do Orçamento preocupa eurodeputados",
+     "url": "https://www.rtp.pt/noticias/mundo/adiamento-da-discussao-do-orcamento-preocupa-eurodeputados_v1786486",
+     "txt": "O próximo quadro financeiro da UE para o período de 2028 a 3034 deveria ter sido discutido esta semana em Bruxelas, mas o presidente do Conselho Europeu, António Costa, adiou a discussão a pedido de Pedro Sánchez, que perdeu as eleições em Espanha.",
+     "at": "2026-12-18T13:57:47.000Z"
     },
     {
-     "t": "Buscas prosseguem em mina de carvão na Índia após explosão que matou 36 pessoas",
-     "url": "https://www.rtp.pt/noticias/mundo/buscas-prosseguem-em-mina-de-carvao-na-india-apos-explosao-que-matou-36-pessoas_n1786312",
-     "txt": "As operações de salvamento numa mina de carvão na Índia entraram hoje no sexto dia, após uma explosão de gás que provocou pelo menos 36 mortos, com mais de duas dezenas de trabalhadores presumivelmente presos no subsolo.",
-     "at": "2026-12-18T07:02:14.000Z"
+     "t": "Guerra na Ucrânia intensifica-se antes da trégua de Natal",
+     "url": "https://www.rtp.pt/noticias/guerra-na-ucrania/guerra-na-ucrania-intensifica-se-antes-da-tregua-de-natal_v1786483",
+     "txt": "Há novos ataques de parte a parte. Kiev voltou a atingir a Ponte da Crimeia e a região de Lugansk e Moscovo lançou uma nova vaga de ataques contra sete regiões ucranianas.",
+     "at": "2026-12-18T13:53:49.000Z"
     },
     {
-     "t": "Parlamento dos EUA acusa China de reforçar repressão de críticos no estrangeiro",
-     "url": "https://www.rtp.pt/noticias/mundo/parlamento-dos-eua-acusa-china-de-reforcar-repressao-de-criticos-no-estrangeiro_n1786310",
-     "txt": "O parlamento dos Estados Unidos (EUA) acusou a China de reforçar a repressão dos dissidentes políticos e dos críticos entre as comunidades no estrangeiro, assim como de concorrência desleal devido ao recurso ao trabalho forçado.",
-     "at": "2026-12-18T06:56:37.000Z"
+     "t": "Manifestações em França. Mobilizados 70 mil operacionais das forças de segurança",
+     "url": "https://www.rtp.pt/noticias/mundo/manifestacoes-em-franca-mobilizados-70-mil-operacionais-das-forcas-de-seguranca_n1786473",
+     "txt": "Em França, 70 mil agentes vão ser mobilizados, em todo o país, para as novas manifestações populares por melhores condições de vida. O objetivo é evitar a repetição dos distúrbios e das pilhagens registados em outubro.",
+     "at": "2026-12-18T13:40:45.000Z"
     },
     {
-     "t": "Irão anuncia que quatro petroleiros atingiram minas no estreito de Ormuz",
-     "url": "https://www.rtp.pt/noticias/mundo/irao-anuncia-que-quatro-petroleiros-atingiram-minas-no-estreito-de-ormuz_n1786303",
-     "txt": "A Guardas Revolucionária iraniana anunciou hoje que quatro petroleiros atingiram minas na quinta-feira no estreito de Ormuz, cujo controlo é reivindicado por Teerão, informou a agência oficial iraniana Irna.",
-     "at": "2026-12-18T06:23:22.000Z"
+     "t": "DESI 1917. Identificada estrela que remonta à infância do Universo e ainda guarda um segredo",
+     "url": "https://www.rtp.pt/noticias/mundo/desi-1917-identificada-estrela-que-remonta-a-infancia-do-universo-e-ainda-guarda-um-segredo_n1785877",
+     "txt": "Brilha há mais de 13 mil milhões de anos, quase não contém ferro e apresenta uma composição química que os cientistas ainda não conseguem explicar. Uma estrela descoberta por astrónomos internacionais que pode ajudar a desvendar como nasceram as primeiras estrelas do Universo.",
+     "at": "2026-12-18T11:00:22.000Z"
     }
    ]
   },
@@ -348,42 +348,42 @@
    "url": "https://www.ambitur.pt/feed/",
    "itens": [
     {
-     "t": "Outras visões sobre o turismo:  \"O turismo enquanto promotor do diálogo intercultural\"",
-     "url": "https://www.ambitur.pt/outras-visoes-sobre-o-turismo-o-turismo-enquanto-promotor-do-dialogo-intercultural/",
-     "txt": "Num contexto em que o turismo é frequentemente associado à pressão sobre os territórios e às consequências para as comunidades locais, António Lacerda propõe um olhar para além dos indicadores económicos. Em mais um artigo de opinião, o autor destaca o papel da atividade turística na preservação do património, na valorização das culturas locais e, sobretudo, na promoção do diálogo intercultural. Defende ainda modelos de desenvolvimento turístico que envolvam diretamente as comunidades e garantam que os benefícios permaneçam nos territórios. O conteúdo Outras visões sobre o turismo: \"O turismo enquanto promotor do diálogo intercultural\" aparece primeiro em Ambitur.",
-     "at": "2026-12-17T13:13:58.000Z"
+     "t": "Ana Jantarada: “A sustentabilidade passou a ser uma questão de risco e não de reputação”",
+     "url": "https://www.ambitur.pt/ana-jantarada-a-sustentabilidade-passou-a-ser-uma-questao-de-risco-e-nao-de-reputacao/",
+     "txt": "A sustentabilidade deixou de ser sobretudo uma questão reputacional para passar a integrar diretamente a avaliação de risco, financiamento e investimento das empresas. A mensagem foi deixada por Ana Jantarada, Head of Sustainability Office Portugal no BNP Paribas e professora convidada na Nova SBE, durante o 5.º aniversário do Programa Empresas Turismo 360º. “A sustentabilidade […] O conteúdo Ana Jantarada: “A sustentabilidade passou a ser uma questão de risco e não de reputação” aparece primeiro em Ambitur.",
+     "at": "2026-12-18T13:13:37.000Z"
     },
     {
-     "t": "ET2035 quer tornar visível a utilização das receitas das taxas turísticas pelas autarquias",
-     "url": "https://www.ambitur.pt/et2035-quer-tornar-visivel-a-utilizacao-das-receitas-das-taxas-turisticas-pelas-autarquias/",
-     "txt": "A Estratégia Turismo 2035 inclui entre as medidas de simplificação legislativa o objetivo de “tornar visível o uso da taxa turística pelas autarquias”, introduzindo a utilização destas receitas no quadro de acompanhamento da política turística para os próximos anos. A medida surge na Agenda para a Competitividade das Empresas, que integra o primeiro ciclo da […] O conteúdo ET2035 quer tornar visível a utilização das receitas das taxas turísticas pelas autarquias aparece primeiro em Ambitur.",
-     "at": "2026-12-17T13:11:34.000Z"
+     "t": "Quem é… Fábio Alexis Oliveira?",
+     "url": "https://www.ambitur.pt/quem-e-fabio-alexis-oliveira/",
+     "txt": "A Ambitur.pt continua a dar-lhe a conhecer um pouco melhor os profissionais que trabalham no setor hoteleiro nacional. Falamos desta vez com Fábio Alexis Oliveira, hotel manager no Tivoli Marina Vilamoura Algarve Resort. Atual cargo: Hotel Manager no Tivoli Marina Vilamoura Algarve Resort. Data de nascimento: 4 de novembro de 1991 Local onde nasceu: Nasci […] O conteúdo Quem é… Fábio Alexis Oliveira? aparece primeiro em Ambitur.",
+     "at": "2026-12-18T12:47:52.000Z"
     },
     {
-     "t": "Pedro Machado aponta fecho da Lei 33 para o primeiro trimestre de 2027",
-     "url": "https://www.ambitur.pt/pedro-machado-aponta-fecho-da-lei-33-para-o-primeiro-trimestre-de-2027/",
-     "txt": "A revisão da Lei n.º 33/2013, que enquadra as Entidades Regionais de Turismo, deverá ficar concluída no primeiro trimestre de 2027, segundo Pedro Machado, secretário de Estado do Turismo, Comércio e Serviços. Em declarações à Ambitur após a apresentação da Estratégia Turismo 2035, o governante reconheceu que o processo ainda tem pontos por resolver, depois […] O conteúdo Pedro Machado aponta fecho da Lei 33 para o primeiro trimestre de 2027 aparece primeiro em Ambitur.",
-     "at": "2026-12-17T12:53:27.000Z"
+     "t": "Empresas Turismo 360º chega a 1.343 aderentes e já cobre mais de um terço do negócio turístico",
+     "url": "https://www.ambitur.pt/empresas-turismo-360o-chega-a-1-343-aderentes-e-ja-cobre-mais-de-um-terco-do-negocio-turistico/",
+     "txt": "O Programa Empresas Turismo 360º chegou a 1.343 empresas aderentes, mais 338 do que em dezembro de 2025, um crescimento de 33,6%, e já abrange empresas responsáveis por mais de um terço do volume de negócios do setor turístico. Os números foram apresentados por Carlos Abade, presidente do Turismo de Portugal, durante a sessão comemorativa […] O conteúdo Empresas Turismo 360º chega a 1.343 aderentes e já cobre mais de um terço do negócio turístico aparece primeiro em Ambitur.",
+     "at": "2026-12-18T12:32:08.000Z"
     },
     {
-     "t": "ET2035 prevê escolas na CPLP com dupla certificação e Academia Internacional focada na gestão",
-     "url": "https://www.ambitur.pt/et2035-preve-escolas-na-cplp-com-dupla-certificacao-e-academia-internacional-focada-na-gestao/",
-     "txt": "A Estratégia Turismo 2035 prevê aprofundar a cooperação com os países da CPLP através de escolas de hotelaria e turismo em cogestão e com dupla certificação, ao mesmo tempo que avança com uma Academia Internacional de Turismo orientada para a gestão. As medidas integram duas agendas dedicadas ao talento e à formação e procuram responder […] O conteúdo ET2035 prevê escolas na CPLP com dupla certificação e Academia Internacional focada na gestão aparece primeiro em Ambitur.",
-     "at": "2026-12-17T12:45:53.000Z"
+     "t": "Turismo 2035 quer duplicar peso do gasto estrangeiro no interior e colocar todo o território sob avaliação de capacidade de carga",
+     "url": "https://www.ambitur.pt/turismo-2035-quer-duplicar-peso-do-gasto-estrangeiro-no-interior-e-colocar-todo-o-territorio-sob-avaliacao-de-capacidade-de-carga/",
+     "txt": "A Estratégia Turismo 2035 estabelece como meta duplicar praticamente o peso do interior nos pagamentos realizados com cartões estrangeiros, dos atuais 9,1% para 18%, e pretende que 100% do território nacional esteja abrangido por modelos de avaliação da capacidade de carga dos destinos. A dispersão territorial da procura é um dos eixos centrais da nova […] O conteúdo Turismo 2035 quer duplicar peso do gasto estrangeiro no interior e colocar todo o território sob avaliação de capacidade de carga aparece primeiro em Ambitur.",
+     "at": "2026-12-18T11:52:17.000Z"
     },
     {
-     "t": "ET2035 quer TravelBI com dados públicos e privados, informação preditiva e acompanhamento em tempo real",
-     "url": "https://www.ambitur.pt/et2035-quer-travelbi-com-dados-publicos-e-privados-informacao-preditiva-e-acompanhamento-em-tempo-real/",
-     "txt": "O Turismo de Portugal quer reforçar o TravelBI com novas fontes de informação, conteúdos personalizados, painéis de utilização autónoma e informação preditiva, integrando-o numa infraestrutura de dados mais ampla para apoiar decisões das empresas, destinos e políticas públicas. A medida faz parte da Estratégia Turismo 2035 e cruza duas das suas iniciativas: Transição Digital e […] O conteúdo ET2035 quer TravelBI com dados públicos e privados, informação preditiva e acompanhamento em tempo real aparece primeiro em Ambitur.",
-     "at": "2026-12-17T12:33:49.000Z"
+     "t": "WAMO lança linha profissional para SPAs e reforça oferta dirigida aos grupos hoteleiros",
+     "url": "https://www.ambitur.pt/wamo-lanca-linha-profissional-para-spas-e-reforca-oferta-dirigida-aos-grupos-hoteleiros/",
+     "txt": "A marca portuguesa de cosmética apresenta uma solução que combina produtos, protocolos de tratamento e formação das equipas, complementada por uma oferta de amenities, perfumação e produtos personalizados para hotelaria. A WAMO, marca portuguesa de cosmética desenvolvida a partir do conhecimento industrial da Manulena, lançou uma linha profissional para SPAs, dirigida aos grupos hoteleiros. A […] O conteúdo WAMO lança linha profissional para SPAs e reforça oferta dirigida aos grupos hoteleiros aparece primeiro em Ambitur.",
+     "at": "2026-12-18T11:23:04.000Z"
     }
    ]
   }
  },
  "previsao": {
   "gasoleo": {
-   "var": -0.08,
-   "txt": "Para a semana de 14 a 20 dezembro , a previsão aponta para descida no gasóleo simples de −0,08 €/L , confirmação habitual à segunda-feira."
+   "var": -0.02,
+   "txt": "Para a semana de 21 a 27 dezembro , a previsão aponta para descida no gasóleo simples de −0,02 €/L , confirmação habitual à segunda-feira."
   },
   "gasolina": {
    "var": -0.015,
@@ -395,588 +395,420 @@
   "total": 1000,
   "itens": [
    {
-    "t": "Técnico de Manutenção | Palmela",
-    "url": "https://www.net-empregos.com/16379616/tecnico-de-manutencao-palmela/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Grupo EGOR&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Conservação / Manutenção / Técnica&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;h2&gt;&lt;strong&gt;Sobre a empresa&lt;/strong&gt;&lt;/h2&gt;&lt;p&gt;A The Bridge, by EGOR encontra-se a recrutar Técnico de Manutenção para inte",
+    "t": "Assistente Administrativo(a) e Financeiro (m/f)  Lisboa (Beato)",
+    "url": "https://www.net-empregos.com/16383028/assistente-administrativo-a-e-financeiro-m-f-lisboa-beato/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;ChaseUp&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Gestão de Empresas / Economia&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;O nosso cliente é um grupo empresarial português ligado ao setor da saúde e inovação tecnológica, que pretende reforçar a sua equipa com a integração de um(a)",
     "cat": "",
-    "loc": "Palmela",
-    "at": "2026-12-17T18:47:48.000Z"
+    "loc": "Setubal",
+    "at": "2026-12-18T17:06:03.000Z"
    },
    {
-    "t": "Serralheiro Mecânico | Palmela",
-    "url": "https://www.net-empregos.com/16379613/serralheiro-mecanico-palmela/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Grupo EGOR&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; ( Todas as Zonas )&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;h2&gt;&lt;strong&gt;Sobre a empresa&lt;/strong&gt;&lt;/h2&gt;&lt;p&gt;A The Bridge, by EGOR encontra-se a recrutar um Serralheiro Mecânico, para empr",
+    "t": "Assistente Administrativo(a) e Financeiro (m/f)  Lisboa (Beato)",
+    "url": "https://www.net-empregos.com/16383026/assistente-administrativo-a-e-financeiro-m-f-lisboa-beato/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;ChaseUp&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Contabilidade / Finanças&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;O nosso cliente é um grupo empresarial português ligado ao setor da saúde e inovação tecnológica, que pretende reforçar a sua equipa com a integração de um(a) Assi",
     "cat": "",
-    "loc": "Palmela",
-    "at": "2026-12-17T18:46:07.000Z"
+    "loc": "Setubal",
+    "at": "2026-12-18T17:06:03.000Z"
    },
    {
-    "t": "Montador de Componentes e Estruturas | Palmela",
-    "url": "https://www.net-empregos.com/16379611/montador-de-componentes-e-estruturas-palmela/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Grupo EGOR&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Conservação / Manutenção / Técnica&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;h2&gt;&lt;strong&gt;Sobre a empresa&lt;/strong&gt;&lt;/h2&gt;&lt;p&gt;A The Bridge, by EGOR encontra-se a recrutar Montador de Componentes e Estru",
+    "t": "Assistente Administrativo(a) e Financeiro (m/f)  Lisboa (Beato)",
+    "url": "https://www.net-empregos.com/16383022/assistente-administrativo-a-e-financeiro-m-f-lisboa-beato/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;ChaseUp&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Gestão de Empresas / Economia&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;O nosso cliente é um grupo empresarial português ligado ao setor da saúde e inovação tecnológica, que pretende reforçar a sua equipa com a integração de um(a)",
     "cat": "",
-    "loc": "Palmela",
-    "at": "2026-12-17T18:46:07.000Z"
+    "loc": "Setubal",
+    "at": "2026-12-18T17:06:03.000Z"
    },
    {
-    "t": "Técnico de Manutenção | Palmela",
-    "url": "https://www.net-empregos.com/16379610/tecnico-de-manutencao-palmela/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Grupo EGOR&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Conservação / Manutenção / Técnica&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;h2&gt;&lt;strong&gt;Sobre a empresa&lt;/strong&gt;&lt;/h2&gt;&lt;p&gt;A The Bridge, by EGOR encontra-se a recrutar Técnico de Manutenção para inte",
+    "t": "Industry Human Resources Consultant - Sines",
+    "url": "https://www.net-empregos.com/16383018/industry-human-resources-consultant-sines/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Michael Page&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Lisboa&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;Apoiar a empresa com a gestão de processos de recrutamento, em contexto de trabalho temporário maioritariamente, no âmbito de perfis industriais.&lt;/p&gt",
     "cat": "",
-    "loc": "Palmela",
-    "at": "2026-12-17T18:46:07.000Z"
+    "loc": "Sines",
+    "at": "2026-12-18T17:18:47.000Z"
    },
    {
-    "t": "Manobrador de Máquinas - Melides (M/F/X)",
-    "url": "https://www.net-empregos.com/16379583/manobrador-de-maquinas-melides-m-f-x/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;EVOLVE&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Construção Civil&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;- Utilização de Mini Giratória em contexto de obra.\n\nPerfil:\n- Habilitações mínimas ao nível do 9 ano (preferencialmente 12 ano);\n- Certificado de Formação de 50 horas de M",
+    "t": "Logistics Coordinator - Sines",
+    "url": "https://www.net-empregos.com/16382994/logistics-coordinator-sines/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Michael Page&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt;Outros Locais - Estrangeiro&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;Gestão eficiente das operações aduaneiras, de acordo com a legislação em vigor.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Sobre o nosso clien",
+    "cat": "",
+    "loc": "Sines",
+    "at": "2026-12-18T17:18:47.000Z"
+   },
+   {
+    "t": "ESTAMOS A RECRUTAR - Team Leader (M/F)",
+    "url": "https://www.net-empregos.com/16382967/estamos-a-recrutar-team-leader-m-f/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Grupo CENTURY21 - Pirâmide das Kasas&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Comercial / Vendas&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Tens perfil de liderança, experiência comercial e ambição para fazer crescer equipas? Queremos conhecer-te!\n\nO Grupo CENTURY 21 Pirâmide das",
+    "cat": "",
+    "loc": "Setubal",
+    "at": "2026-12-18T17:02:08.000Z"
+   },
+   {
+    "t": "Subchefe de Cozinha - Melides",
+    "url": "https://www.net-empregos.com/16382966/subchefe-de-cozinha-melides/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Michael Page&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Hotelaria / Turismo&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;Assegurar e garantir a preparação e organização dos serviços de cozinha bem como a satisfação dos clientes.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Sobre o nosso ",
     "cat": "",
     "loc": "Melides",
-    "at": "2026-12-17T18:39:30.000Z"
+    "at": "2026-12-18T17:18:47.000Z"
    },
    {
-    "t": "Business Analyst",
-    "url": "https://www.net-empregos.com/16379544/business-analyst/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Adentis&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Informática ( Programação )&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Lisboa&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;Com 10 anos de exist&ecirc;ncia a n&iacute;vel nacional, contamos com mais de 200 colaboradores com o nosso ADN e posicionamo-nos no mercado com 3 ofert",
+    "t": "Estagiário(a) Curricular de Marketing e Analise de vendas  - Moita",
+    "url": "https://www.net-empregos.com/16382957/estagiario-a-curricular-de-marketing-e-analise-de-vendas-moita/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Confeitaria Perdigão Lda&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Publicidade / Marketing&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;A Confeitaria Perdigão tem disponibilidade para acolher estagiários curriculares nas áreas de Marketing e Comunicação, proporcionando uma oportunid",
+    "cat": "",
+    "loc": "Moita",
+    "at": "2026-12-18T17:01:20.000Z"
+   },
+   {
+    "t": "Terapeuta Ocupacional (m/f)",
+    "url": "https://www.net-empregos.com/16382869/terapeuta-ocupacional-m-f/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;DAR+&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Saúde / Medicina / Enfermagem&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Terapeuta Ocupacional - Prestação de Serviços\n\nProcuramos um(a) Terapeuta Ocupacional para acompanhar um casal de idosos em contexto domiciliário, em regime de p",
+    "cat": "",
+    "loc": "Setubal",
+    "at": "2026-12-18T16:33:34.000Z"
+   },
+   {
+    "t": "Business Development Manager (M/F) â? Porto",
+    "url": "https://www.net-empregos.com/16382837/business-development-manager-m-f-a-porto/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;VERTENTE HUMANA - EMPRESA DE TRABALHO TEMPORÁRIO&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Comercial / Vendas&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Porto&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;h5&gt;Funcoes:&lt;/h5&gt;&lt;p&gt;A Vertente Humana, empresa de recrutamento e seleção, trabalho temporário, formação e outsou",
     "cat": "",
     "loc": "sines",
-    "at": "2026-12-17T18:10:22.000Z"
+    "at": "2026-12-18T16:36:57.000Z"
    },
    {
-    "t": "Chefe de Equipa (m/f) - Obra",
-    "url": "https://www.net-empregos.com/16379518/chefe-de-equipa-m-f-obra/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Zagope - Construções e Engenharia S.A.&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Construção Civil&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;A Zagope - Constru&ccedil;&otilde;es e Engenharia S.A., empresa multinacional, que atua no setor de engenharia e constru&ccedil;&at",
-    "cat": "",
-    "loc": "Setubal",
-    "at": "2026-12-17T18:10:24.000Z"
-   },
-   {
-    "t": "Encarregado de Obras de Arte (m/f)",
-    "url": "https://www.net-empregos.com/16379517/encarregado-de-obras-de-arte-m-f/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Zagope - Construções e Engenharia S.A.&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Construção Civil&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;A Zagope - Constru&ccedil;&otilde;es e Engenharia S.A., empresa multinacional, que atua no setor de engenharia e constru&ccedil;&at",
-    "cat": "",
-    "loc": "Setubal",
-    "at": "2026-12-17T18:10:24.000Z"
-   },
-   {
-    "t": "Operador de Movimentação de Resíduos | Sines [314-000022-1]",
-    "url": "https://www.net-empregos.com/16379489/operador-de-movimentacao-de-residuos-sines-314-000022-1/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Adecco - Recursos Humanos&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Serviços Técnicos&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Possui flexibilidade e disponibilidade para desempenhar funções em ambiente industrial?\n\nEstamos a recrutar para a função de Operador de Movimentação de",
+    "t": "Operador de Supermercado (m/f) | Sines | 960â",
+    "url": "https://www.net-empregos.com/16382828/operador-de-supermercado-m-f-sines-960a/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;VERTENTE HUMANA - EMPRESA DE TRABALHO TEMPORÁRIO&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Lojas / Comércio / Balcão&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;h5&gt;Funcoes:&lt;/h5&gt;&lt;p&gt;A Vertente Humana, empresa de recrutamento e seleção, trabalho temporário, formação",
     "cat": "",
     "loc": "Sines",
-    "at": "2026-12-17T17:57:51.000Z"
+    "at": "2026-12-18T16:36:57.000Z"
    },
    {
-    "t": "Gerente de Loja | Sines [314-000015-1]",
-    "url": "https://www.net-empregos.com/16379488/gerente-de-loja-sines-314-000015-1/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Adecco - Recursos Humanos&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Hotelaria / Turismo&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Procura um novo desafio na área da restauração?\nTem paixão por liderar equipas?\n\nEntão esta oportunidade pode ser sua!!!\n\nTemos uma vaga disponível pa",
-    "cat": "",
-    "loc": "Sines",
-    "at": "2026-12-17T17:57:51.000Z"
-   },
-   {
-    "t": "Account Manager | Margem Sul [246-000317-1]",
-    "url": "https://www.net-empregos.com/16379475/account-manager-margem-sul-246-000317-1/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Adecco - Recursos Humanos&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Comercial / Vendas&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Queres fazer parte de uma empresa líder e crescer na área comercial? Esta oportunidade é para ti!\n\nImagina integrar uma organização de referência na di",
-    "cat": "",
-    "loc": "Setubal",
-    "at": "2026-12-17T17:57:51.000Z"
-   },
-   {
-    "t": "Team Leader Vendas | Alcochete [246-000242-1]",
-    "url": "https://www.net-empregos.com/16379468/team-leader-vendas-alcochete-246-000242-1/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Adecco - Recursos Humanos&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Comercial / Vendas&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Queres liderar equipas e fazer a diferença no terreno? Temos o desafio certo para ti!\n\nImagina fazer parte de uma empresa líder na distribuição , com f",
-    "cat": "",
-    "loc": "Alcochete",
-    "at": "2026-12-17T17:57:51.000Z"
-   },
-   {
-    "t": "Dispatch Technician- Técnico de Monitorização de Redes [Palmela]",
-    "url": "https://www.net-empregos.com/16379359/dispatch-technician-tecnico-de-monitorizacao-de-redes-palmela/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Digi Portugal, Lda.&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Telecomunicações&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Anúncio de Emprego: Dispatch Technician\n\nSomos a DIGI Portugal, uma nova empresa de telecomunicações no mercado português, que integra o Grupo DIGI, com mais d",
-    "cat": "",
-    "loc": "Palmela",
-    "at": "2026-12-17T17:16:30.000Z"
-   },
-   {
-    "t": "Coordenador de Vendas Meo - Lisboa/Almada/Setúbal",
-    "url": "https://www.net-empregos.com/16379321/coordenador-de-vendas-meo-lisboa-almada-setubal/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Viatel&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Comercial / Vendas&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Lisboa&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Estamos à procura de um Coordenador de Vendas D2D com espírito de liderança, foco em resultados e que pretenda desenvolver equipas comerciais de alta performance. Se tens ",
+    "t": "Eletricista de Manutenção Certificado (M/F) - Almada",
+    "url": "https://www.net-empregos.com/16382814/eletricista-de-manutencao-certificado-m-f-almada/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;VERTENTE HUMANA - EMPRESA DE TRABALHO TEMPORÁRIO&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Conservação / Manutenção / Técnica&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;h5&gt;Funcoes:&lt;/h5&gt;&lt;p&gt;A Vertente Humana, empresa de recrutamento e seleção, trabalho temporário,",
     "cat": "",
     "loc": "Almada",
-    "at": "2026-12-17T17:07:47.000Z"
+    "at": "2026-12-18T16:36:57.000Z"
    },
    {
-    "t": "Operador(a) de Atendimento & Cafetaria Saudável - Centro Comercial Barreiro",
-    "url": "https://www.net-empregos.com/16379319/operador-a-de-atendimento-cafetaria-saudavel-centro-comercial-barreiro/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Grupo Galileu RH&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Restauração / Bares / Pastelarias&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;O Grupo Galileu está a selecionar profissionais dinâmicos e comunicativos para integrar uma prestigiada insígnia focada em alimentação biológica ",
+    "t": "Operador de Supermercado - Copa (m/f) | Seixal | 970â",
+    "url": "https://www.net-empregos.com/16382813/operador-de-supermercado-copa-m-f-seixal-970a/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;VERTENTE HUMANA - EMPRESA DE TRABALHO TEMPORÁRIO&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Restauração / Bares / Pastelarias&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;h5&gt;Funcoes:&lt;/h5&gt;&lt;p&gt;A Vertente Humana, empresa de recrutamento e seleção, trabalho temporário, ",
     "cat": "",
-    "loc": "Barreiro",
-    "at": "2026-12-17T17:07:31.000Z"
+    "loc": "Seixal",
+    "at": "2026-12-18T16:36:57.000Z"
    },
    {
-    "t": "Operador de máquinas - Setúbal (M/F/X)",
-    "url": "https://www.net-empregos.com/16379316/operador-de-maquinas-setubal-m-f-x/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;EVOLVE&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;- Operar máquinas e equipamentos de acordo com as instruções de trabalho;\n- Preparar, regular e ajustar as máquinas antes do início da produção;\n- Abastecer as máquinas",
+    "t": "Operador de armazém (M/F) - 07h-11h - Pinhal Novo",
+    "url": "https://www.net-empregos.com/16382810/operador-de-armazem-m-f-07h-11h-pinhal-novo/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;VERTENTE HUMANA - EMPRESA DE TRABALHO TEMPORÁRIO&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;h5&gt;Funcoes:&lt;/h5&gt;&lt;p&gt;A Vertente Humana, empresa de recrutamento e seleção, trabalho temporário, formação e",
     "cat": "",
-    "loc": "Setúbal",
-    "at": "2026-12-17T17:07:24.000Z"
+    "loc": "Pinhal Novo",
+    "at": "2026-12-18T16:36:57.000Z"
    },
    {
-    "t": "Operador de Máquinas CNC (M/F/D)",
-    "url": "https://www.net-empregos.com/16379305/operador-de-maquinas-cnc-m-f-d/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Job Impulse Portugal&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;b&gt;Caracterização do cliente:&lt;/b&gt;\nA Job Impulse está a recrutar Operador de máquinas CNC para uma empresa cliente de referência na zona de Set",
+    "t": "Serralheiro / Soldador (m/f) | Sesimbra | 920â",
+    "url": "https://www.net-empregos.com/16382785/serralheiro-soldador-m-f-sesimbra-920a/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;VERTENTE HUMANA - EMPRESA DE TRABALHO TEMPORÁRIO&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Serviços Técnicos&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;h5&gt;Funcoes:&lt;/h5&gt;&lt;p&gt;A Vertente Humana, empresa de recrutamento e seleção, trabalho temporário, formação e outso",
     "cat": "",
-    "loc": "Setubal",
-    "at": "2026-12-17T17:05:57.000Z"
+    "loc": "Sesimbra",
+    "at": "2026-12-18T16:36:57.000Z"
    },
    {
-    "t": "Operador de Máquinas (M/F/D)",
-    "url": "https://www.net-empregos.com/16379304/operador-de-maquinas-m-f-d/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Job Impulse Portugal&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;b&gt;Caracterização do cliente:&lt;/b&gt;\nA Job Impulse está a recrutar Operador de máquinas  para uma empresa cliente de referência na zona de Setúba",
+    "t": "Operador de Supermercado (m/f) | Santiago do Cacém | 960? a 980?",
+    "url": "https://www.net-empregos.com/16382772/operador-de-supermercado-m-f-santiago-do-cacem-960-a-980/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;VERTENTE HUMANA - EMPRESA DE TRABALHO TEMPORÁRIO&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Lojas / Comércio / Balcão&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;h5&gt;Funcoes:&lt;/h5&gt;&lt;p&gt;A Vertente Humana, empresa de recrutamento e seleção, trabalho temporário, formação",
     "cat": "",
-    "loc": "Setubal",
-    "at": "2026-12-17T17:05:57.000Z"
+    "loc": "Santiago do Cacém",
+    "at": "2026-12-18T16:36:57.000Z"
    },
    {
-    "t": "Motorista de Pesados  (M/F/D) - Setúbal",
-    "url": "https://www.net-empregos.com/16379297/motorista-de-pesados-m-f-d-setubal/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Job Impulse Portugal&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;b&gt;Caracterização do cliente:&lt;/b&gt;\nA Job Impulse está a recrutar Motorista de Pesados C (M/F/D) para cliente situado na zona de Setúbal.\n\n&l",
-    "cat": "",
-    "loc": "Setúbal",
-    "at": "2026-12-17T17:05:57.000Z"
-   },
-   {
-    "t": "Motorista de Pesados  (M/F/D) - Setúbal",
-    "url": "https://www.net-empregos.com/16379295/motorista-de-pesados-m-f-d-setubal/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Job Impulse Portugal&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;b&gt;Caracterização do cliente:&lt;/b&gt;\nA Job Impulse está a recrutar Motorista de Pesados C   E (M/F/D) para cliente situado na zona de Setúbal.",
-    "cat": "",
-    "loc": "Setúbal",
-    "at": "2026-12-17T17:05:57.000Z"
-   },
-   {
-    "t": "Eletricista (M/F/D)",
-    "url": "https://www.net-empregos.com/16379283/eletricista-m-f-d/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Job Impulse Portugal&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Conservação / Manutenção / Técnica&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;b&gt;Caracterização do cliente:&lt;/b&gt;\nA Job Impulse está a recrutar  Eletricista (M/F/D) para cliente na zona de Lisboa.\n\n&lt;b&gt;D",
+    "t": "Operador de Supermercado (m/f) | GrÃndola | 970â",
+    "url": "https://www.net-empregos.com/16382760/operador-de-supermercado-m-f-gra-ndola-970a/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;VERTENTE HUMANA - EMPRESA DE TRABALHO TEMPORÁRIO&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;h5&gt;Funcoes:&lt;/h5&gt;&lt;p&gt;A Vertente Humana, empresa de recrutamento e seleção, trabalho temporário, formação e ou",
     "cat": "",
     "loc": "Setubal",
-    "at": "2026-12-17T17:05:57.000Z"
+    "at": "2026-12-18T16:20:50.000Z"
    },
    {
-    "t": "Assistente técnico - Reparação de Eletrodomésticos (M/F/D) Setúbal",
-    "url": "https://www.net-empregos.com/16379277/assistente-tecnico-reparacao-de-eletrodomesticos-m-f-d-setubal/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Job Impulse Portugal&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Conservação / Manutenção / Técnica&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Lisboa&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;b&gt;Caracterização do cliente:&lt;/b&gt;\nA Job Impulse está a recrutar Assistente técnico - Reparação de Eletrodomésticos (M/F/D) para c",
+    "t": "Ajudante de Serralheiro (m/f) | Sesimbra | 920â",
+    "url": "https://www.net-empregos.com/16382757/ajudante-de-serralheiro-m-f-sesimbra-920a/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;VERTENTE HUMANA - EMPRESA DE TRABALHO TEMPORÁRIO&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Conservação / Manutenção / Técnica&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;h5&gt;Funcoes:&lt;/h5&gt;&lt;p&gt;A Vertente Humana, empresa de recrutamento e seleção, trabalho temporário,",
     "cat": "",
-    "loc": "Setúbal",
-    "at": "2026-12-17T17:05:57.000Z"
+    "loc": "Sesimbra",
+    "at": "2026-12-18T16:20:50.000Z"
    },
    {
-    "t": "Assistente de Logística (M/F/D) Setúbal",
-    "url": "https://www.net-empregos.com/16379276/assistente-de-logistica-m-f-d-setubal/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Job Impulse Portugal&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;b&gt;Caracterização do cliente:&lt;/b&gt;\nA Job Impulse está a recrutar Assistente de Logística (M/F/D) para cliente na zona de Setúbal.\n\n&lt;b&gt;",
+    "t": "Operador/a Avícola - Moita dos Ferreiros",
+    "url": "https://www.net-empregos.com/16382654/operador-a-avicola-moita-dos-ferreiros/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;IMAN PORTUGAL&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Lisboa&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;IMAN, empresa Multinacional Especialista em Gestão de Recursos Humanos, encontra-se a recrutar um &lt;strong&gt;Operador Avícola &lt;/strong&gt;&lt;stron",
     "cat": "",
-    "loc": "Setúbal",
-    "at": "2026-12-17T17:05:57.000Z"
+    "loc": "Moita",
+    "at": "2026-12-18T16:20:43.000Z"
    },
    {
-    "t": "Ajudante de Eletricista (M/F/D)",
-    "url": "https://www.net-empregos.com/16379270/ajudante-de-eletricista-m-f-d/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Job Impulse Portugal&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Conservação / Manutenção / Técnica&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;b&gt;Caracterização do cliente:&lt;/b&gt;\nA Job Impulse está a recrutar  Eletricista (M/F/D) para cliente na zona de Lisboa.\n\n&lt;b&gt;D",
-    "cat": "",
-    "loc": "Setubal",
-    "at": "2026-12-17T17:05:57.000Z"
-   },
-   {
-    "t": "Fisioterapia (M/F) - Alcácer do Sal (Setúbal)",
-    "url": "https://www.net-empregos.com/16379262/fisioterapia-m-f-alcacer-do-sal-setubal/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Fisiolar - Saúde ao Domicílio&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Saúde / Medicina / Enfermagem&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;A Fisiolar, especialista na prestação de cuidados de saúde domiciliários, rege-se pela excelência e profissionalismo dos seus serviços. ",
-    "cat": "",
-    "loc": "Alcácer",
-    "at": "2026-12-17T16:56:30.000Z"
-   },
-   {
-    "t": "Comercial (m/f)",
-    "url": "https://www.net-empregos.com/16379246/comercial-m-f/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Silabas Cruzadas Lda&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Comercial / Vendas&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;A sua carreira estagnou? Procura novos desafios? Sente que o seu \ntrabalho não é valorizado? Quer continuar a aprender e desenvolver-se \nprofissionalmente? ",
+    "t": "ESTAMOS A REFORÇAR A NOSSA EQUIPA! Junta-te à CENTURY 21 Pirâmide das Kasas",
+    "url": "https://www.net-empregos.com/16382652/estamos-a-reforcar-a-nossa-equipa-junta-te-a-century-21-piramide-das-kasas/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Grupo CENTURY21 - Pirâmide das Kasas&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Comercial / Vendas&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;A CENTURY 21 Pirâmide das Kasas está em crescimento e procura novos talentos para reforçar as suas equipas comerciais nas agências da Quinta",
     "cat": "",
     "loc": "Setubal",
-    "at": "2026-12-17T16:52:20.000Z"
+    "at": "2026-12-18T16:20:06.000Z"
    },
    {
-    "t": "Auxiliar de Produção - Part-time (sábado/domingo)",
-    "url": "https://www.net-empregos.com/16379198/auxiliar-de-producao-part-time-sabado-domingo/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Job&Talent powered by Multitempo&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;Procura um novo desafio profissional na área industrial? Junta-te à equipa de uma empresa de referência e contribui ativamente para o",
+    "t": "Pedreiros",
+    "url": "https://www.net-empregos.com/16382632/pedreiros/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;André Ferreira Cardoso Construção, Unipessoal, Lda&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Construção Civil&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Empresa sólida no setor da construção civil procura Pedreiros para reforçar a sua equipa. Se tem experiência na área, sentido de",
     "cat": "",
     "loc": "Setubal",
-    "at": "2026-12-17T16:36:36.000Z"
+    "at": "2026-12-18T16:13:54.000Z"
    },
    {
-    "t": "Gestor de Negócio | Financiamentos e Seguros (M/F)",
-    "url": "https://www.net-empregos.com/16379192/gestor-de-negocio-financiamentos-e-seguros-m-f/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Adecco Recruitment&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Administração / Secretariado&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Lisboa&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt; Setúbal e Alentejo | Setor Automóvel\n\nA Adecco Permanent Recruitment encontra-se a recrutar um Gestor de Negócio, Financiamentos e Seguros para inte",
-    "cat": "",
-    "loc": "Setúbal",
-    "at": "2026-12-17T16:41:12.000Z"
-   },
-   {
-    "t": "Técnico Automação e Controlo (M/F/X)",
-    "url": "https://www.net-empregos.com/16379170/tecnico-automacao-e-controlo-m-f-x/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Job&Talent powered by Multitempo&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;A Job&amp;Talent powered by Multitempo está a recrutar &lt;strong&gt;Técnico de Automação e Controlo&lt;/strong&gt; para empresa de r",
-    "cat": "",
-    "loc": "Setubal",
-    "at": "2026-12-17T16:36:36.000Z"
-   },
-   {
-    "t": "Médico/a Dentista (Generalista) Zona Montijo",
-    "url": "https://www.net-empregos.com/16379148/medico-a-dentista-generalista-zona-montijo/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;OP Oral Project&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Saúde / Medicina / Enfermagem&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Por motivos de expansão estamos a contratar Médico Dentista (Generalista) para a zona de Montijo. \n\n\nEm caso de interesse envie currículo para ---@---",
-    "cat": "",
-    "loc": "Montijo",
-    "at": "2026-12-17T16:35:34.000Z"
-   },
-   {
-    "t": "Comercial Imobiliário",
-    "url": "https://www.net-empregos.com/16379147/comercial-imobiliario/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Rapicasa Lda.&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Comercial / Vendas&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Lisboa&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;A RE/MAX Grupo Metropole está no mercado imobiliário há mais de 25 anos, com lojas em Lisboa e Almada. Face à sua estratégia de crescimento procura profissionais co",
-    "cat": "",
-    "loc": "Almada",
-    "at": "2026-12-17T16:34:18.000Z"
-   },
-   {
-    "t": "Supervisor de Instrumentação- Sines  M/F",
-    "url": "https://www.net-empregos.com/16379145/supervisor-de-instrumentacao-sines-m-f/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;TECNOPROJECTO INTERNACIONAL&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Na \"TCPI Internacional\" projetamos e construímos o futuro, a acompanhar as transformações do mundo.\n\nQuem somos\n\nA TCPI  Tecnoprojecto Internaciona",
-    "cat": "",
-    "loc": "Sines",
-    "at": "2026-12-17T16:43:17.000Z"
-   },
-   {
-    "t": "Comercial Imobiliário",
-    "url": "https://www.net-empregos.com/16379132/comercial-imobiliario/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Rapicasa Lda.&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Imobiliário&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;A RE/MAX Almada está no mercado há 25 e está a reforçar a sua equipa.\nProcuramos pessoas com ambição, espírito empreendedor e vontade de construir uma carreira no setor i",
-    "cat": "",
-    "loc": "Setubal",
-    "at": "2026-12-17T16:26:49.000Z"
-   },
-   {
-    "t": "Operador de Máquinas (m/f/x)",
-    "url": "https://www.net-empregos.com/16379122/operador-de-maquinas-m-f-x/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Job&Talent powered by Multitempo&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;&lt;strong&gt;A Job&amp;Talent powered by Multitempo está a recrutar Operador de Máquinas (m/f/x) para empresa de referência no setor",
-    "cat": "",
-    "loc": "Setubal",
-    "at": "2026-12-17T16:26:06.000Z"
-   },
-   {
-    "t": "Técnico do Laboratório de Química (M/F)",
-    "url": "https://www.net-empregos.com/16379109/tecnico-do-laboratorio-de-quimica-m-f/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Job&Talent powered by Multitempo&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;A Job&amp;Talent powered by Multitempo está a recrutar Técnico do Laboratório de Química para empresa de referência no setor de compo",
-    "cat": "",
-    "loc": "Setubal",
-    "at": "2026-12-17T16:20:33.000Z"
-   },
-   {
-    "t": "Motorista de Ligeiros para Distribuição (M/F) - Palmela-Setúbal",
-    "url": "https://www.net-empregos.com/16379106/motorista-de-ligeiros-para-distribuicao-m-f-palmela-setubal/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;FLORIDO BRAGADESTE FERREIRA E FILHOS LDA&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Construção Civil&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;A empresa Flórido Bragadeste Ferreira e Filhos, Lda, é uma emprea com mais de 70 anos, que vende e faz entrega de produtos para construção",
-    "cat": "",
-    "loc": "Palmela",
-    "at": "2026-12-17T16:19:34.000Z"
-   },
-   {
-    "t": "Técnico de Qualidade  Relação Cliente",
-    "url": "https://www.net-empregos.com/16379081/tecnico-de-qualidade-relacao-cliente/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Job&Talent powered by Multitempo&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;A Job&amp;Talent powered by Multitempo está a recrutar Técnico de Qualidade  Relação Cliente para empresa de referência no setor de c",
-    "cat": "",
-    "loc": "Setubal",
-    "at": "2026-12-17T16:17:46.000Z"
-   },
-   {
-    "t": "Engineering Manager (M/F) - Porto Ref: 127879",
-    "url": "https://www.net-empregos.com/16378941/engineering-manager-m-f-porto-ref-127879/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;ManpowerGroup Portugal&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Serviços Técnicos&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Porto&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;A Manpower Business Professionals, líder global em soluções de gestão de talento, encontra-se a recrutar um(a) Engineering Manager para integração numa empre",
-    "cat": "",
-    "loc": "sines",
-    "at": "2026-12-17T16:02:56.000Z"
-   },
-   {
-    "t": "Brand Ambassador - Almada Fórum (12h semanais - dias rotativos)",
-    "url": "https://www.net-empregos.com/16378910/brand-ambassador-almada-forum-12h-semanais-dias-rotativos/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eventalista&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Comercial / Vendas&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Procuras um trabalho dinâmico, com contacto direto com pessoas e oportunidades de crescimento?\n\nA Eventalista - Especialistas do Mundo Real está à procura de novos t",
-    "cat": "",
-    "loc": "Almada",
-    "at": "2026-12-17T16:00:10.000Z"
-   },
-   {
-    "t": "Brand Ambassador - Almada Fórum (12h semanais - Sábado e Domingo)",
-    "url": "https://www.net-empregos.com/16378906/brand-ambassador-almada-forum-12h-semanais-sabado-e-domingo/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eventalista&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Comercial / Vendas&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Procuras um trabalho dinâmico, com contacto direto com pessoas e oportunidades de crescimento?\nA Eventalista - Especialistas do Mundo Real está à procura de novos ta",
-    "cat": "",
-    "loc": "Almada",
-    "at": "2026-12-17T16:00:10.000Z"
-   },
-   {
-    "t": "Brand Ambassador - Almada Fórum (30h semanais)",
-    "url": "https://www.net-empregos.com/16378898/brand-ambassador-almada-forum-30h-semanais/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eventalista&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Comercial / Vendas&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Procuras um trabalho dinâmico, com contacto direto com pessoas e oportunidades de crescimento?\nA Eventalista - Especialistas do Mundo Real está à procura de novos ta",
-    "cat": "",
-    "loc": "Almada",
-    "at": "2026-12-17T15:56:18.000Z"
-   },
-   {
-    "t": "Trabalhador de limpezas (M/F/D) - Barreiro",
-    "url": "https://www.net-empregos.com/16378893/trabalhador-de-limpezas-m-f-d-barreiro/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Acciona Facility Services&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Limpezas / Domésticas&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt; Estamos a recrutar! \nA ACCIONA procura reforçar na sua equipa: \n \nTrabalhador de Limpeza (M/F/D)  \n Local de trabalho: Barreiro\n\nEstamos à procur",
-    "cat": "",
-    "loc": "Barreiro",
-    "at": "2026-12-17T15:56:35.000Z"
-   },
-   {
-    "t": "MTM Expert Industrial Engineer",
-    "url": "https://www.net-empregos.com/16378892/mtm-expert-industrial-engineer/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;SAS AUTOSYSTEMTECHNIK DE PORTUGAL, UNIPESSOAL LDA&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Engenharia ( Mecanica )&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;O Motherson Group é um dos 21 maiores fornecedores de soluções de sistemas completos e de maior crescimento do mundo para ",
-    "cat": "",
-    "loc": "Setubal",
-    "at": "2026-12-17T15:52:41.000Z"
-   },
-   {
-    "t": "Analista de Business Intelligence (júnior) - Porto",
-    "url": "https://www.net-empregos.com/16378877/analista-de-business-intelligence-junior-porto/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Embrace People Solutions&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Informática ( Analise de Sistemas )&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Porto&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Estamos atualmente a recrutar um(a) Analista de Business Intelligence (júnior) para uma empresa cliente, que procura reforçar a sua equip",
-    "cat": "",
-    "loc": "sines",
-    "at": "2026-12-17T15:49:21.000Z"
-   },
-   {
-    "t": "Técnica de depilação a Laser - Almada",
-    "url": "https://www.net-empregos.com/16378831/tecnica-de-depilacao-a-laser-almada/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Laser Place&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Beleza / Moda / Bem Estar&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Lisboa&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;A clínica Laser Place encontra-se, neste momento, a recrutar Técnica/o de depilação a Laser para integrar a sua equipa, em Almada, em regime de tempo inteiro.\n",
-    "cat": "",
-    "loc": "Almada",
-    "at": "2026-12-17T15:42:24.000Z"
-   },
-   {
-    "t": "Técnica de depilação a Laser - Montijo",
-    "url": "https://www.net-empregos.com/16378827/tecnica-de-depilacao-a-laser-montijo/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Laser Place&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Beleza / Moda / Bem Estar&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;A clínica Laser Place encontra-se, neste momento, a recrutar Técnica/o de depilação a Laser para integrar a sua equipa, no Montijo, em regime de tempo inteiro",
-    "cat": "",
-    "loc": "Montijo",
-    "at": "2026-12-17T15:42:24.000Z"
-   },
-   {
-    "t": "Business Developer (M/F) - Comunicação, Marketing e Digital",
-    "url": "https://www.net-empregos.com/16378805/business-developer-m-f-comunicacao-marketing-e-digital/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Foco Criativo&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Comercial / Vendas&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Braga&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Na Foco Criativo, acreditamos que os melhores projetos começam com boas ideias, relações de confiança e uma compreensão genuína das necessidades de cada cliente. \nSo",
-    "cat": "",
-    "loc": "sines",
-    "at": "2026-12-17T15:42:27.000Z"
-   },
-   {
-    "t": "Jardineiro para quinta a tempo inteiro",
-    "url": "https://www.net-empregos.com/16378794/jardineiro-para-quinta-a-tempo-inteiro/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;INORM - PRODUÇÃO DE PUBLICIDADE, LDA&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Agricultura / Florestas / Pescas&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Jardineiro(a) a Tempo Inteiro para Quinta na Sobreda/Charneca da Caparica\n\nDescrição da Função:\n\nEstamos à procura de um(a) ja",
-    "cat": "",
-    "loc": "Setubal",
-    "at": "2026-12-17T15:36:23.000Z"
-   },
-   {
-    "t": "Responsável pelo turno alimentação (M/F) - Alcácer do Sal",
-    "url": "https://www.net-empregos.com/16378769/responsavel-pelo-turno-alimentacao-m-f-alcacer-do-sal/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Hotelaria&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Lojas / Comércio / Balcão&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nA Eurofirms Selection é a divisão do grupo Eurofirms especializada na seleção e contratação direta, de perfis qualificados, para os nossos clientes. ",
-    "cat": "",
-    "loc": "Alcácer",
-    "at": "2026-12-17T15:26:01.000Z"
-   },
-   {
-    "t": "Empregado de Balcão (M/F) - Alcácer do Sal",
-    "url": "https://www.net-empregos.com/16378751/empregado-de-balcao-m-f-alcacer-do-sal/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Eurofirms Hotelaria&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Lojas / Comércio / Balcão&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nA Eurofirms Selection é a divisão do grupo Eurofirms especializada na seleção e contratação direta, de perfis qualificados, para os nossos clientes. ",
-    "cat": "",
-    "loc": "Alcácer",
-    "at": "2026-12-17T15:26:01.000Z"
-   },
-   {
-    "t": "Responsável de Logística e Transportes - Setúbal",
-    "url": "https://www.net-empregos.com/16378711/responsavel-de-logistica-e-transportes-setubal/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Michael Page&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;Procuramos um/a Responsável de Logística e Transportes, em Setúbal. Irá gerir e coordenar o fluxo diário das operações de armazém e distribuição, cont",
-    "cat": "",
-    "loc": "Setúbal",
-    "at": "2026-12-17T15:25:19.000Z"
-   },
-   {
-    "t": "Técnico de  Protese Dentária - ALMADA",
-    "url": "https://www.net-empregos.com/16378707/tecnico-de-protese-dentaria-almada/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;TEDESCO TRISTAO UNIPESSOAL LDA&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Saúde / Medicina / Enfermagem&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Lisboa&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Estamos a contratar Técnico de  Protese Dentária para Nosso Laboratório de Prótese Dentária!\nEspecialista e experiencia com ACRILICOS e ",
+    "t": "VENDEDOR/A- SALES ASSISTANT INTIMISSIMI ALMADA FORUM (Part time 20h)",
+    "url": "https://www.net-empregos.com/16382620/vendedor-a-sales-assistant-intimissimi-almada-forum-part-time-20h/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;ONIVERSE - FORMER CALZEDONIA GROUP&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Comercial / Vendas&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Junta-te à nossa equipa como Vendedor/a de loja!\n\nCANDIDATA-TE AQUI: https://careers.oniverse.it/en-US/carriere/dettaglio-annuncio?JobID=*****",
     "cat": "",
     "loc": "ALMADA",
-    "at": "2026-12-17T15:19:35.000Z"
+    "at": "2026-12-18T16:19:03.000Z"
    },
    {
-    "t": "Operador de Armazém",
-    "url": "https://www.net-empregos.com/16378688/operador-de-armazem/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Job&Talent powered by Multitempo&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;&lt;strong&gt;A Job&amp;Talent powered by Multitempo está a recrutar Operador de Armazém para empresa de referência no setor do Br",
+    "t": "Serventes",
+    "url": "https://www.net-empregos.com/16382617/serventes/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;André Ferreira Cardoso Construção, Unipessoal, Lda&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Construção Civil&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Empresa sólida de construção civil sediada em Setúbal, pretende recrutar serventes para as suas obras na área de Setúbal.\n\nRequi",
     "cat": "",
     "loc": "Setubal",
-    "at": "2026-12-17T15:25:05.000Z"
+    "at": "2026-12-18T16:13:54.000Z"
    },
    {
-    "t": "Rececionista de 2 (M/F)  Resort Praia do Sal em Alcochete",
-    "url": "https://www.net-empregos.com/16378684/rececionista-de-2-m-f-resort-praia-do-sal-em-alcochete/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Praia do Sal Resort&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Hotelaria / Turismo&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;O  Resort Praia do Sal, em Alcochete,  procura um(a) Rececionista de 2 para integrar a sua equipa de Front Office.\nProcuramos profissionais com experiência ",
-    "cat": "",
-    "loc": "Alcochete",
-    "at": "2026-12-17T15:14:30.000Z"
-   },
-   {
-    "t": "Tecnico de Energias Renováveis (fotovoltaico)",
-    "url": "https://www.net-empregos.com/16378671/tecnico-de-energias-renovaveis-fotovoltaico/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Conforenergy - Energias Renováveis e Climatização&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Conservação / Manutenção / Técnica&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt; A Conforenergy é uma empresa que existe desde 2005 para responder à crescente procura de Energias Renováveis. ",
-    "cat": "",
-    "loc": "Setubal",
-    "at": "2026-12-17T15:59:32.000Z"
-   },
-   {
-    "t": "Ajudante de Electricista - Seixal",
-    "url": "https://www.net-empregos.com/16378649/ajudante-de-electricista-seixal/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Ambigroup, S. G. P. S., S. A.&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Conservação / Manutenção / Técnica&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Ajudante de Electricista - Seixal\n\nPrincipais Responsabilidades:\n- Auxílio nas tarefas de eletricista;\n- Arrumação e organização do",
-    "cat": "",
-    "loc": "Seixal",
-    "at": "2026-12-17T18:11:01.000Z"
-   },
-   {
-    "t": "Técnico de Segurança Contra Incêndio em Edifícios (M/F/D) - Palmela",
-    "url": "https://www.net-empregos.com/16378648/tecnico-de-seguranca-contra-incendio-em-edificios-m-f-d-palmela/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Acciona Facility Services&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Conservação / Manutenção / Técnica&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt; Estamos a recrutar!\n\nA ACCIONA está a recrutar:\nTécnico de Segurança Contra Incêndio em Edifícios \n\n Local de trabalho: Palmela\n\n️ ",
-    "cat": "",
-    "loc": "Palmela",
-    "at": "2026-12-17T18:10:29.000Z"
-   },
-   {
-    "t": "Tecnico Segurança Trabalho - Setubal",
-    "url": "https://www.net-empregos.com/16378642/tecnico-seguranca-trabalho-setubal/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;FILLWORK-EMP. TRABALHO TEMPORÁRIO, UNIP. LDA&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nFILLWORK Empresa de trabalho temporário Lda  procura:\n\nTécnico de segurança nível 4 ou 6 - Setubal\n\nDescrição de funções:\nAcompan",
-    "cat": "",
-    "loc": "Setubal",
-    "at": "2026-12-17T15:06:06.000Z"
-   },
-   {
-    "t": "Coordenador de Segurança Contra Incêndio em Edifícios (M/F/D) - Palmela",
-    "url": "https://www.net-empregos.com/16378639/coordenador-de-seguranca-contra-incendio-em-edificios-m-f-d-palmela/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Acciona Facility Services&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Conservação / Manutenção / Técnica&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt; Estamos a recrutar!\n\nA ACCIONA está a recrutar:\nCoordenador de Segurança Contra Incêndio em Edifícios \n\n Local de trabalho: Palmela\n",
-    "cat": "",
-    "loc": "Palmela",
-    "at": "2026-12-17T18:10:29.000Z"
-   },
-   {
-    "t": "Preparador / Desenhador de Construção Metálica / Metalomecânica zona Montijo",
-    "url": "https://www.net-empregos.com/16378629/preparador-desenhador-de-construcao-metalica-metalomecanica-zona-montijo/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;FILLWORK-EMP. TRABALHO TEMPORÁRIO, UNIP. LDA&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;A Fillwork, empresa de gestão de recursos humanos com mais de 20 anos de experiência, especialista em diversos sectores, está a re",
-    "cat": "",
-    "loc": "Montijo",
-    "at": "2026-12-17T15:06:06.000Z"
-   },
-   {
-    "t": "Mecanico Industrial - MONTIJO",
-    "url": "https://www.net-empregos.com/16378624/mecanico-industrial-montijo/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;FILLWORK-EMP. TRABALHO TEMPORÁRIO, UNIP. LDA&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nO nosso cliente é uma empresa com presença nos mercados Construção civil, desenvolvendo as especialidades de Mecânica.\n\n&gt;Descr",
-    "cat": "",
-    "loc": "MONTIJO",
-    "at": "2026-12-17T15:06:06.000Z"
-   },
-   {
-    "t": "Marteleiros - Sines",
-    "url": "https://www.net-empregos.com/16378621/marteleiros-sines/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;FILLWORK-EMP. TRABALHO TEMPORÁRIO, UNIP. LDA&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Construção Civil&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Caracterização do cliente:\nA FILL WORK - Empresa de Trabalho Temporário (alvará N752/15) está a recrutar para Parceiro na seguinte cat",
+    "t": "Eletromecânico (m/f) - Porto de Sines",
+    "url": "https://www.net-empregos.com/16382589/eletromecanico-m-f-porto-de-sines/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;iU Talent&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Conservação / Manutenção / Técnica&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;b&gt;Caracterização do cliente:&lt;/b&gt;\nNa iU Talent, acreditamos que o verdadeiro sucesso nasce da combinação perfeita entre pessoas felizes, ta",
     "cat": "",
     "loc": "Sines",
-    "at": "2026-12-17T15:06:06.000Z"
+    "at": "2026-12-18T16:05:55.000Z"
    },
    {
-    "t": "Engenheiro Metalurgia- Montijo",
-    "url": "https://www.net-empregos.com/16378617/engenheiro-metalurgia-montijo/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;FILLWORK-EMP. TRABALHO TEMPORÁRIO, UNIP. LDA&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nFILLWORK recruta para Empresa de Construção Civil departamento de Metalomecanica\n\n\n&gt;Requisitos:\nConhecimentos de metalurgia pe",
+    "t": "Motorista de Reboque Ligeiros - Serviços de Assistência em viagem",
+    "url": "https://www.net-empregos.com/16382562/motorista-de-reboque-ligeiros-servicos-de-assistencia-em-viagem/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;GRUPO COELHO &lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Motorista de reboques\n\nO Grupo Coelho é uma empresa de referência no sector, sediada no Montijo, que presta serviços de Assistência em Viagem e colabora com a",
     "cat": "",
-    "loc": "Montijo",
-    "at": "2026-12-17T15:06:06.000Z"
+    "loc": "Setubal",
+    "at": "2026-12-18T16:02:35.000Z"
    },
    {
-    "t": "Técnico de AVAC (M/F) - Setúbal",
-    "url": "https://www.net-empregos.com/16378607/t-233-cnico-de-avac-m-f-set-250-bal/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Pemel Instalações&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Construção Civil&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;A &lt;strong&gt;Pemel Instala&ccedil;&otilde;es&lt;/strong&gt;, empresa da Onis Group, est&aacute; no mercado nacional h&aacute; mais de 30 anos, com di",
+    "t": "Motorista de Reboque - Serviços de Assistência em viagem",
+    "url": "https://www.net-empregos.com/16382558/motorista-de-reboque-servicos-de-assistencia-em-viagem/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;GRUPO COELHO &lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Motorista de reboques\n\nO Grupo Coelho é uma empresa de referência no sector, sediada no Montijo, que presta serviços de Assistência em Viagem e colabora com a",
+    "cat": "",
+    "loc": "Setubal",
+    "at": "2026-12-18T16:02:35.000Z"
+   },
+   {
+    "t": "Comercial- Lisboa (m/f)",
+    "url": "https://www.net-empregos.com/16382510/comercial-lisboa-m-f/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;ChaseUp&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Comercial / Vendas&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;O nosso cliente é uma empresa na área da produção gráfica que, numa lógica de crescimento, pretende integrar um Comercial para trabalhar o mercado Nacional.\n\nDescrição d",
+    "cat": "",
+    "loc": "Setubal",
+    "at": "2026-12-18T16:00:41.000Z"
+   },
+   {
+    "t": "Técnico Eletromecânico (m/f/d) - Sines",
+    "url": "https://www.net-empregos.com/16382428/tecnico-eletromecanico-m-f-d-sines/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Gi Group&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Engenharia ( Eletrotecnica )&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;&lt;span style=\"vertical-align: inherit;\"&gt;&lt;span style=\"vertical-align: inherit;\"&gt;Estamos a recrutar &lt;/span&gt;&lt;/span&gt;&lt;strong&gt;",
+    "cat": "",
+    "loc": "Sines",
+    "at": "2026-12-18T15:50:22.000Z"
+   },
+   {
+    "t": "Cozinheiro de 1 [246-000285-2]",
+    "url": "https://www.net-empregos.com/16382409/cozinheiro-de-1-246-000285-2/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Adecco - Recursos Humanos&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Hotelaria / Turismo&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Cozinheiro de 1 | Setúbal\n\nTem experiência na gestão de cozinhas de grande volume e procura um novo desafio num ambiente profissional, dinâmico e orga",
+    "cat": "",
+    "loc": "Setubal",
+    "at": "2026-12-18T15:51:37.000Z"
+   },
+   {
+    "t": "Business Systems Analyst",
+    "url": "https://www.net-empregos.com/16382361/business-systems-analyst/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;ARNAUD - LOGIS - SOLUÇÕES LOGISTICAS INTEGRADAS SA&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Informática ( Analise de Sistemas )&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Lisboa&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;&lt;span&gt;&lt;strong&gt;PERFIL&lt;/strong&gt;&lt;/span&gt;&lt;/p&gt;&lt;ul&gt;&lt;li class=\"MsoNorm",
+    "cat": "",
+    "loc": "sines",
+    "at": "2026-12-18T15:30:22.000Z"
+   },
+   {
+    "t": "Motorista/Distribuidor de Gás (m/f) - Barreiro",
+    "url": "https://www.net-empregos.com/16382354/motorista-distribuidor-de-gas-m-f-barreiro/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;PRIO ENERGY, S.A.&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;span id=\"spandesc\"&gt;&lt;p style=\"color:rgb(23, 27, 39); font-family:PuviRegular, sans-serif; font-size:14px; font-style:normal; font-weight:400; let",
+    "cat": "",
+    "loc": "Barreiro",
+    "at": "2026-12-18T15:23:44.000Z"
+   },
+   {
+    "t": "Operador/a Logística - Full-time - Barreiro",
+    "url": "https://www.net-empregos.com/16382353/operador-a-logistica-full-time-barreiro/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;LEROY MERLIN&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Lojas / Comércio / Balcão&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Loja: Barreiro\n\nO teu dia-a-dia\nRealizo a carga e descarga da mercadoria de acordo com os procedimentos definidos e verificando a qualidade e quantidade das ",
+    "cat": "",
+    "loc": "Barreiro",
+    "at": "2026-12-18T15:23:38.000Z"
+   },
+   {
+    "t": "Empregado/a de Papelaria (M/F)- Almada",
+    "url": "https://www.net-empregos.com/16382296/empregado-a-de-papelaria-m-f-almada/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Intelac Temporária&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Lojas / Comércio / Balcão&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Lisboa&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;O Grupo Intelac está a recrutar Empregado/a de Papelaria (M/F) em regime de trabalho temporário com perspetivas de continuidade, para papelaria situada ",
+    "cat": "",
+    "loc": "Almada",
+    "at": "2026-12-18T15:22:53.000Z"
+   },
+   {
+    "t": "German Customer Care Advisor - Remote in Portugal",
+    "url": "https://www.net-empregos.com/16382291/german-customer-care-advisor-remote-in-portugal/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Recruityard&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Call Center / Help Desk&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; ( Todas as Zonas )&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;Interested in digital advertising and helping businesses succeed online? Were hiring German-speaking Customer Support Agents to support busi",
+    "cat": "",
+    "loc": "sines",
+    "at": "2026-12-18T15:22:01.000Z"
+   },
+   {
+    "t": "Empregada de Limpeza  Farmácia - Pinhal Novo - 2h Diárias",
+    "url": "https://www.net-empregos.com/16382235/empregada-de-limpeza-farmacia-pinhal-novo-2h-diarias/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Limpezas Nuno Gomes Lda.&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Limpezas / Domésticas&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;A empresa Limpezas Nuno Gomes, Unipessoal Lda. encontra-se a recrutar uma empregada de limpeza para substituição temporária por baixa médica, numa fa",
+    "cat": "",
+    "loc": "Pinhal Novo",
+    "at": "2026-12-18T15:11:57.000Z"
+   },
+   {
+    "t": "Vendedor/a - Part-time - Setúbal",
+    "url": "https://www.net-empregos.com/16382230/vendedor-a-part-time-setubal/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;LEROY MERLIN&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Lojas / Comércio / Balcão&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Loja: Setúbal\n\nO teu dia-a-dia\nRealizo um atendimento proativo, personalizado e em mobilidade, estabelecendo bases para a criação de uma relação de confiança",
     "cat": "",
     "loc": "Setúbal",
-    "at": "2026-12-17T15:02:48.000Z"
+    "at": "2026-12-18T15:11:17.000Z"
    },
    {
-    "t": "Ajudante (M/F) - Setúbal",
-    "url": "https://www.net-empregos.com/16378605/ajudante-m-f-set-250-bal/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Pemel Instalações&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Construção Civil&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;A &lt;strong&gt;Pemel Instala&ccedil;&otilde;es&lt;/strong&gt;, empresa da Onis Group, est&aacute; no mercado nacional h&aacute; mais de 30 anos, com di",
+    "t": "Serralheiro Mecânico (M/F) - Setúbal",
+    "url": "https://www.net-empregos.com/16382196/serralheiro-mecanico-m-f-setubal/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Intelac Recursos Humanos&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;O Grupo Intelac está a recrutar Serralheiro Mecânico (M/F) para empresa cliente sediada em Setúbal com o seguinte perfil:\n\nFunção:\n- Manutenção preven",
     "cat": "",
     "loc": "Setúbal",
-    "at": "2026-12-17T15:02:48.000Z"
+    "at": "2026-12-18T15:05:02.000Z"
    },
    {
-    "t": "Chefe de Equipa Eletricidade (M/F) - Setúbal",
-    "url": "https://www.net-empregos.com/16378603/chefe-de-equipa-eletricidade-m-f-set-250-bal/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Pemel Instalações&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Construção Civil&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;A &lt;strong&gt;Pemel Instala&ccedil;&otilde;es&lt;/strong&gt;, empresa da Onis Group, est&aacute; no mercado nacional h&aacute; mais de 30 anos, com di",
+    "t": "Engenheiro(a) de Construção / Fiscalização",
+    "url": "https://www.net-empregos.com/16382191/engenheiro-a-de-construcao-fiscalizacao/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;ISPROX&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Engenharia ( Civil )&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;ISPROX - somos uma Consultora de Recursos Humanos especializada na captação de Talento para organizações empresariais. Temos o objetivo de selecionar talento para as em",
     "cat": "",
-    "loc": "Setúbal",
-    "at": "2026-12-17T15:02:48.000Z"
+    "loc": "Setubal",
+    "at": "2026-12-18T15:03:21.000Z"
    },
    {
-    "t": "Chefe equipa Metalurgia - Montijo",
-    "url": "https://www.net-empregos.com/16378592/chefe-equipa-metalurgia-montijo/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;FILLWORK-EMP. TRABALHO TEMPORÁRIO, UNIP. LDA&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;\nFillwork- Empresa de Trabalho Temporário (alvará N752/15) está a recrutar para empresa cliente:\n\n\n\nDescrição de funções:\n. Cumpri",
+    "t": "Arquiteto(a)",
+    "url": "https://www.net-empregos.com/16382188/arquiteto-a/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;ISPROX&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Arquitectura / Design&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;ISPROX - somos uma Consultora de Recursos Humanos especializada na captação de Talento para organizações empresariais. Temos o objetivo de selecionar talento para as e",
     "cat": "",
-    "loc": "Montijo",
-    "at": "2026-12-17T14:56:51.000Z"
+    "loc": "Setubal",
+    "at": "2026-12-18T15:03:21.000Z"
    },
    {
-    "t": "Enfermeiro/a em Grândola",
-    "url": "https://www.net-empregos.com/16378591/enfermeiro-a-em-grandola/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;WORKWELL&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Saúde / Medicina / Enfermagem&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Se és uma pessoa atenta, empática e com espírito de missão, junta-te a nós e leva a saúde preventiva para dentro das empresas: rastreios, aconselhamento e cu",
+    "t": "Account Manager  English Market - Advertising & Client Success - Lisbon",
+    "url": "https://www.net-empregos.com/16382143/account-manager-english-market-advertising-client-success-lisbon/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;365 Recruitment&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Publicidade / Marketing&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Lisboa&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Account Manager  English Market - Advertising & Client Success - Lisbon\n\nAre you experienced in managing business relationships and passionate about digital ",
     "cat": "",
-    "loc": "Grândola",
-    "at": "2026-12-17T14:56:39.000Z"
+    "loc": "sines",
+    "at": "2026-12-18T14:52:42.000Z"
    },
    {
-    "t": "Personal Trainer em Setúbal",
-    "url": "https://www.net-empregos.com/16378584/personal-trainer-em-setubal/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;WORKWELL&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Saúde / Medicina / Enfermagem&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Se és uma pessoa motivadora, orientada para resultados e apaixonada por ajudar os outros, esta é a tua oportunidade de levar o exercício físico para dentro d",
+    "t": "Sales Development Representative  English Market - Digital Advertising - Lisbon",
+    "url": "https://www.net-empregos.com/16382140/sales-development-representative-english-market-digital-advertising-lisbon/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;365 Recruitment&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Call Center / Help Desk&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Lisboa&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Sales Development Representative  English Market - Digital Advertising - Lisbon\n\nAre you passionate about sales, business development and digital advertising",
     "cat": "",
-    "loc": "Setúbal",
-    "at": "2026-12-17T14:56:39.000Z"
+    "loc": "sines",
+    "at": "2026-12-18T14:52:42.000Z"
    },
    {
-    "t": "Personal Trainer em Palmela",
-    "url": "https://www.net-empregos.com/16378583/personal-trainer-em-palmela/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;WORKWELL&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Saúde / Medicina / Enfermagem&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Se és uma pessoa motivadora, orientada para resultados e apaixonada por ajudar os outros, esta é a tua oportunidade de levar o exercício físico para dentro d",
+    "t": "Sales Development Representative  English Market - Digital Advertising - Lisbon",
+    "url": "https://www.net-empregos.com/16382137/sales-development-representative-english-market-digital-advertising-lisbon/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;365 Recruitment&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Call Center / Help Desk&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Lisboa&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Sales Development Representative  English Market - Digital Advertising - Lisbon\n\nAre you passionate about sales, business development and digital advertising",
     "cat": "",
-    "loc": "Palmela",
-    "at": "2026-12-17T14:56:39.000Z"
+    "loc": "sines",
+    "at": "2026-12-18T14:52:42.000Z"
    },
    {
-    "t": "Personal Trainer em Seixal",
-    "url": "https://www.net-empregos.com/16378577/personal-trainer-em-seixal/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;WORKWELL&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Saúde / Medicina / Enfermagem&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Se és uma pessoa motivadora, orientada para resultados e apaixonada por ajudar os outros, esta é a tua oportunidade de levar o exercício físico para dentro d",
+    "t": "Client Partner  English Speaker - Business Development & Digital Advertising - Lisbon",
+    "url": "https://www.net-empregos.com/16382135/client-partner-english-speaker-business-development-digital-advertising-lisbon/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;365 Recruitment&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Publicidade / Marketing&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Lisboa&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Client Partner  English Speaker - Business Development & Digital Advertising - Lisbon\n\nDo you enjoy building business relationships, developing sales strateg",
     "cat": "",
-    "loc": "Seixal",
-    "at": "2026-12-17T14:56:39.000Z"
+    "loc": "sines",
+    "at": "2026-12-18T14:52:42.000Z"
    },
    {
-    "t": "Personal Trainer em Seixal",
-    "url": "https://www.net-empregos.com/16378576/personal-trainer-em-seixal/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;WORKWELL&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Saúde / Medicina / Enfermagem&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Se és uma pessoa motivadora, orientada para resultados e apaixonada por ajudar os outros, esta é a tua oportunidade de levar o exercício físico para dentro d",
+    "t": "43 -   Web Frontend Developer",
+    "url": "https://www.net-empregos.com/16382132/43-web-frontend-developer/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;PPM Coachers&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Informática ( Programação )&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Lisboa&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;&lt;strong&gt;Procuras uma empresa sólida nas áreas de Project Management, Business Analysis e Agile Transformation?&lt;/strong&gt;&lt;/p&gt;&lt;p&",
     "cat": "",
-    "loc": "Seixal",
-    "at": "2026-12-17T14:56:39.000Z"
+    "loc": "sines",
+    "at": "2026-12-18T14:52:26.000Z"
    },
    {
-    "t": "Personal Trainer em Palmela",
-    "url": "https://www.net-empregos.com/16378574/personal-trainer-em-palmela/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;WORKWELL&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Saúde / Medicina / Enfermagem&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Se és uma pessoa motivadora, orientada para resultados e apaixonada por ajudar os outros, esta é a tua oportunidade de levar o exercício físico para dentro d",
+    "t": "Client Partner  English Speaker - Business Development & Digital Advertising - Lisbon",
+    "url": "https://www.net-empregos.com/16382109/client-partner-english-speaker-business-development-digital-advertising-lisbon/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;365 Recruitment&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Publicidade / Marketing&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Lisboa&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Client Partner  English Speaker - Business Development & Digital Advertising - Lisbon\n\nDo you enjoy building business relationships, developing sales strateg",
     "cat": "",
-    "loc": "Palmela",
-    "at": "2026-12-17T14:56:39.000Z"
+    "loc": "sines",
+    "at": "2026-12-18T14:52:42.000Z"
+   },
+   {
+    "t": "Sales Development Representative  English Market - Digital Advertising - Lisbon",
+    "url": "https://www.net-empregos.com/16382106/sales-development-representative-english-market-digital-advertising-lisbon/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;365 Recruitment&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Call Center / Help Desk&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Lisboa&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Sales Development Representative  English Market - Digital Advertising - Lisbon\n\nAre you passionate about sales, business development and digital advertising",
+    "cat": "",
+    "loc": "sines",
+    "at": "2026-12-18T14:52:42.000Z"
+   },
+   {
+    "t": "Sales Development Representative  English Market - Digital Advertising - Lisbon",
+    "url": "https://www.net-empregos.com/16382104/sales-development-representative-english-market-digital-advertising-lisbon/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;365 Recruitment&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Call Center / Help Desk&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Lisboa&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Sales Development Representative  English Market - Digital Advertising - Lisbon\n\nAre you passionate about sales, business development and digital advertising",
+    "cat": "",
+    "loc": "sines",
+    "at": "2026-12-18T14:52:42.000Z"
+   },
+   {
+    "t": "Client Partner  English Speaker - Business Development & Digital Advertising - Lisbon",
+    "url": "https://www.net-empregos.com/16382103/client-partner-english-speaker-business-development-digital-advertising-lisbon/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;365 Recruitment&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Publicidade / Marketing&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Lisboa&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Client Partner  English Speaker - Business Development & Digital Advertising - Lisbon\n\nDo you enjoy building business relationships, developing sales strateg",
+    "cat": "",
+    "loc": "sines",
+    "at": "2026-12-18T14:52:42.000Z"
+   },
+   {
+    "t": "Operador(a) de Retrátil (M/F) - Alcochete",
+    "url": "https://www.net-empregos.com/16382100/operador-a-de-retratil-m-f-alcochete/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Garcias,SA&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Tens experiência em contexto de armazém, gosto pelo trabalho em equipa e sentido de responsabilidade?  Esta oportunidade pode ser para ti.\n\nA Garcias S.A. está a",
+    "cat": "",
+    "loc": "Alcochete",
+    "at": "2026-12-18T14:50:18.000Z"
+   },
+   {
+    "t": "Account Manager  English Market - Advertising & Client Success - Lisbon",
+    "url": "https://www.net-empregos.com/16382097/account-manager-english-market-advertising-client-success-lisbon/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;365 Recruitment&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Publicidade / Marketing&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Lisboa&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Account Manager  English Market - Advertising & Client Success - Lisbon\n\nAre you experienced in managing business relationships and passionate about digital ",
+    "cat": "",
+    "loc": "sines",
+    "at": "2026-12-18T14:52:42.000Z"
+   },
+   {
+    "t": "Operador/a Polivalente | Santiago do Cacém [111-000262-1]",
+    "url": "https://www.net-empregos.com/16382067/operador-a-polivalente-santiago-do-cacem-111-000262-1/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Adecco - Recursos Humanos&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Procura uma nova oportunidade profissional e gostaria de integrar uma empresa de referência em Santiago do Cacém?\n\nEstamos a recrutar Operadores/a",
+    "cat": "",
+    "loc": "Santiago do Cacém",
+    "at": "2026-12-18T14:51:35.000Z"
+   },
+   {
+    "t": "Consultor Imobiliário  RE/MAX Almada - Formação Inicial Gratuita",
+    "url": "https://www.net-empregos.com/16382062/consultor-imobiliario-re-max-almada-formacao-inicial-gratuita/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Rapicasa Lda.&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Comercial / Vendas&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;A RE/MAX Almada está no mercado há 25 e está a reforçar a sua equipa.\nProcuramos pessoas com ambição, espírito empreendedor e vontade de construir uma carreira no ",
+    "cat": "",
+    "loc": "Almada",
+    "at": "2026-12-18T14:49:56.000Z"
    }
   ]
  },
@@ -986,23 +818,44 @@
    {
     "tipo": "Agitação Marítima",
     "nivel": "red",
+    "de": "2026-12-19T21:00:00",
+    "ate": "2026-12-20T12:00:00",
+    "txt": "Ondas de noroeste com 7 a 8 metros e período de pico entre 15 e 16 segundos, que poderão atingir até 18 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações severas causadas por correntes de retorno muito fortes, perigo extremo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo extremo para a navegação costeira; galgamentos em áreas urbanas, danos em infraestruturas, condicionamento grave da circulação em vias junto da orla costeira e impacto em sistemas de defesa costeira (diques portuários, estruturas de defesa marítima, sistemas dunares)."
+   },
+   {
+    "tipo": "Agitação Marítima",
+    "nivel": "orange",
     "de": "2026-12-19T18:00:00",
-    "ate": "2026-12-20T18:00:00",
-    "txt": "Ondas de noroeste com 7 a 8 metros e período de pico entre 15 e 16 segundos, que poderão atingir até 18 metros de altura máxima."
+    "ate": "2026-12-19T21:00:00",
+    "txt": "Ondas de noroeste com 5 a 7 metros e período de pico entre 12 e 14 segundos, que poderão atingir até 11 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações significativas causadas por fortes correntes de retorno, perigo elevado de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo elevado para a navegação costeira; possíveis galgamentos em áreas urbanas, danos em infraestruturas e condicionamento da circulação em vias junto da orla costeira."
+   },
+   {
+    "tipo": "Agitação Marítima",
+    "nivel": "orange",
+    "de": "2026-12-20T12:00:00",
+    "ate": "2026-12-21T00:00:00",
+    "txt": "Ondas de noroeste com 5 a 7 metros e período de pico entre 12 e 14 segundos, que poderão atingir até 11 metros de altura máxima.Impactos: Probabilidade de ocorrência de perturbações significativas causadas por fortes correntes de retorno, perigo elevado de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo elevado para a navegação costeira; possíveis galgamentos em áreas urbanas, danos em infraestruturas e condicionamento da circulação em vias junto da orla costeira."
    },
    {
     "tipo": "Agitação Marítima",
     "nivel": "yellow",
     "de": "2026-12-18T18:00:00",
     "ate": "2026-12-19T18:00:00",
-    "txt": "Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos."
+    "txt": "Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos.Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira."
    },
    {
     "tipo": "Vento",
     "nivel": "yellow",
     "de": "2026-12-19T12:00:00",
-    "ate": "2026-12-19T21:00:00",
-    "txt": "Vento forte do quadrante oeste, com rajadas até 75 km/h no litoral."
+    "ate": "2026-12-20T06:00:00",
+    "txt": "Vento forte do quadrante oeste, com rajadas até 75 km/h, em especial no litoral e nas serras."
+   },
+   {
+    "tipo": "Agitação Marítima",
+    "nivel": "yellow",
+    "de": "2026-12-21T00:00:00",
+    "ate": "2026-12-21T06:00:00",
+    "txt": "Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos.Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira."
    }
   ]
  },
