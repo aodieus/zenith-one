@@ -1,66 +1,66 @@
 {
  "v": 1,
- "at": "2026-12-17T17:20:21.211Z",
+ "at": "2026-12-18T07:22:36.970Z",
  "fontes": {
   "combustiveis": {
    "ok": true,
-   "ms": 935
+   "ms": 1426
   },
   "previsao": {
    "ok": true,
-   "ms": 640
+   "ms": 873
   },
   "mercados": {
    "ok": true,
-   "ms": 668
+   "ms": 267
   },
   "cambios": {
    "ok": true,
-   "ms": 312
+   "ms": 243
   },
   "euribor": {
-   "ok": false,
-   "erro": "This operation was aborted"
+   "ok": true,
+   "ms": 6668
   },
   "inflacao": {
    "ok": true,
-   "ms": 1159
+   "ms": 1203
   },
   "dormidas": {
    "ok": true,
-   "ms": 151
+   "ms": 207
   },
   "rss:portugal": {
    "ok": true,
-   "ms": 353
+   "ms": 418
   },
   "rss:economia": {
    "ok": true,
-   "ms": 356
+   "ms": 489
   },
   "rss:mundo": {
    "ok": true,
-   "ms": 103
+   "ms": 168
   },
   "rss:hotelaria": {
    "ok": true,
-   "ms": 634
+   "ms": 608
   },
   "emprego": {
    "ok": true,
-   "ms": 5331
+   "ms": 5968
   },
   "ipma": {
    "ok": true,
-   "ms": 601
+   "ms": 891
   },
   "renda": {
    "ok": true,
-   "ms": 723
+   "ms": 1641
   },
   "eventos": {
    "ok": true,
-   "ms": 7086
+   "ms": 10604
   }
  },
  "combustiveis": {
@@ -68,9 +68,9 @@
   "postos": 89,
   "fonte": "DGEG",
   "gasoleo": {
-   "media": 1.987,
+   "media": 1.989,
    "min": 1.919,
-   "max": 2.009,
+   "max": 2.014,
    "n": 20,
    "baratos": [
     {
@@ -95,10 +95,10 @@
      "at": "2026-12-14 09:55"
     }
    ],
-   "semana": -0.064
+   "semana": -0.062
   },
   "gasolina": {
-   "media": 1.881,
+   "media": 1.88,
    "min": 1.819,
    "max": 1.914,
    "n": 22,
@@ -125,7 +125,7 @@
      "at": "2026-12-15 12:30"
     }
    ],
-   "semana": -0.011
+   "semana": -0.012
   }
  },
  "mercados": [
@@ -140,42 +140,42 @@
   {
    "s": "^GSPC",
    "n": "S&P 500",
-   "v": 7157.39,
-   "d": 2.63,
+   "v": 7196.6,
+   "d": 3.19,
    "moeda": "USD",
-   "at": "2026-12-17T17:20:22.000Z"
+   "at": "2026-12-17T22:04:54.000Z"
   },
   {
    "s": "^STOXX50E",
    "n": "Euro Stoxx 50",
    "v": 6051.28,
    "d": 1.72,
-   "moeda": null,
+   "moeda": "EUR",
    "at": "2026-12-17T17:00:00.000Z"
   },
   {
    "s": "BZ=F",
    "n": "Brent",
-   "v": 87.48,
-   "d": 1.51,
+   "v": 87.47,
+   "d": -2.44,
    "moeda": "USD",
-   "at": "2026-12-17T17:10:22.000Z"
+   "at": "2026-12-18T07:11:51.000Z"
   },
   {
    "s": "GC=F",
    "n": "Ouro",
-   "v": 3706.2,
-   "d": 1.85,
+   "v": 3690.6,
+   "d": -1.18,
    "moeda": "USD",
-   "at": "2026-12-17T17:10:12.000Z"
+   "at": "2026-12-18T07:12:32.000Z"
   },
   {
    "s": "BTC-EUR",
    "n": "Bitcoin",
-   "v": 43029.82,
-   "d": 4.39,
+   "v": 41759.71,
+   "d": 0.08,
    "moeda": "EUR",
-   "at": "2026-12-17T17:20:14.000Z"
+   "at": "2026-12-18T07:22:17.000Z"
   }
  ],
  "cambios": [
@@ -204,7 +204,26 @@
    "at": "2026-12-17"
   }
  ],
- "euribor": [],
+ "euribor": [
+  {
+   "m": "3",
+   "v": 2.7874762,
+   "d": 0.153,
+   "at": "2026-11"
+  },
+  {
+   "m": "6",
+   "v": 3.032619,
+   "d": 0.058,
+   "at": "2026-11"
+  },
+  {
+   "m": "12",
+   "v": 3.3139048,
+   "d": 0.075,
+   "at": "2026-11"
+  }
+ ],
  "inflacao": {
   "v": 3.4,
   "at": "2026-11",
@@ -221,34 +240,34 @@
    "url": "https://www.rtp.pt/noticias/rss/pais",
    "itens": [
     {
-     "t": "\"Inteligente, sensível e exigente\". As reações à morte da jornalista Judite Sousa",
-     "url": "https://www.rtp.pt/noticias/pais/inteligente-sensivel-e-exigente-as-reacoes-a-morte-da-jornalista-judite-sousa_e1786170",
-     "txt": "Morreu esta quinta-feira a jornalista e escritora Judite Sousa, aos 66 anos. Com uma carreira de mais de quatro décadas, foi diretora-adjunta de informação da RTP cerca de 20 anos e tornou-se um dos rostos mais marcantes da televisão portuguesa nas últimas décadas.",
-     "at": "2026-12-17T16:45:06.000Z"
+     "t": "Imigrantes criticam AIMA e denunciam discriminação",
+     "url": "https://www.rtp.pt/noticias/pais/imigrantes-criticam-aima-e-denunciam-discriminacao_n1786293",
+     "txt": "Metade dos imigrantes criticam a experiência com a Agência para a Integração, Migrações e Asilo (AIMA), apontam experiências de discriminação e critica desigualdades.",
+     "at": "2026-12-18T06:59:15.000Z"
     },
     {
-     "t": "Morreu a jornalista Judite Sousa aos 66 anos",
-     "url": "https://www.rtp.pt/noticias/pais/morreu-a-jornalista-judite-sousa-aos-66-anos_n1786163",
-     "txt": "A jornalista e escritora foi um dos rostos mais marcantes da televisão portuguesa nas últimas décadas. Terminou formalmente a carreira jornalística este ano, para se dedicar à escrita e ao comentário.",
-     "at": "2026-12-17T14:51:43.000Z"
+     "t": "Maioria dos imigrantes satisfeitos com Portugal mas denunciam desigualdades",
+     "url": "https://www.rtp.pt/noticias/pais/maioria-dos-imigrantes-satisfeitos-com-portugal-mas-denunciam-desigualdades_n1786292",
+     "txt": "A maioria dos imigrantes em Portugal faz um balanço positivo da vinda para Portugal e quer ficar no país, mas aponta experiências desiguais no seu processo de integração.",
+     "at": "2026-12-18T06:58:00.000Z"
     },
     {
-     "t": "Hoje é dia de Natal dos Hospitais",
-     "url": "https://www.rtp.pt/noticias/pais/hoje-e-dia-de-natal-dos-hospitais_v1786158",
-     "txt": "Um clássico da RTP com 82 anos de história.&lt;br /&gt;",
-     "at": "2026-12-17T14:25:47.000Z"
+     "t": "Estudo retrata imigrantes. Trabalham muito, ganham pouco e maioria não depende de subsídios",
+     "url": "https://www.rtp.pt/noticias/pais/estudo-retrata-imigrantes-trabalham-muito-ganham-pouco-e-maioria-nao-depende-de-subsidios_v1786323",
+     "txt": "Um novo estudo vem contrariar mitos associados à imigração em Portugal.",
+     "at": "2026-12-18T06:56:47.000Z"
     },
     {
-     "t": "Autoridades de saúde alertam para o risco de mais hospitalizações por gripe no Natal",
-     "url": "https://www.rtp.pt/noticias/pais/autoridades-de-saude-alertam-para-o-risco-de-mais-hospitalizacoes-por-gripe-no-natal_v1786142",
-     "txt": "O país já regista um aumento de infeções respiratórias graves. Esta é uma tendência em toda a Europa, o que levou o Centro Europeu de Controlo de Doenças a emitir um alerta.",
-     "at": "2026-12-17T13:27:47.000Z"
+     "t": "Barómetro da Imigração mostra experiências muito diversas de integração",
+     "url": "https://www.rtp.pt/noticias/pais/barometro-da-imigracao-mostra-experiencias-muito-diversas-de-integracao_n1786294",
+     "txt": "Um dos autores do Barómetro da Imigração, hoje divulgado, destaca que os imigrantes em Portugal têm experiências muito diversas, coexistindo sentimentos muito positivos, queixas de discriminação e sobre a Agência para a Integração, Migrações e Asilo (AIMA).",
+     "at": "2026-12-18T06:42:59.000Z"
     },
     {
-     "t": "Enfermeiros anunciam quinzena de greves em janeiro e fevereiro",
-     "url": "https://www.rtp.pt/noticias/pais/enfermeiros-anunciam-quinzena-de-greves-em-janeiro-e-fevereiro_n1786125",
-     "txt": "O Sindicato dos Enfermeiros Portugueses (SEP) decidiu hoje avançar com uma quinzena de greves, no final de janeiro e início de fevereiro, para exigir ao Ministério da Saúde soluções para os problemas que afetam a classe.",
-     "at": "2026-12-17T12:56:33.000Z"
+     "t": "Operações de Natal e Ano Novo arrancam hoje com reforço da prevenção, fiscalização e socorro",
+     "url": "https://www.rtp.pt/noticias/pais/operacoes-de-natal-e-ano-novo-arrancam-hoje-com-reforco-da-prevencao-fiscalizacao-e-socorro_n1786309",
+     "txt": "A campanha de segurança rodoviária de Natal e Ano Novo arranca hoje em todo o país com ações de sensibilização sobre velocidade e álcool ao volante e reforço da fiscalização e socorro nas principais estradas.",
+     "at": "2026-12-18T06:40:18.000Z"
     }
    ]
   },
@@ -257,34 +276,34 @@
    "url": "https://eco.sapo.pt/feed/",
    "itens": [
     {
-     "t": "Ativo do dia. Ataques a petroleiros afastam Brent de mínimos",
-     "url": "https://eco.sapo.pt/2026/12/17/ativo-do-dia-ataques-a-petroleiros-afastam-brent-de-minimos-de-quatro-meses/",
-     "txt": "O barril de Brent sobe pela segunda sessão e negoceia a subir mais de 3% para os 88 dólares, depois de o Irão ter atingido pelo menos oito petroleiros num só dia.",
-     "at": "2026-12-17T16:59:28.000Z"
+     "t": "Circulação de comboios deverá ser muito afetada pela greve",
+     "url": "https://eco.sapo.pt/2026/12/18/circulacao-de-comboios-devera-ser-hoje-muito-afetada-pela-greve-dos-maquinistas/",
+     "txt": "O primeiro dia da paralisação, que ocorreu na quinta-feira, já obrigou ao cancelamento de uma parte da circulação de comboios de longo curso (Alfa e Intercidades) e regionais, mas esta sexta-feira a g",
+     "at": "2026-12-18T07:10:20.000Z"
     },
     {
-     "t": "Alexandra Gomes é a nova vice-presidente da Mapfre Santander",
-     "url": "https://eco.sapo.pt/2026/12/17/alexandra-gomes-e-a-nova-vice-presidente-da-seguradora-mapfre-santander/",
-     "txt": "A diretora de Estratégia para a Europa do Banco Santander, vai ser vice-presidente da joint ventures espanhola em Portugal.",
-     "at": "2026-12-17T16:35:14.000Z"
+     "t": "O dia em direto nos mercados e na economia – 18 de dezembro",
+     "url": "https://eco.sapo.pt/2026/12/18/o-dia-em-direto-nos-mercados-e-na-economia-18-de-dezembro-4/",
+     "txt": "Ao longo desta sexta-feira, 18 de dezembro, o ECO traz-lhe as principais notícias com impacto nos mercados e nas economias. Acompanhe aqui em direto.",
+     "at": "2026-12-18T07:03:54.000Z"
     },
     {
-     "t": "Produção automóvel em Portugal recua 8,2% até novembro",
-     "url": "https://eco.sapo.pt/2026/12/17/producao-automovel-em-portugal-recua-82-ate-novembro/",
-     "txt": "A produção automóvel em Portugal caiu 8,2% entre janeiro e novembro face ao período homólogo de 2025, para 294.094 veículos, indicam dados divulgados pela Associação Automóvel de Portugal (ACAP).",
-     "at": "2026-12-17T15:59:08.000Z"
+     "t": "“A maior parte dos influencers não faz ideia que tem regras”",
+     "url": "https://eco.sapo.pt/2026/12/18/a-maior-parte-dos-influencers-nao-faz-a-minima-ideia-que-tem-regras/",
+     "txt": "A ARP vai lançar em breve cursos online para influenciadores para combater o desconhecimento das regras. No debate da APECOM, os criadores avisaram que a etiqueta “pub” afasta o público.",
+     "at": "2026-12-18T07:00:55.000Z"
     },
     {
-     "t": "Hospital da Madeira: Governo assegura 50% do financiamento",
-     "url": "https://eco.sapo.pt/2026/12/17/resolucao-do-governo-que-assegura-50-do-financiamento-do-novo-hospital-da-madeira-publicada-em-dr/",
-     "txt": "O apoio financeiro do Estado corresponde a 50% do custo real do projeto, avaliado em 480 milhões de euros, tendo já sido transferidos 59.513.938 euros.",
-     "at": "2026-12-17T15:49:09.000Z"
+     "t": "Investigações internas ganham terreno. PLMJ aposta na área",
+     "url": "https://eco.sapo.pt/2026/12/18/investigacoes-internas-ganham-terreno-nas-empresas-plmj-aposta-na-area/",
+     "txt": "Raquel Cardoso Nunes, de Resolução de Litígios, Marta Salgado Areias, de TMT e Pedro Rosa, de Laboral, explicam que as empresas estão a passar de uma lógica de reação para uma abordagem preventiva.",
+     "at": "2026-12-18T06:50:20.000Z"
     },
     {
-     "t": "UE vai congelar bens de redes de tráfico e crime organizado",
-     "url": "https://eco.sapo.pt/2026/12/17/ue-vai-congelar-bens-de-redes-de-trafico-e-crime-organizado/",
-     "txt": "Bruxelas passa a poder congelar os bens e proibir a entrada no espaço europeu de pessoas e entidades envolvidas em atividades criminosas organizadas com origem fora da União Europeia.",
-     "at": "2026-12-17T15:40:11.000Z"
+     "t": "Grupo de Lousada ‘estrutura’ megacontrato em fábrica chinesa",
+     "url": "https://eco.sapo.pt/2026/12/18/grupo-de-lousada-estrutura-contrato-de-oito-milhoes-com-fabrica-chinesa-em-espanha/",
+     "txt": "Liderado por Nuno Oliveira, Grupo Soma instala as estruturas metálicas para a construção da fábrica da Hunan Yuneng em Espanha, que irá produzir componentes para baterias de veículos elétricos.",
+     "at": "2026-12-18T06:49:55.000Z"
     }
    ]
   },
@@ -293,34 +312,34 @@
    "url": "https://www.rtp.pt/noticias/rss/mundo",
    "itens": [
     {
-     "t": "Trump vetou a chamada \"lei Epstein\"",
-     "url": "https://www.rtp.pt/noticias/mundo/trump-vetou-a-chamada-lei-epstein_v1786151",
-     "txt": "A \"lei Epstein\" previa a divulgação de mais ficheiros relacionados com o criminoso sexual.",
-     "at": "2026-12-17T13:49:48.000Z"
+     "t": "Operadores postais em Moçambique obrigados a reforçar segurança a partir de fevereiro",
+     "url": "https://www.rtp.pt/noticias/mundo/operadores-postais-em-mocambique-obrigados-a-reforcar-seguranca-a-partir-de-fevereiro_n1786315",
+     "txt": "Os operadores postais em Moçambique vão ser obrigados, a partir de fevereiro, a rastrear encomendas em todas as fases, reforçar a segurança física e digital das operações e comunicar incidentes às autoridades, segundo novo Regulamento de Segurança Postal.",
+     "at": "2026-12-18T07:09:38.000Z"
     },
     {
-     "t": "Europa quis dar a Zelensky o palco que Donald Trump lhe recusou no G20",
-     "url": "https://www.rtp.pt/noticias/mundo/europa-quis-dar-a-zelensky-o-palco-que-donald-trump-lhe-recusou-no-g20_v1786149",
-     "txt": "O Presidente ucraniano juntou-se aos líderes europeus em Bruxelas, numa cimeira em que a solidariedade política voltou a sobrepor-se às decisões financeiras.",
-     "at": "2026-12-17T13:47:48.000Z"
+     "t": "Hong Kong tratou críticas após incêndio mortal como \"ameaças à segurança\"",
+     "url": "https://www.rtp.pt/noticias/mundo/hong-kong-tratou-criticas-apos-incendio-mortal-como-ameacas-a-seguranca_n1786313",
+     "txt": "O parlamento dos Estados Unidos (EUA) acusou Hong Kong de reprimir as críticas públicas devido ao pior incêndio residencial no mundo desde 1980, que foram tratadas como \"potenciais ameaças à segurança\".",
+     "at": "2026-12-18T07:07:21.000Z"
     },
     {
-     "t": "União Europeia e a Ucrânia assinaram um pacto estratégico na Defesa",
-     "url": "https://www.rtp.pt/noticias/guerra-na-ucrania/uniao-europeia-e-a-ucrania-assinaram-um-pacto-estrategico-na-defesa_v1786148",
-     "txt": "Volodymyr Zelensky está hoje em Bruxelas. A União Europeia e a Ucrânia assinaram um pacto estratégico para integrar as indústrias de defesa, com um apoio de três mil milhões de euros para Kiev.",
-     "at": "2026-12-17T13:45:48.000Z"
+     "t": "Buscas prosseguem em mina de carvão na Índia após explosão que matou 36 pessoas",
+     "url": "https://www.rtp.pt/noticias/mundo/buscas-prosseguem-em-mina-de-carvao-na-india-apos-explosao-que-matou-36-pessoas_n1786312",
+     "txt": "As operações de salvamento numa mina de carvão na Índia entraram hoje no sexto dia, após uma explosão de gás que provocou pelo menos 36 mortos, com mais de duas dezenas de trabalhadores presumivelmente presos no subsolo.",
+     "at": "2026-12-18T07:02:14.000Z"
     },
     {
-     "t": "Passo de gigante na deteção de mais de 50 tipos de cancro",
-     "url": "https://www.rtp.pt/noticias/mundo/passo-de-gigante-na-detecao-de-mais-de-50-tipos-de-cancro_v1786144",
-     "txt": "Um novo teste sanguíneo foi aprovado pela autoridade do medicamento norte-americano e tem uma taxa de fiabilidade elevada.",
-     "at": "2026-12-17T13:30:48.000Z"
+     "t": "Parlamento dos EUA acusa China de reforçar repressão de críticos no estrangeiro",
+     "url": "https://www.rtp.pt/noticias/mundo/parlamento-dos-eua-acusa-china-de-reforcar-repressao-de-criticos-no-estrangeiro_n1786310",
+     "txt": "O parlamento dos Estados Unidos (EUA) acusou a China de reforçar a repressão dos dissidentes políticos e dos críticos entre as comunidades no estrangeiro, assim como de concorrência desleal devido ao recurso ao trabalho forçado.",
+     "at": "2026-12-18T06:56:37.000Z"
     },
     {
-     "t": "Bruxelas multa TikTok em 1,91 mil milhões por design viciante que prejudica utilizadores",
-     "url": "https://www.rtp.pt/noticias/mundo/bruxelas-multa-tiktok-em-1-91-mil-milhoes-por-design-viciante-que-prejudica-utilizadores_n1786100",
-     "txt": "A Comissão Europeia aplicou hoje uma multa de 1,91 mil milhões de euros à plataforma chinesa TikTok devido ao design viciante, considerando-o prejudicial ao bem-estar físico e mental dos utilizadores, sobretudo dos menores e adultos vulneráveis.",
-     "at": "2026-12-17T11:20:56.000Z"
+     "t": "Irão anuncia que quatro petroleiros atingiram minas no estreito de Ormuz",
+     "url": "https://www.rtp.pt/noticias/mundo/irao-anuncia-que-quatro-petroleiros-atingiram-minas-no-estreito-de-ormuz_n1786303",
+     "txt": "A Guardas Revolucionária iraniana anunciou hoje que quatro petroleiros atingiram minas na quinta-feira no estreito de Ormuz, cujo controlo é reivindicado por Teerão, informou a agência oficial iraniana Irna.",
+     "at": "2026-12-18T06:23:22.000Z"
     }
    ]
   },
@@ -331,7 +350,7 @@
     {
      "t": "Outras visões sobre o turismo:  \"O turismo enquanto promotor do diálogo intercultural\"",
      "url": "https://www.ambitur.pt/outras-visoes-sobre-o-turismo-o-turismo-enquanto-promotor-do-dialogo-intercultural/",
-     "txt": "Num contexto em que o turismo é frequentemente associado à pressão sobre os territórios e às consequências para as comunidades locais, António Lacerda propõe um olhar para além dos indicadores económicos. Em mais um artigo de opinião, o autor destaca o papel da atividade turística na preservação do património, na valorização das culturas locais e, […] O conteúdo Outras visões sobre o turismo: \"O turismo enquanto promotor do diálogo intercultural\" aparece primeiro em Ambitur.",
+     "txt": "Num contexto em que o turismo é frequentemente associado à pressão sobre os territórios e às consequências para as comunidades locais, António Lacerda propõe um olhar para além dos indicadores económicos. Em mais um artigo de opinião, o autor destaca o papel da atividade turística na preservação do património, na valorização das culturas locais e, sobretudo, na promoção do diálogo intercultural. Defende ainda modelos de desenvolvimento turístico que envolvam diretamente as comunidades e garantam que os benefícios permaneçam nos territórios. O conteúdo Outras visões sobre o turismo: \"O turismo enquanto promotor do diálogo intercultural\" aparece primeiro em Ambitur.",
      "at": "2026-12-17T13:13:58.000Z"
     },
     {
@@ -375,6 +394,102 @@
   "fonte": "Net-Empregos",
   "total": 1000,
   "itens": [
+   {
+    "t": "Técnico de Manutenção | Palmela",
+    "url": "https://www.net-empregos.com/16379616/tecnico-de-manutencao-palmela/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Grupo EGOR&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Conservação / Manutenção / Técnica&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;h2&gt;&lt;strong&gt;Sobre a empresa&lt;/strong&gt;&lt;/h2&gt;&lt;p&gt;A The Bridge, by EGOR encontra-se a recrutar Técnico de Manutenção para inte",
+    "cat": "",
+    "loc": "Palmela",
+    "at": "2026-12-17T18:47:48.000Z"
+   },
+   {
+    "t": "Serralheiro Mecânico | Palmela",
+    "url": "https://www.net-empregos.com/16379613/serralheiro-mecanico-palmela/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Grupo EGOR&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; ( Todas as Zonas )&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;h2&gt;&lt;strong&gt;Sobre a empresa&lt;/strong&gt;&lt;/h2&gt;&lt;p&gt;A The Bridge, by EGOR encontra-se a recrutar um Serralheiro Mecânico, para empr",
+    "cat": "",
+    "loc": "Palmela",
+    "at": "2026-12-17T18:46:07.000Z"
+   },
+   {
+    "t": "Montador de Componentes e Estruturas | Palmela",
+    "url": "https://www.net-empregos.com/16379611/montador-de-componentes-e-estruturas-palmela/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Grupo EGOR&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Conservação / Manutenção / Técnica&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;h2&gt;&lt;strong&gt;Sobre a empresa&lt;/strong&gt;&lt;/h2&gt;&lt;p&gt;A The Bridge, by EGOR encontra-se a recrutar Montador de Componentes e Estru",
+    "cat": "",
+    "loc": "Palmela",
+    "at": "2026-12-17T18:46:07.000Z"
+   },
+   {
+    "t": "Técnico de Manutenção | Palmela",
+    "url": "https://www.net-empregos.com/16379610/tecnico-de-manutencao-palmela/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Grupo EGOR&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Conservação / Manutenção / Técnica&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;h2&gt;&lt;strong&gt;Sobre a empresa&lt;/strong&gt;&lt;/h2&gt;&lt;p&gt;A The Bridge, by EGOR encontra-se a recrutar Técnico de Manutenção para inte",
+    "cat": "",
+    "loc": "Palmela",
+    "at": "2026-12-17T18:46:07.000Z"
+   },
+   {
+    "t": "Manobrador de Máquinas - Melides (M/F/X)",
+    "url": "https://www.net-empregos.com/16379583/manobrador-de-maquinas-melides-m-f-x/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;EVOLVE&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Construção Civil&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;- Utilização de Mini Giratória em contexto de obra.\n\nPerfil:\n- Habilitações mínimas ao nível do 9 ano (preferencialmente 12 ano);\n- Certificado de Formação de 50 horas de M",
+    "cat": "",
+    "loc": "Melides",
+    "at": "2026-12-17T18:39:30.000Z"
+   },
+   {
+    "t": "Business Analyst",
+    "url": "https://www.net-empregos.com/16379544/business-analyst/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Adentis&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Informática ( Programação )&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Lisboa&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;Com 10 anos de exist&ecirc;ncia a n&iacute;vel nacional, contamos com mais de 200 colaboradores com o nosso ADN e posicionamo-nos no mercado com 3 ofert",
+    "cat": "",
+    "loc": "sines",
+    "at": "2026-12-17T18:10:22.000Z"
+   },
+   {
+    "t": "Chefe de Equipa (m/f) - Obra",
+    "url": "https://www.net-empregos.com/16379518/chefe-de-equipa-m-f-obra/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Zagope - Construções e Engenharia S.A.&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Construção Civil&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;A Zagope - Constru&ccedil;&otilde;es e Engenharia S.A., empresa multinacional, que atua no setor de engenharia e constru&ccedil;&at",
+    "cat": "",
+    "loc": "Setubal",
+    "at": "2026-12-17T18:10:24.000Z"
+   },
+   {
+    "t": "Encarregado de Obras de Arte (m/f)",
+    "url": "https://www.net-empregos.com/16379517/encarregado-de-obras-de-arte-m-f/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Zagope - Construções e Engenharia S.A.&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Construção Civil&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;A Zagope - Constru&ccedil;&otilde;es e Engenharia S.A., empresa multinacional, que atua no setor de engenharia e constru&ccedil;&at",
+    "cat": "",
+    "loc": "Setubal",
+    "at": "2026-12-17T18:10:24.000Z"
+   },
+   {
+    "t": "Operador de Movimentação de Resíduos | Sines [314-000022-1]",
+    "url": "https://www.net-empregos.com/16379489/operador-de-movimentacao-de-residuos-sines-314-000022-1/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Adecco - Recursos Humanos&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Serviços Técnicos&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Possui flexibilidade e disponibilidade para desempenhar funções em ambiente industrial?\n\nEstamos a recrutar para a função de Operador de Movimentação de",
+    "cat": "",
+    "loc": "Sines",
+    "at": "2026-12-17T17:57:51.000Z"
+   },
+   {
+    "t": "Gerente de Loja | Sines [314-000015-1]",
+    "url": "https://www.net-empregos.com/16379488/gerente-de-loja-sines-314-000015-1/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Adecco - Recursos Humanos&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Hotelaria / Turismo&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Procura um novo desafio na área da restauração?\nTem paixão por liderar equipas?\n\nEntão esta oportunidade pode ser sua!!!\n\nTemos uma vaga disponível pa",
+    "cat": "",
+    "loc": "Sines",
+    "at": "2026-12-17T17:57:51.000Z"
+   },
+   {
+    "t": "Account Manager | Margem Sul [246-000317-1]",
+    "url": "https://www.net-empregos.com/16379475/account-manager-margem-sul-246-000317-1/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Adecco - Recursos Humanos&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Comercial / Vendas&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Queres fazer parte de uma empresa líder e crescer na área comercial? Esta oportunidade é para ti!\n\nImagina integrar uma organização de referência na di",
+    "cat": "",
+    "loc": "Setubal",
+    "at": "2026-12-17T17:57:51.000Z"
+   },
+   {
+    "t": "Team Leader Vendas | Alcochete [246-000242-1]",
+    "url": "https://www.net-empregos.com/16379468/team-leader-vendas-alcochete-246-000242-1/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Adecco - Recursos Humanos&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Comercial / Vendas&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Queres liderar equipas e fazer a diferença no terreno? Temos o desafio certo para ti!\n\nImagina fazer parte de uma empresa líder na distribuição , com f",
+    "cat": "",
+    "loc": "Alcochete",
+    "at": "2026-12-17T17:57:51.000Z"
+   },
    {
     "t": "Dispatch Technician- Técnico de Monitorização de Redes [Palmela]",
     "url": "https://www.net-empregos.com/16379359/dispatch-technician-tecnico-de-monitorizacao-de-redes-palmela/",
@@ -562,7 +677,7 @@
    {
     "t": "Motorista de Ligeiros para Distribuição (M/F) - Palmela-Setúbal",
     "url": "https://www.net-empregos.com/16379106/motorista-de-ligeiros-para-distribuicao-m-f-palmela-setubal/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;FLORIDO BRAGADESTE FERREIRA E FILHOS LDA&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Construção Civil&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;A empresa Flórido Bragadeste Ferreira e Filhos, Lda, é uma emprea com mais de 70 anos, que vende e faz entrega de produtos para construção",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;FLORIDO BRAGADESTE FERREIRA E FILHOS LDA&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Construção Civil&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;A empresa Flórido Bragadeste Ferreira e Filhos, Lda, é uma emprea com mais de 70 anos, que vende e faz entrega de produtos para construção",
     "cat": "",
     "loc": "Palmela",
     "at": "2026-12-17T16:19:34.000Z"
@@ -618,10 +733,10 @@
    {
     "t": "MTM Expert Industrial Engineer",
     "url": "https://www.net-empregos.com/16378892/mtm-expert-industrial-engineer/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;SAS AUTOSYSTEMTECHNIK DE PORTUGAL, UNIPESSOAL LDA&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Engenharia ( Mecanica )&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;O Motherson Group é um dos 21 maiores fornecedores de soluções de sistemas completos e de maior crescimento do mundo para ",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;SAS AUTOSYSTEMTECHNIK DE PORTUGAL, UNIPESSOAL LDA&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Engenharia ( Mecanica )&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;O Motherson Group é um dos 21 maiores fornecedores de soluções de sistemas completos e de maior crescimento do mundo para ",
     "cat": "",
     "loc": "Setubal",
-    "at": "2026-12-17T15:56:22.000Z"
+    "at": "2026-12-17T15:52:41.000Z"
    },
    {
     "t": "Analista de Business Intelligence (júnior) - Porto",
@@ -658,7 +773,7 @@
    {
     "t": "Jardineiro para quinta a tempo inteiro",
     "url": "https://www.net-empregos.com/16378794/jardineiro-para-quinta-a-tempo-inteiro/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;INORM - PRODUÇÃO DE PUBLICIDADE, LDA&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Agricultura / Florestas / Pescas&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Jardineiro(a) a Tempo Inteiro para Quinta na Sobreda/Charneca da Caparica\n\nDescrição da Função:\n\nEstamos à procura de um(a) ja",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;INORM - PRODUÇÃO DE PUBLICIDADE, LDA&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Agricultura / Florestas / Pescas&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Jardineiro(a) a Tempo Inteiro para Quinta na Sobreda/Charneca da Caparica\n\nDescrição da Função:\n\nEstamos à procura de um(a) ja",
     "cat": "",
     "loc": "Setubal",
     "at": "2026-12-17T15:36:23.000Z"
@@ -690,18 +805,10 @@
    {
     "t": "Técnico de  Protese Dentária - ALMADA",
     "url": "https://www.net-empregos.com/16378707/tecnico-de-protese-dentaria-almada/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;TEDESCO TRISTAO UNIPESSOAL LDA&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Saúde / Medicina / Enfermagem&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Lisboa&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Estamos a contratar Técnico de  Protese Dentária para Nosso Laboratório de Prótese Dentária!\nEspecialista e experiencia com ACRILICOS e ",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;TEDESCO TRISTAO UNIPESSOAL LDA&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Saúde / Medicina / Enfermagem&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Lisboa&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Estamos a contratar Técnico de  Protese Dentária para Nosso Laboratório de Prótese Dentária!\nEspecialista e experiencia com ACRILICOS e ",
     "cat": "",
     "loc": "ALMADA",
-    "at": "2026-12-17T15:25:15.000Z"
-   },
-   {
-    "t": "German Customer Care Advisor - Remote in Portugal",
-    "url": "https://www.net-empregos.com/16378698/german-customer-care-advisor-remote-in-portugal/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Recruityard&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Call Center / Help Desk&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; ( Todas as Zonas )&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;Interested in digital advertising and helping businesses succeed online? Were hiring German-speaking Customer Support Agents to support busi",
-    "cat": "",
-    "loc": "sines",
-    "at": "2026-12-17T15:25:47.000Z"
+    "at": "2026-12-17T15:19:35.000Z"
    },
    {
     "t": "Operador de Armazém",
@@ -714,7 +821,7 @@
    {
     "t": "Rececionista de 2 (M/F)  Resort Praia do Sal em Alcochete",
     "url": "https://www.net-empregos.com/16378684/rececionista-de-2-m-f-resort-praia-do-sal-em-alcochete/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Praia do Sal Resort&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Hotelaria / Turismo&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;O  Resort Praia do Sal, em Alcochete,  procura um(a) Rececionista de 2 para integrar a sua equipa de Front Office.\nProcuramos profissionais com experiência ",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Praia do Sal Resort&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Hotelaria / Turismo&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;O  Resort Praia do Sal, em Alcochete,  procura um(a) Rececionista de 2 para integrar a sua equipa de Front Office.\nProcuramos profissionais com experiência ",
     "cat": "",
     "loc": "Alcochete",
     "at": "2026-12-17T15:14:30.000Z"
@@ -722,7 +829,7 @@
    {
     "t": "Tecnico de Energias Renováveis (fotovoltaico)",
     "url": "https://www.net-empregos.com/16378671/tecnico-de-energias-renovaveis-fotovoltaico/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Conforenergy - Energias Renováveis e Climatização&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Conservação / Manutenção / Técnica&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt; A Conforenergy é uma empresa que existe desde 2005 para responder à crescente procura de Energias Renováveis. ",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Conforenergy - Energias Renováveis e Climatização&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Conservação / Manutenção / Técnica&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;18-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt; A Conforenergy é uma empresa que existe desde 2005 para responder à crescente procura de Energias Renováveis. ",
     "cat": "",
     "loc": "Setubal",
     "at": "2026-12-17T15:59:32.000Z"
@@ -733,15 +840,15 @@
     "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Ambigroup, S. G. P. S., S. A.&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Conservação / Manutenção / Técnica&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Ajudante de Electricista - Seixal\n\nPrincipais Responsabilidades:\n- Auxílio nas tarefas de eletricista;\n- Arrumação e organização do",
     "cat": "",
     "loc": "Seixal",
-    "at": "2026-12-17T16:36:39.000Z"
+    "at": "2026-12-17T18:11:01.000Z"
    },
    {
     "t": "Técnico de Segurança Contra Incêndio em Edifícios (M/F/D) - Palmela",
     "url": "https://www.net-empregos.com/16378648/tecnico-de-seguranca-contra-incendio-em-edificios-m-f-d-palmela/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Acciona Facility Services&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Conservação / Manutenção / Técnica&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt; Estamos a recrutar!\n\nA ACCIONA está a recrutar:\nTécnico de Segurança Contra Incêndio em Edifícios \n\n Local de trabalho: Palmela, com",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Acciona Facility Services&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Conservação / Manutenção / Técnica&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt; Estamos a recrutar!\n\nA ACCIONA está a recrutar:\nTécnico de Segurança Contra Incêndio em Edifícios \n\n Local de trabalho: Palmela\n\n️ ",
     "cat": "",
     "loc": "Palmela",
-    "at": "2026-12-17T15:23:20.000Z"
+    "at": "2026-12-17T18:10:29.000Z"
    },
    {
     "t": "Tecnico Segurança Trabalho - Setubal",
@@ -754,10 +861,10 @@
    {
     "t": "Coordenador de Segurança Contra Incêndio em Edifícios (M/F/D) - Palmela",
     "url": "https://www.net-empregos.com/16378639/coordenador-de-seguranca-contra-incendio-em-edificios-m-f-d-palmela/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Acciona Facility Services&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Conservação / Manutenção / Técnica&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt; Estamos a recrutar!\n\nA ACCIONA está a recrutar:\nCoordenador de Segurança Contra Incêndio em Edifícios \n\n Local de trabalho: Palmela,",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Acciona Facility Services&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Conservação / Manutenção / Técnica&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt; Estamos a recrutar!\n\nA ACCIONA está a recrutar:\nCoordenador de Segurança Contra Incêndio em Edifícios \n\n Local de trabalho: Palmela\n",
     "cat": "",
     "loc": "Palmela",
-    "at": "2026-12-17T15:03:42.000Z"
+    "at": "2026-12-17T18:10:29.000Z"
    },
    {
     "t": "Preparador / Desenhador de Construção Metálica / Metalomecânica zona Montijo",
@@ -870,102 +977,6 @@
     "cat": "",
     "loc": "Palmela",
     "at": "2026-12-17T14:56:39.000Z"
-   },
-   {
-    "t": "Business developer- mercado francês",
-    "url": "https://www.net-empregos.com/16378454/business-developer-mercado-frances/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Randstad Portugal&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Comercial / Vendas&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Braga&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;A Randstad é a empresa mundial líder em talentos. Trabalhamos diariamente para encontrar as melhores oportunidades para os nossos candidatos, ajudando-os a alcan",
-    "cat": "",
-    "loc": "sines",
-    "at": "2026-12-17T14:34:48.000Z"
-   },
-   {
-    "t": "Senior Business Developer (Applications)",
-    "url": "https://www.net-empregos.com/16378416/senior-business-developer-applications/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Dellent&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Informática ( Programação )&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Lisboa&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Imagina fazer parte de uma equipa que transforma a forma como as empresas inovam no mundo digital. Neste desafio vais trabalhar com a cloud, cibersegurança ou in",
-    "cat": "",
-    "loc": "sines",
-    "at": "2026-12-17T14:30:44.000Z"
-   },
-   {
-    "t": "Motorista de Veículos Pesados de Mercadorias (M/F) - Almeirim",
-    "url": "https://www.net-empregos.com/16378399/motorista-de-veiculos-pesados-de-mercadorias-m-f-almeirim/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;FSP TRANSPORTES, UNIPESSOAL LDA&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Empresa do setor dos transportes encontra-se a recrutar Motorista de Transportes para integrar a sua equipa na zona de Almeirim.\n\nRequisitos",
-    "cat": "",
-    "loc": "Setubal",
-    "at": "2026-12-17T14:25:43.000Z"
-   },
-   {
-    "t": "Motorista de Veículos Pesados de Mercadorias (M/F) - Palmela",
-    "url": "https://www.net-empregos.com/16378398/motorista-de-veiculos-pesados-de-mercadorias-m-f-palmela/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;FSP TRANSPORTES, UNIPESSOAL LDA&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Empresa do setor dos transportes encontra-se a recrutar Motorista de Transportes para integrar a sua equipa.\n\nRequisitos:\n\n-Sentido de respo",
-    "cat": "",
-    "loc": "Palmela",
-    "at": "2026-12-17T14:25:43.000Z"
-   },
-   {
-    "t": "Farmacêutico Recém-Licenciado - Montijo - Sem Serviços",
-    "url": "https://www.net-empregos.com/16378388/farmaceutico-recem-licenciado-montijo-sem-servicos/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Be.Great Consulting/Be.Great Pharma&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Farmácia / Biotecnologia&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Procuramos um Farmacêutico recém-licenciado, com criatividade e vontade de aprender, para integrar uma farmácia dinâmica, com forte apo",
-    "cat": "",
-    "loc": "Montijo",
-    "at": "2026-12-17T14:27:27.000Z"
-   },
-   {
-    "t": "Motorista de Ligeiros (M/F/X)",
-    "url": "https://www.net-empregos.com/16378357/motorista-de-ligeiros-m-f-x/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Randstad Portugal&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;A Randstad é a empresa mundial líder em talentos. Trabalhamos diariamente para encontrar as melhores oportunidades para os nossos candidatos, ajudando-os ",
-    "cat": "",
-    "loc": "Setubal",
-    "at": "2026-12-17T14:34:48.000Z"
-   },
-   {
-    "t": "Técnico de Produção",
-    "url": "https://www.net-empregos.com/16378341/tecnico-de-producao/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Gi Group&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;&lt;strong&gt;Técnico de Produção - Palmela &lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt;Estamos a recrutar Técnico de Produção (M/F/D), para empresa do setor automóve",
-    "cat": "",
-    "loc": "Setubal",
-    "at": "2026-12-17T12:59:09.000Z"
-   },
-   {
-    "t": "Técnico de Eletrónica",
-    "url": "https://www.net-empregos.com/16378339/tecnico-de-eletronica/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Gi Group&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;&lt;strong&gt;Técnico de Eletrónica - Palmela&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt; &lt;/p&gt;\n&lt;p&gt;Estamos a recrutar Técnicos de Eletrónica (M/F/D) para e",
-    "cat": "",
-    "loc": "Setubal",
-    "at": "2026-12-17T12:58:45.000Z"
-   },
-   {
-    "t": "Técnico de Mecatrónica",
-    "url": "https://www.net-empregos.com/16378337/tecnico-de-mecatronica/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Gi Group&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;&lt;strong&gt;Técnico de Mecatrónica - Palmela&lt;/strong&gt;&lt;/p&gt;\n&lt;p&gt; &lt;/p&gt;\n&lt;p&gt;Estamos a recrutar Técnico de Mecatrónica (M/F/D) para ",
-    "cat": "",
-    "loc": "Setubal",
-    "at": "2026-12-17T12:58:45.000Z"
-   },
-   {
-    "t": "Distribuidor com carta de LIGEIROS/PESADOS - Sines",
-    "url": "https://www.net-empregos.com/16378332/distribuidor-com-carta-de-ligeiros-pesados-sines/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Frimarc SA&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Frimarc SA, empresa no Ramo Alimentar há mais de 25 anos. \n\nValores: O nosso profissionalismo e paixão pelos nossos produtos são os nossos principais pontos fort",
-    "cat": "",
-    "loc": "Sines",
-    "at": "2026-12-17T12:57:36.000Z"
-   },
-   {
-    "t": "Repositor/a Armazém Diurno/Noturno - Sines",
-    "url": "https://www.net-empregos.com/16378331/repositor-a-armazem-diurno-noturno-sines/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Frimarc SA&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Transportes / Logística&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Frimarc SA, empresa no Ramo Alimentar há mais de 25 anos. \n\nValores: O nosso profissionalismo e paixão pelos nossos produtos são os nossos principais pontos fort",
-    "cat": "",
-    "loc": "Sines",
-    "at": "2026-12-17T12:57:36.000Z"
-   },
-   {
-    "t": "Técnico de Automação/Robótica",
-    "url": "https://www.net-empregos.com/16378329/tecnico-de-automacao-robotica/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Gi Group&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;17-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;&lt;strong&gt;Técnico de Automação/Robótica&lt;/strong&gt; - Palmela&lt;/p&gt;\n&lt;p&gt; &lt;/p&gt;\n&lt;p&gt;Estamos a recrutar Técnicos de Automação/Robótic",
-    "cat": "",
-    "loc": "Setubal",
-    "at": "2026-12-17T12:56:20.000Z"
    }
   ]
  },
@@ -976,7 +987,7 @@
     "tipo": "Agitação Marítima",
     "nivel": "red",
     "de": "2026-12-19T18:00:00",
-    "ate": "2026-12-20T07:00:00",
+    "ate": "2026-12-20T18:00:00",
     "txt": "Ondas de noroeste com 7 a 8 metros e período de pico entre 15 e 16 segundos, que poderão atingir até 18 metros de altura máxima."
    },
    {
@@ -985,6 +996,13 @@
     "de": "2026-12-18T18:00:00",
     "ate": "2026-12-19T18:00:00",
     "txt": "Ondas de noroeste com 4 a 5 metros e período de pico entre 12 e 14 segundos."
+   },
+   {
+    "tipo": "Vento",
+    "nivel": "yellow",
+    "de": "2026-12-19T12:00:00",
+    "ate": "2026-12-19T21:00:00",
+    "txt": "Vento forte do quadrante oeste, com rajadas até 75 km/h no litoral."
    }
   ]
  },
@@ -1039,6 +1057,10 @@
    [
     "2026-12-17",
     1.987
+   ],
+   [
+    "2026-12-18",
+    1.989
    ]
   ],
   "gasolina": [
@@ -1081,6 +1103,10 @@
    [
     "2026-12-17",
     1.881
+   ],
+   [
+    "2026-12-18",
+    1.88
    ]
   ]
  }
