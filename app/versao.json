@@ -1,7 +1,7 @@
 {
  "versao": "1.4.122",
  "ficheiro": "index.html",
- "sha256": "29ad1af142317e2a4f25e2b207e405384dcd10b77b676888826f6b9a6d4437c9",
+ "sha256": "0e45efae116f469e35540e829f627feaf8b2a8ed59e00bfc60d07c76a74ee636",
  "novidades": "Cabeçalho curto, Hoje com hábitos, Olá limpo, calendário de pagamentos novo.",
  "itens": [
   {
@@ -870,7 +870,7 @@
     {
      "ic": "🎉",
      "t": "Épocas e datas",
-     "d": "20 dias antes do Natal, Páscoa e outras datas a app veste-se de festa, com sugestões, o Puff a condizer e mensagens felizes. Pergunta primeiro e respeita a tua fé."
+     "d": "20 dias antes do Natal, Páscoa e outras datas a app veste-se de festa, com sugestões, o teu mascote a condizer e mensagens felizes. Pergunta primeiro e respeita a tua fé."
     },
     {
      "ic": "🖥️",
@@ -1077,7 +1077,7 @@
     {
      "ic": "⭐",
      "t": "Um só nível",
-     "d": "O nível do perfil e o do Puff passam a ser o mesmo (pontos dos últimos 30 dias, explicados no cartão do Puff)."
+     "d": "O nível do perfil e o do mascote passam a ser o mesmo (pontos dos últimos 30 dias, explicados no cartão do mascote)."
     },
     {
      "ic": "🌗",
@@ -1218,7 +1218,7 @@
   {
    "v": "1.4.70",
    "data": "08/12/2026",
-   "t": "Ligar o computador, widget com 4 modos, Definições arrumadas e Puff explicado.",
+   "t": "Ligar o computador, widget com 4 modos, Definições arrumadas e mascote explicado.",
    "itens": [
     {
      "ic": "💻",
@@ -1228,7 +1228,7 @@
     {
      "ic": "📲",
      "t": "Widget com 4 modos",
-     "d": "Dia, Dinheiro, Hábitos e Puff, ou Automático. KWGT passou para «Avançado»."
+     "d": "Dia, Dinheiro, Hábitos e mascote, ou Automático. KWGT passou para «Avançado»."
     },
     {
      "ic": "🗂",
@@ -1237,7 +1237,7 @@
     },
     {
      "ic": "🐹",
-     "t": "Cartão do Puff explicado",
+     "t": "Cartão do mascote explicado",
      "d": "Diz porque está feliz ou preocupado, quantos pontos faltam e de onde vêm."
     },
     {
@@ -1416,7 +1416,7 @@
     {
      "ic": "🐹",
      "t": "O teu mascote",
-     "d": "O Puff substitui o Zeni: escolhe animal, nome, cor, acessório ou foto tua. Sobe de nível com hábitos, humor, dias sem gastar e o limite."
+     "d": "O mascote substitui o Zeni: escolhe animal, nome, cor, acessório ou foto tua. Sobe de nível com hábitos, humor, dias sem gastar e o limite."
     },
     {
      "ic": "📊",
