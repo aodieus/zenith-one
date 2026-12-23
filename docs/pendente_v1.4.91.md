@@ -1,6 +1,6 @@
 # Zenith One — v1.4.91 (uma só versão, tudo junto)
 
-Pedido do Diego (12/12/2026). Entregar TUDO numa única versão, testada a fundo (app + web, com os dados dele).
+Pedido do utilizador (12/12/2026). Entregar TUDO numa única versão, testada a fundo (app + web, com os dados dele).
 
 ## Rotina
 - [ ] Tirar o cartão «🧹 X tarefas repetidas» e o «Tarefas repetidas · N» da Rotina. Deixar só o bloco «O meu dia».
@@ -34,10 +34,10 @@ Pedido do Diego (12/12/2026). Entregar TUDO numa única versão, testada a fundo
 ## Outros
 - [ ] Rodapé da web: não dizer «só neste navegador» com sincronização ligada.
 - [ ] Definições: dois 🎨 lado a lado; «Épocas e datas … · 2» confuso; «Cor da app» sem resumo.
-- [ ] Datas: português = dd/mm/aaaa; inglês = formato inglês (confirmado pelo Diego).
+- [ ] Datas: português = dd/mm/aaaa; inglês = formato inglês (confirmado pelo utilizador).
 - [ ] Perguntar: esconder «O meu sistema» / «Os meus princípios» a novos utilizadores?
 
-## Ordem aprovada pelo Diego
+## Ordem aprovada pelo utilizador
 Fase A (estabilidade) → Fase B (design com esboço aprovado: Início dashboard, Natal/épocas, Definições e relatórios) → Fase C (Rotina «O meu dia» afinada). Tudo entregue numa única versão.
 
 ## Revisão de duplicados (12/12) — propostas, nada removido sem aval
@@ -59,15 +59,15 @@ Fase A (estabilidade) → Fase B (design com esboço aprovado: Início dashboard
 
 ## Urgente (12/12 01:39) — sincronização
 - [ ] «Não consegui sincronizar: GitHub 422» e a app trava. Ficheiro sync/zenith.json.enc > 1 MB: cada sincronização cifra/decifra tudo no ecrã principal (trava) e o envio é recusado (422). Corrigir: enviar só se mudou, cifrar fora do ecrã principal (Worker), ficheiro mais pequeno (sem fotos/base64 grandes), obter sha certo para ficheiros > 1 MB e tentar de novo em conflito.
-- Diego ficou na 1.4.88 com a sincronização desligada até à 1.4.91.
+- O utilizador ficou na 1.4.88 com a sincronização desligada até à 1.4.91.
 
 ## 12/12 02:00 — estado
-- Diego instalou a 1.4.91b (só no AppMint; repositório/web continuam na 1.4.90): guardar voltou a funcionar. Causa: savGoals com histórico repetido (32 MB) por causa da sincronização.
+- O utilizador instalou a 1.4.91b (só no AppMint; repositório/web continuam na 1.4.90): guardar voltou a funcionar. Causa: savGoals com histórico repetido (32 MB) por causa da sincronização.
 - Corrigir na origem: o merge da sincronização não pode duplicar o histórico das metas (KEYF «name+history»).
-- Publicar a 1.4.91b no repositório (envio bloqueado pela verificação de segurança; o Diego tem de pedir).
+- Publicar a 1.4.91b no repositório (envio bloqueado pela verificação de segurança; o utilizador tem de pedir).
 - [ ] Definições: a ordem dos quadrados muda de cada vez (ex.: «Sincronizar entre aparelhos» às vezes 1.º, 3.º ou último). Ordem fixa.
 - [ ] «Criar cópia agora»: a lista demora a aparecer.
 
-## 12/12 20:05 — decisões novas do Diego
+## 12/12 20:05 — decisões novas do utilizador
 - A versão web só funciona com a APP instalada. Definições de backup e afins vêm sempre da APP. A web NÃO cria backups.
 - Depois da 1.4.92: análise financeira dentro da app (como a que faz com o Claude ao enviar o backup). Esboço + perguntas antes de construir.
