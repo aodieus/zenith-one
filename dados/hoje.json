@@ -1,22 +1,22 @@
 {
  "v": 1,
- "at": "2026-12-25T07:26:49.030Z",
+ "at": "2026-12-25T17:24:59.378Z",
  "fontes": {
   "combustiveis": {
    "ok": true,
-   "ms": 890
+   "ms": 889
   },
   "previsao": {
    "ok": true,
-   "ms": 422
+   "ms": 414
   },
   "mercados": {
    "ok": true,
-   "ms": 315
+   "ms": 373
   },
   "cambios": {
    "ok": true,
-   "ms": 218
+   "ms": 77
   },
   "euribor": {
    "ok": false,
@@ -24,43 +24,43 @@
   },
   "inflacao": {
    "ok": true,
-   "ms": 672
+   "ms": 721
   },
   "dormidas": {
    "ok": true,
-   "ms": 141
+   "ms": 126
   },
   "rss:portugal": {
    "ok": true,
-   "ms": 576
+   "ms": 714
   },
   "rss:economia": {
    "ok": true,
-   "ms": 529
+   "ms": 357
   },
   "rss:mundo": {
    "ok": true,
-   "ms": 101
+   "ms": 111
   },
   "rss:hotelaria": {
    "ok": true,
-   "ms": 540
+   "ms": 522
   },
   "emprego": {
    "ok": true,
-   "ms": 3697
+   "ms": 3531
   },
   "ipma": {
    "ok": true,
-   "ms": 683
+   "ms": 524
   },
   "renda": {
    "ok": true,
-   "ms": 790
+   "ms": 793
   },
   "eventos": {
    "ok": true,
-   "ms": 7862
+   "ms": 8226
   }
  },
  "combustiveis": {
@@ -95,7 +95,7 @@
      "at": "2026-12-21 11:20"
     }
    ],
-   "semana": 0.002
+   "semana": 0.005
   },
   "gasolina": {
    "media": 1.881,
@@ -125,7 +125,7 @@
      "at": "2026-12-22 20:10"
     }
    ],
-   "semana": 0.001
+   "semana": 0
   }
  },
  "mercados": [
@@ -172,10 +172,10 @@
   {
    "s": "BTC-EUR",
    "n": "Bitcoin",
-   "v": 46400,
-   "d": 1.03,
+   "v": 46294.52,
+   "d": 0.8,
    "moeda": "EUR",
-   "at": "2026-12-25T07:26:44.000Z"
+   "at": "2026-12-25T17:24:55.000Z"
   }
  ],
  "cambios": [
@@ -221,34 +221,34 @@
    "url": "https://www.rtp.pt/noticias/rss/pais",
    "itens": [
     {
-     "t": "Ceias solidárias. Iniciativas individuais chegam a centenas de pessoas",
-     "url": "https://www.rtp.pt/noticias/pais/ceias-solidarias-iniciativas-individuais-chegam-a-centenas-de-pessoas_v1787670",
-     "txt": "De Paços de Ferreira a Quarteira a iniciativa de uma única pessoa chega agora a centenas de outros. A noite de natal de algumas famílias passou a ser partilhada agora com pessoas que não têm ninguém e com quem não tem casa ou possibilidade de ter uma ceia de natal digna.&lt;br /&gt;",
-     "at": "2026-12-24T20:36:49.000Z"
+     "t": "Buscas Póvoa Varzim. Jovem desaparecido na praia de Pedras Negras",
+     "url": "https://www.rtp.pt/noticias/pais/buscas-povoa-varzim-jovem-desaparecido-na-praia-de-pedras-negras_n1787743",
+     "txt": "Um jovem de 23 anos desapareceu, esta sexta-feira, na Praia de Pedras Negras na Póvoa de Varzim. De acordo com o Comando Distrital de Operações de Socorro, estava acompanhado por outro que foi resgatado e levado para o hospital.",
+     "at": "2026-12-25T16:46:31.000Z"
     },
     {
-     "t": "Encomendas de Natal. Milhares de compras sobrecarregam distribuidores",
-     "url": "https://www.rtp.pt/noticias/pais/encomendas-de-natal-milhares-de-compras-sobrecarregam-distribuidores_v1787668",
-     "txt": "Nesta altura do ano, milhares de encomendas sobrecarregam as distribuidoras. Houve um aumento de 40 por cento e uma contratação de mais trabalhadores para que tudo chegue a tempo e horas nesta época das festas.",
-     "at": "2026-12-24T20:31:50.000Z"
+     "t": "Patriarca de Lisboa alerta para o aumento das situações de pobreza na capital",
+     "url": "https://www.rtp.pt/noticias/pais/patriarca-de-lisboa-alerta-para-o-aumento-das-situacoes-de-pobreza-na-capital_n1787739",
+     "txt": "O patriarca de Lisboa alertou hoje para o aumento das situações de pobreza nesta diocese, sobretudo de trabalhadores a quem o salário não chega, reformados que não têm o suficiente para as despesas e de toxicodependentes.",
+     "at": "2026-12-25T15:19:18.000Z"
     },
     {
-     "t": "Véspera de Natal. Lojas e mercados cheios para as últimas compras",
-     "url": "https://www.rtp.pt/noticias/pais/vespera-de-natal-lojas-e-mercados-cheios-para-as-ultimas-compras_v1787667",
-     "txt": "É uma tradição dos portugueses: por todo o país, muitas pessoas aproveitaram até ao último minuto para fazer as ultimas compras de Natal.&lt;br /&gt;",
-     "at": "2026-12-24T20:28:49.000Z"
+     "t": "Bispo de Angra afirma que paz tem origem em Deus e não apenas de tratados humanos",
+     "url": "https://www.rtp.pt/noticias/pais/bispo-de-angra-afirma-que-paz-tem-origem-em-deus-e-nao-apenas-de-tratados-humanos_n1787732",
+     "txt": "O bispo de Angra, Armando Esteves Domingues, afirmou hoje na homilia de Natal que num contexto mundial marcado por conflitos, sofrimento, insegurança e profundas incertezas, a verdadeira paz \"não nasce apenas de tratados humanos\", mas tem origem em Deus.",
+     "at": "2026-12-25T15:18:40.000Z"
     },
     {
-     "t": "Cibersegurança. Vários ataques informáticos confirmados nos últimos dias",
-     "url": "https://www.rtp.pt/noticias/pais/ciberseguranca-varios-ataques-informaticos-confirmados-nos-ultimos-dias_v1787666",
-     "txt": "Desde quarta-feira, foram confirmados vários ataques informáticos, desde Endesa, empresa de águas de Leiria, IKEA, ou o Banco Credibom.",
-     "at": "2026-12-24T20:26:49.000Z"
+     "t": "Um presépio por lugar. Iniciativa quer incentivar moradores a conviver",
+     "url": "https://www.rtp.pt/noticias/pais/um-presepio-por-lugar-iniciativa-quer-incentivar-moradores-a-conviver_v1787736",
+     "txt": "Há um presépio em cada lugar da freguesia de Laúndos, na Póvoa de Varzim.",
+     "at": "2026-12-25T14:35:49.000Z"
     },
     {
-     "t": "Pressão urgências. Ministra admite que Amadora-Sintra precisa de atenção por parte do Governo",
-     "url": "https://www.rtp.pt/noticias/pais/pressao-urgencias-ministra-admite-que-amadora-sintra-precisa-de-atencao-por-parte-do-governo_n1787656",
-     "txt": "De visita ao Hospital de Amadora-Sintra, a ministra da Saúde admitiu que os constrangimentos nos serviços de urgência nas áreas de ginecologia-obstetrícia e pediatria nesta época natalícia serão os mesmos dos do ano passado.",
-     "at": "2026-12-24T18:25:53.000Z"
+     "t": "Natal em Monchique. Novo circo francês atua até 3 de janeiro",
+     "url": "https://www.rtp.pt/noticias/pais/natal-em-monchique-novo-circo-frances-atua-ate-3-de-janeiro_v1787734",
+     "txt": "O novo circo, ou circo contemporâneo, é uma das atrações de Natal em vários países.",
+     "at": "2026-12-25T14:32:49.000Z"
     }
    ]
   },
@@ -257,34 +257,34 @@
    "url": "https://eco.sapo.pt/feed/",
    "itens": [
     {
-     "t": "Certidão para nacionalidade já pode ser pedida online",
-     "url": "https://eco.sapo.pt/2026/12/24/certidao-da-aima-para-nacionalidade-portuguesa-ja-pode-ser-pedida-online/",
-     "txt": "Os cidadãos estrangeiros que pretendam pedir a nacionalidade portuguesa já podem solicitar pela Internet a certidão que comprova os períodos de residência legal em Portugal.",
-     "at": "2026-12-24T15:28:50.000Z"
+     "t": "Rei Carlos III pede que não se deixe a IA ofuscar humanidade",
+     "url": "https://eco.sapo.pt/2026/12/25/rei-carlos-iii-pede-que-nao-se-deixe-a-ia-ofuscar-humanidade/",
+     "txt": "O rei de Inglaterra apelou a que não se deixe que os avanços tecnológicos \"ofusquem\" a humanidade, numa mensagem de Natal em que abordou as mudanças provocadas pela IA e as preocupações que suscitam.",
+     "at": "2026-12-25T16:42:40.000Z"
     },
     {
-     "t": "Zelensky acusa Rússia de violar cessar-fogo de Natal",
-     "url": "https://eco.sapo.pt/2026/12/24/zelensky-acusa-russia-de-violar-cessar-fogo-de-natal/",
-     "txt": "As declarações do líder ucraniano surgem depois de a Rússia acusar também a Ucrânia de ter violado 346 vezes o cessar-fogo acordado entre os dois países.",
-     "at": "2026-12-24T14:54:19.000Z"
+     "t": "UE alerta para \"preocupante\" violação do espaço aéreo",
+     "url": "https://eco.sapo.pt/2026/12/25/bruxelas-alerta-para-preocupante-violacao-do-espaco-aereo-europeu-no-natal/",
+     "txt": "A presidente da Comissão Europeia posicionou-se ao lado da Finlândia após ser confirmado que um míssil com explosivos, \"provavelmente proveniente\" da Rússia, sobrevoou o território finlandês.",
+     "at": "2026-12-25T16:24:38.000Z"
     },
     {
-     "t": "Governo autoriza recrutamento de 550 oficiais de justiça",
-     "url": "https://eco.sapo.pt/2026/12/24/governo-autoriza-recrutamento-de-550-oficiais-de-justica/",
-     "txt": "A autorização foi concedida pelo ministro de Estado e das Finanças, na quarta-feira, e, segundo o Ministério da Justiça, os trabalhos preparatórios para a abertura dos concursos já foram iniciados.",
-     "at": "2026-12-24T14:38:40.000Z"
+     "t": "A publicidade de Natal em Portugal reunida à mesa",
+     "url": "https://eco.sapo.pt/2026/12/25/a-publicidade-de-natal-em-portugal-reunida-a-mesa/",
+     "txt": "Das telecomunicações ao retalho alimentar e tecnológico, o +M reuniu 10 campanhas natalícias e as respetivas visualizações no YouTube.",
+     "at": "2026-12-25T16:00:28.000Z"
     },
     {
-     "t": "PS critica \"frieza do Governo\" e promete lutar por IVA Zero",
-     "url": "https://eco.sapo.pt/2026/12/24/lider-do-ps-critica-frieza-do-governo-e-promete-lutar-por-iva-zero/",
-     "txt": "O secretário-geral do PS criticou a \"frieza do Governo\" que tornou \"este Natal mais difícil\" para muitos portugueses e garantiu que vai continuar a bater-se por propostas como o IVA Zero.",
-     "at": "2026-12-24T14:21:00.000Z"
+     "t": "China quer fazer 8 novas missões espaciais em 2027",
+     "url": "https://eco.sapo.pt/2026/12/25/china-quer-fazer-oito-novas-missoes-espaciais-em-2027-e-explorar-polo-sul-da-lua/",
+     "txt": "O plano é que uma das missões seja ao polo sul da Lua para suceder à Chang'e-6, que em 2024 se tornou a primeira a recolher amostras do lado oculto do satélite natural da Terra.",
+     "at": "2026-12-25T15:37:04.000Z"
     },
     {
-     "t": "Quinta do Sampayo reduz peso das garrafas para poupar",
-     "url": "https://eco.sapo.pt/2026/12/24/quinta-do-sampayo-reduz-peso-das-garrafas-devera-poupar-mais-de-meia-tonelada-de-vidro-por-ano/",
-     "txt": "Depois da agricultura regenerativa, a Quinta do Sampayo alarga a estratégia de sustentabilidade à garrafa que passa a pesar 370 gramas, permitindo poupar mais de meia tonelada de vidro por ano.",
-     "at": "2026-12-24T14:20:05.000Z"
+     "t": "Patriarca de Lisboa defende condições para famílias no Natal",
+     "url": "https://eco.sapo.pt/2026/12/25/patriarca-de-lisboa-defende-condicoes-para-as-familias-na-homilia-de-natal/",
+     "txt": "Na Sé Patriarcal de Lisboa, Rui Valério disse que \"a liberdade precisa de ser acompanhada por uma consciência formada, capaz de reconhecer deveres e de responder pelo bem comum\".",
+     "at": "2026-12-25T15:08:28.000Z"
     }
    ]
   },
@@ -293,34 +293,34 @@
    "url": "https://www.rtp.pt/noticias/rss/mundo",
    "itens": [
     {
-     "t": "Papa Leão XIV deseja que a \"paz do Natal\" se espalhe por todo o mundo",
-     "url": "https://www.rtp.pt/noticias/mundo/papa-leao-xiv-deseja-que-a-paz-do-natal-se-espalhe-por-todo-o-mundo_n1787678",
-     "txt": "O Papa Leão XIV manifestou hoje o desejo de que a \"paz do Natal\" se espalhe por todo o mundo, durante a homilia da missa da véspera de Natal, celebrada na Basílica de São Pedro, no Vaticano.",
-     "at": "2026-12-24T22:40:48.000Z"
+     "t": "Rei Carlos III pede que não se deixe a IA ofuscar \"luz da humanidade\"",
+     "url": "https://www.rtp.pt/noticias/mundo/rei-carlos-iii-pede-que-nao-se-deixe-a-ia-ofuscar-luz-da-humanidade_n1787741",
+     "txt": "Numa mensagem de Natal, o rei de Inglaterra apelou a que não se deixe que os avanços tecnológicos \"ofusquem\" a humanidade. Carlos III alertou para as mudanças provocadas pela inteligência artificial (IA) e as preocupações que suscitam.",
+     "at": "2026-12-25T16:33:04.000Z"
     },
     {
-     "t": "Rei Felipe VI alerta para clima de confronto em Espanha e pede serenidade",
-     "url": "https://www.rtp.pt/noticias/mundo/rei-felipe-vi-alerta-para-clima-de-confronto-em-espanha-e-pede-serenidade_n1787676",
-     "txt": "O Rei Felipe VI alertou hoje, na tradicional mensagem de Natal, para um \"clima de confronto\" e pediu serenidade em Espanha, quando a direita vai assumir o poder no país previsivelmente com o apoio da extrema-direita.",
-     "at": "2026-12-24T22:13:43.000Z"
+     "t": "Com folha de banana. Artesão da RD Congo recria figuras do presépio",
+     "url": "https://www.rtp.pt/noticias/mundo/com-folha-de-banana-artesao-da-rd-congo-recria-figuras-do-presepio_v1787735",
+     "txt": "Em Bukavu, na República Democrática do Congo, um artesão transforma folhas de bananeira em presépios repletos de simbolismo que ornamentam muitas casas nesta época de Natal.",
+     "at": "2026-12-25T14:34:49.000Z"
     },
     {
-     "t": "Trump diz que decide nas \"próximas semanas\" eventual intervenção militar em Cuba",
-     "url": "https://www.rtp.pt/noticias/mundo/trump-diz-que-decide-nas-proximas-semanas-eventual-intervencao-militar-em-cuba_n1787661",
-     "txt": "O Presidente dos Estados Unidos, Donald Trump, afirmou hoje que decidirá nas \"próximas semanas\" sobre a necessidade de uma intervenção militar em Cuba, num contexto de crescente tensão entre Washington e Havana.",
-     "at": "2026-12-24T21:29:19.000Z"
+     "t": "Urbi et Orbi. Papa lembra os esquecidos das guerras",
+     "url": "https://www.rtp.pt/noticias/mundo/urbi-et-orbi-papa-lembra-os-esquecidos-das-guerras_v1787727",
+     "txt": "O Papa voltou a chamar a atenção do mundo para o sofrimento de milhões de vítimas da guerra, da fome e das crises humanitárias.",
+     "at": "2026-12-25T13:49:49.000Z"
     },
     {
-     "t": "Acolhimento no Catar. Crianças de Gaza tentam reconstruir vida",
-     "url": "https://www.rtp.pt/noticias/mundo/acolhimento-no-catar-criancas-de-gaza-tentam-reconstruir-vida_v1787674",
-     "txt": "Centenas de crianças palestinianas tentam reconstruir a vida no Catar, depois dos ataques israelitas à Faixa de Gaza. Muitas chegaram para tratamentos médicos urgentes e deixam histórias de sobrevivência e coragem que não cabem num só retrato.",
-     "at": "2026-12-24T20:47:49.000Z"
+     "t": "Ucrânia, Palestina, Venezuela. O Natal entre guerras e desastres naturais",
+     "url": "https://www.rtp.pt/noticias/mundo/ucrania-palestina-venezuela-o-natal-entre-guerras-e-desastres-naturais_v1787726",
+     "txt": "Na Ucrânia, na Palestina ou na Venezuela, o Natal é celebrado a pensar nas vítimas de guerras e de desastres naturais.",
+     "at": "2026-12-25T13:47:49.000Z"
     },
     {
-     "t": "Natal no Médio Oriente. Belém foi palco de celebrações",
-     "url": "https://www.rtp.pt/noticias/guerra-no-medio-oriente/natal-no-medio-oriente-belem-foi-palco-de-celebracoes_v1787673",
-     "txt": "O patriarca de Jerusalém esteve esta quinta-feira na cidade de Belém, na Cisjordânia, para passar uma mensagem de paz e união. Mas no Natal, na Faixa de Gaza, a noite voltou a ser de ataques israelitas.",
-     "at": "2026-12-24T20:44:49.000Z"
+     "t": "Guerra na Ucrânia. Quatro feridos em Zaporizhia na última madrugada",
+     "url": "https://www.rtp.pt/noticias/guerra-na-ucrania/guerra-na-ucrania-quatro-feridos-em-zaporizhia-na-ultima-madrugada_v1787725",
+     "txt": "Moscovo diz que as forças ucranianas fizeram mais de três mil ataques, e Kiev contabiliza mais de quinhentos feitos pela Rússia. Rússia e Ucrânia acusam-se mutuamente de violar o primeiro cessar-fogo de 48 horas entre a Ucrânia e a Rússia.",
+     "at": "2026-12-25T13:45:49.000Z"
     }
    ]
   },
