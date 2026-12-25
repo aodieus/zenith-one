@@ -1,66 +1,66 @@
 {
  "v": 1,
- "at": "2026-12-24T17:25:53.966Z",
+ "at": "2026-12-25T07:26:49.030Z",
  "fontes": {
   "combustiveis": {
    "ok": true,
-   "ms": 1463
+   "ms": 890
   },
   "previsao": {
-   "ok": false,
-   "erro": "HTTP 403"
+   "ok": true,
+   "ms": 422
   },
   "mercados": {
    "ok": true,
-   "ms": 340
+   "ms": 315
   },
   "cambios": {
    "ok": true,
-   "ms": 232
+   "ms": 218
   },
   "euribor": {
-   "ok": true,
-   "ms": 42024
+   "ok": false,
+   "erro": "This operation was aborted"
   },
   "inflacao": {
    "ok": true,
-   "ms": 1159
+   "ms": 672
   },
   "dormidas": {
    "ok": true,
-   "ms": 210
+   "ms": 141
   },
   "rss:portugal": {
    "ok": true,
-   "ms": 231
+   "ms": 576
   },
   "rss:economia": {
    "ok": true,
-   "ms": 438
+   "ms": 529
   },
   "rss:mundo": {
    "ok": true,
-   "ms": 176
+   "ms": 101
   },
   "rss:hotelaria": {
    "ok": true,
-   "ms": 595
+   "ms": 540
   },
   "emprego": {
    "ok": true,
-   "ms": 4707
+   "ms": 3697
   },
   "ipma": {
    "ok": true,
-   "ms": 853
+   "ms": 683
   },
   "renda": {
-   "ok": false,
-   "erro": "INE sem resposta"
+   "ok": true,
+   "ms": 790
   },
   "eventos": {
-   "ok": false,
-   "erro": "sem feed"
+   "ok": true,
+   "ms": 7862
   }
  },
  "combustiveis": {
@@ -68,9 +68,9 @@
   "postos": 80,
   "fonte": "DGEG",
   "gasoleo": {
-   "media": 1.99,
+   "media": 1.991,
    "min": 1.929,
-   "max": 2.004,
+   "max": 2.009,
    "n": 18,
    "baratos": [
     {
@@ -95,7 +95,7 @@
      "at": "2026-12-21 11:20"
     }
    ],
-   "semana": 0.001
+   "semana": 0.002
   },
   "gasolina": {
    "media": 1.881,
@@ -140,42 +140,42 @@
   {
    "s": "^GSPC",
    "n": "S&P 500",
-   "v": 7433.91,
-   "d": 0.75,
+   "v": 7430.93,
+   "d": 0.71,
    "moeda": "USD",
-   "at": "2026-12-24T17:25:54.000Z"
+   "at": "2026-12-24T18:41:06.000Z"
   },
   {
    "s": "^STOXX50E",
    "n": "Euro Stoxx 50",
    "v": 6257.19,
    "d": 0.25,
-   "moeda": "EUR",
+   "moeda": null,
    "at": "2026-12-24T17:00:00.000Z"
   },
   {
    "s": "BZ=F",
    "n": "Brent",
-   "v": 88.3,
-   "d": -2.59,
+   "v": 88.22,
+   "d": -2.68,
    "moeda": "USD",
-   "at": "2026-12-24T17:15:55.000Z"
+   "at": "2026-12-24T18:43:37.000Z"
   },
   {
    "s": "GC=F",
    "n": "Ouro",
-   "v": 3648.9,
-   "d": 0.84,
+   "v": 3646.7,
+   "d": 0.78,
    "moeda": "USD",
-   "at": "2026-12-24T17:15:37.000Z"
+   "at": "2026-12-24T18:44:57.000Z"
   },
   {
    "s": "BTC-EUR",
    "n": "Bitcoin",
-   "v": 46473.83,
-   "d": 5.54,
+   "v": 46400,
+   "d": 1.03,
    "moeda": "EUR",
-   "at": "2026-12-24T17:25:51.000Z"
+   "at": "2026-12-25T07:26:44.000Z"
   }
  ],
  "cambios": [
@@ -204,26 +204,7 @@
    "at": "2026-12-24"
   }
  ],
- "euribor": [
-  {
-   "m": "3",
-   "v": 2.7874762,
-   "d": 0.153,
-   "at": "2026-11"
-  },
-  {
-   "m": "6",
-   "v": 3.032619,
-   "d": 0.058,
-   "at": "2026-11"
-  },
-  {
-   "m": "12",
-   "v": 3.3139048,
-   "d": 0.075,
-   "at": "2026-11"
-  }
- ],
+ "euribor": [],
  "inflacao": {
   "v": 3.4,
   "at": "2026-11",
@@ -240,34 +221,34 @@
    "url": "https://www.rtp.pt/noticias/rss/pais",
    "itens": [
     {
-     "t": "Dois membros de organização criminosa internacional detidos pela PJ no Algarve",
-     "url": "https://www.rtp.pt/noticias/pais/dois-membros-de-organizacao-criminosa-internacional-detidos-pela-pj-no-algarve_n1787651",
-     "txt": "A Polícia Judiciária (PJ) deteve, no Algarve, dois cidadãos estrangeiros, membros de uma organização criminosa dedicada ao tráfico de droga e procurados pelas autoridades francesas, anunciou hoje a força policial.",
-     "at": "2026-12-24T17:11:22.000Z"
+     "t": "Ceias solidárias. Iniciativas individuais chegam a centenas de pessoas",
+     "url": "https://www.rtp.pt/noticias/pais/ceias-solidarias-iniciativas-individuais-chegam-a-centenas-de-pessoas_v1787670",
+     "txt": "De Paços de Ferreira a Quarteira a iniciativa de uma única pessoa chega agora a centenas de outros. A noite de natal de algumas famílias passou a ser partilhada agora com pessoas que não têm ninguém e com quem não tem casa ou possibilidade de ter uma ceia de natal digna.&lt;br /&gt;",
+     "at": "2026-12-24T20:36:49.000Z"
     },
     {
-     "t": "Os ajudantes que apoiam o Pai Natal na distribuição dos presentes",
-     "url": "https://www.rtp.pt/noticias/pais/os-ajudantes-que-apoiam-o-pai-natal-na-distribuicao-dos-presentes_v1787649",
-     "txt": "Já saiu da Lapónia na quarta-feira para distribuir presentes pelo mundo. Mas o Pai Natal precisa de ajuda durante o mês de dezembro. Por isso, são muitos os que vestem o fato vermelho para receber as cartas dos mais pequenos.",
-     "at": "2026-12-24T15:47:48.000Z"
+     "t": "Encomendas de Natal. Milhares de compras sobrecarregam distribuidores",
+     "url": "https://www.rtp.pt/noticias/pais/encomendas-de-natal-milhares-de-compras-sobrecarregam-distribuidores_v1787668",
+     "txt": "Nesta altura do ano, milhares de encomendas sobrecarregam as distribuidoras. Houve um aumento de 40 por cento e uma contratação de mais trabalhadores para que tudo chegue a tempo e horas nesta época das festas.",
+     "at": "2026-12-24T20:31:50.000Z"
     },
     {
-     "t": "Economia circular. Brinquedos são reparados para serem doados",
-     "url": "https://www.rtp.pt/noticias/pais/economia-circular-brinquedos-sao-reparados-para-serem-doados_v1787648",
-     "txt": "O Laboratório ReCircular, em Matosinhos, reparou centenas de brinquedos ao longo de meses. Este Natal, vai doá-los a crianças de famílias com dificuldades financeiras.",
-     "at": "2026-12-24T15:45:47.000Z"
+     "t": "Véspera de Natal. Lojas e mercados cheios para as últimas compras",
+     "url": "https://www.rtp.pt/noticias/pais/vespera-de-natal-lojas-e-mercados-cheios-para-as-ultimas-compras_v1787667",
+     "txt": "É uma tradição dos portugueses: por todo o país, muitas pessoas aproveitaram até ao último minuto para fazer as ultimas compras de Natal.&lt;br /&gt;",
+     "at": "2026-12-24T20:28:49.000Z"
     },
     {
-     "t": "Panettone está a conquistar os portugueses no Natal",
-     "url": "https://www.rtp.pt/noticias/pais/panettone-esta-a-conquistar-os-portugueses-no-natal_v1787646",
-     "txt": "É um pão doce, originário de Milão feito com massa de fermentação lenta.",
-     "at": "2026-12-24T15:41:48.000Z"
+     "t": "Cibersegurança. Vários ataques informáticos confirmados nos últimos dias",
+     "url": "https://www.rtp.pt/noticias/pais/ciberseguranca-varios-ataques-informaticos-confirmados-nos-ultimos-dias_v1787666",
+     "txt": "Desde quarta-feira, foram confirmados vários ataques informáticos, desde Endesa, empresa de águas de Leiria, IKEA, ou o Banco Credibom.",
+     "at": "2026-12-24T20:26:49.000Z"
     },
     {
-     "t": "Encomendas de Natal. Milhares de compras sobrecarregam distribuidoras",
-     "url": "https://www.rtp.pt/noticias/pais/encomendas-de-natal-milhares-de-compras-sobrecarregam-distribuidoras_v1787645",
-     "txt": "São milhares as encomendas que circulam todos os dias, mas principalmente nesta época do ano, quando o fluxo de entregas diárias aumenta 40 por cento.",
-     "at": "2026-12-24T15:34:47.000Z"
+     "t": "Pressão urgências. Ministra admite que Amadora-Sintra precisa de atenção por parte do Governo",
+     "url": "https://www.rtp.pt/noticias/pais/pressao-urgencias-ministra-admite-que-amadora-sintra-precisa-de-atencao-por-parte-do-governo_n1787656",
+     "txt": "De visita ao Hospital de Amadora-Sintra, a ministra da Saúde admitiu que os constrangimentos nos serviços de urgência nas áreas de ginecologia-obstetrícia e pediatria nesta época natalícia serão os mesmos dos do ano passado.",
+     "at": "2026-12-24T18:25:53.000Z"
     }
    ]
   },
@@ -312,34 +293,34 @@
    "url": "https://www.rtp.pt/noticias/rss/mundo",
    "itens": [
     {
-     "t": "Zelensky acusa Rússia de violar cessar-fogo de Natal",
-     "url": "https://www.rtp.pt/noticias/mundo/zelensky-acusa-russia-de-violar-cessar-fogo-de-natal_n1787636",
-     "txt": "Não houve ofensivas de grande escalas, garante o presidente ucraniano, que acusa a Rússia de violar o cessar-fogo de Natal, com ataques de drones, bombardeamentos e uso de armas ligeiras.",
-     "at": "2026-12-24T16:55:59.000Z"
+     "t": "Papa Leão XIV deseja que a \"paz do Natal\" se espalhe por todo o mundo",
+     "url": "https://www.rtp.pt/noticias/mundo/papa-leao-xiv-deseja-que-a-paz-do-natal-se-espalhe-por-todo-o-mundo_n1787678",
+     "txt": "O Papa Leão XIV manifestou hoje o desejo de que a \"paz do Natal\" se espalhe por todo o mundo, durante a homilia da missa da véspera de Natal, celebrada na Basílica de São Pedro, no Vaticano.",
+     "at": "2026-12-24T22:40:48.000Z"
     },
     {
-     "t": "Catherine Pollard é a nova secretária-geral interina da ONU",
-     "url": "https://www.rtp.pt/noticias/mundo/catherine-pollard-e-a-nova-secretaria-geral-interina-da-onu_v1787634",
-     "txt": "Pollard vai ocupar o cargo por apenas dois meses, interinamente, numa altura em que os Estados-membros se encontram num impasse para eleger o sucessor de António Guterres.",
-     "at": "2026-12-24T14:10:48.000Z"
+     "t": "Rei Felipe VI alerta para clima de confronto em Espanha e pede serenidade",
+     "url": "https://www.rtp.pt/noticias/mundo/rei-felipe-vi-alerta-para-clima-de-confronto-em-espanha-e-pede-serenidade_n1787676",
+     "txt": "O Rei Felipe VI alertou hoje, na tradicional mensagem de Natal, para um \"clima de confronto\" e pediu serenidade em Espanha, quando a direita vai assumir o poder no país previsivelmente com o apoio da extrema-direita.",
+     "at": "2026-12-24T22:13:43.000Z"
     },
     {
-     "t": "Moscovo acusa Kiev de ter violado trégua por mais de 300 vezes",
-     "url": "https://www.rtp.pt/noticias/mundo/moscovo-acusa-kiev-de-ter-violado-tregua-por-mais-de-300-vezes_v1787633",
-     "txt": "A Rússia acusa a Ucrânia de ter violado mais de 300 vezes a trégua de Natal, em vigor desde a meia-noite.",
-     "at": "2026-12-24T14:08:48.000Z"
+     "t": "Trump diz que decide nas \"próximas semanas\" eventual intervenção militar em Cuba",
+     "url": "https://www.rtp.pt/noticias/mundo/trump-diz-que-decide-nas-proximas-semanas-eventual-intervencao-militar-em-cuba_n1787661",
+     "txt": "O Presidente dos Estados Unidos, Donald Trump, afirmou hoje que decidirá nas \"próximas semanas\" sobre a necessidade de uma intervenção militar em Cuba, num contexto de crescente tensão entre Washington e Havana.",
+     "at": "2026-12-24T21:29:19.000Z"
     },
     {
-     "t": "Rio de Janeiro ativa nível máximo de alerta de calor",
-     "url": "https://www.rtp.pt/noticias/mundo/rio-de-janeiro-ativa-nivel-maximo-de-alerta-de-calor_n1787619",
-     "txt": "O Rio de Janeiro está a enfrentar uma vaga de calor extremo, com temperaturas que podem chegar aos 44 graus durante vários dias consecutivos. As temperaturas elevadas sentem-se em grande parte do país.",
-     "at": "2026-12-24T12:08:36.000Z"
+     "t": "Acolhimento no Catar. Crianças de Gaza tentam reconstruir vida",
+     "url": "https://www.rtp.pt/noticias/mundo/acolhimento-no-catar-criancas-de-gaza-tentam-reconstruir-vida_v1787674",
+     "txt": "Centenas de crianças palestinianas tentam reconstruir a vida no Catar, depois dos ataques israelitas à Faixa de Gaza. Muitas chegaram para tratamentos médicos urgentes e deixam histórias de sobrevivência e coragem que não cabem num só retrato.",
+     "at": "2026-12-24T20:47:49.000Z"
     },
     {
-     "t": "Guerra na Ucrânia. Rússia acusa Kiev de \"346 violações\" do cessar-fogo",
-     "url": "https://www.rtp.pt/noticias/guerra-na-ucrania/guerra-na-ucrania-russia-acusa-kiev-de-346-violacoes-do-cessar-fogo_n1787615",
-     "txt": "A Rússia acusou hoje a Ucrânia de ter violado 346 vezes o cessar-fogo acordado entre os dois países por ocasião do Natal, dando conta de centenas de ataques com drones e artilharia desde a meia-noite. As autoridades pró-russas da região ucraniana de Kherson indicam que não registaram qualquer violação de tréguas.",
-     "at": "2026-12-24T11:30:48.000Z"
+     "t": "Natal no Médio Oriente. Belém foi palco de celebrações",
+     "url": "https://www.rtp.pt/noticias/guerra-no-medio-oriente/natal-no-medio-oriente-belem-foi-palco-de-celebracoes_v1787673",
+     "txt": "O patriarca de Jerusalém esteve esta quinta-feira na cidade de Belém, na Cisjordânia, para passar uma mensagem de paz e união. Mas no Natal, na Faixa de Gaza, a noite voltou a ser de ataques israelitas.",
+     "at": "2026-12-24T20:44:49.000Z"
     }
    ]
   },
@@ -378,6 +359,16 @@
      "at": "2026-12-23T12:17:28.000Z"
     }
    ]
+  }
+ },
+ "previsao": {
+  "gasoleo": {
+   "var": 0.03,
+   "txt": "Para a semana de 28 dezembro a 3 janeiro , a previsão aponta para subida no gasóleo simples de +0,03 €/L , confirmação habitual à segunda-feira."
+  },
+  "gasolina": {
+   "var": 0.015,
+   "txt": "Gasolina deverá subir +0,015 €/L segundo os sinais monitorizados."
   }
  },
  "emprego": {
@@ -427,7 +418,7 @@
    {
     "t": "Operadores de Telemarketing- ENTRADA IMEDIATA com Contrato de Trabalho",
     "url": "https://www.net-empregos.com/16402020/operadores-de-telemarketing-entrada-imediata-com-contrato-de-trabalho/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Discrete Waves Unip LDA&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Call Center / Help Desk&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;24-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Operadores de Telemarketing- Entrada Imediata (Contrato de Trabalho)\n\nProcuramos Operadores de Telemarketing para a área de telecomunicações/energia",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Discrete Waves Unip LDA&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Call Center / Help Desk&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;25-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Operadores de Telemarketing- Entrada Imediata (Contrato de Trabalho)\n\nProcuramos Operadores de Telemarketing para a área de telecomunicações/energia",
     "cat": "",
     "loc": "Setubal",
     "at": "2026-12-24T11:19:57.000Z"
@@ -1158,6 +1149,16 @@
   "area": "Setúbal",
   "avisos": []
  },
+ "renda": {
+  "periodo": "2.º Semestre de 2024",
+  "setubal": 9.65,
+  "portugal": 7.97,
+  "geocod": "1B01512"
+ },
+ "eventos": {
+  "fonte": "Câmara Municipal de Setúbal",
+  "itens": []
+ },
  "combHist": {
   "gasoleo": [
    [
@@ -1227,6 +1228,10 @@
    [
     "2026-12-24",
     1.99
+   ],
+   [
+    "2026-12-25",
+    1.991
    ]
   ],
   "gasolina": [
@@ -1296,6 +1301,10 @@
    ],
    [
     "2026-12-24",
+    1.881
+   ],
+   [
+    "2026-12-25",
     1.881
    ]
   ]
