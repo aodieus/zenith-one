@@ -1,66 +1,66 @@
 {
  "v": 1,
- "at": "2026-12-30T21:50:16.342Z",
+ "at": "2026-12-31T07:29:19.431Z",
  "fontes": {
   "combustiveis": {
    "ok": true,
-   "ms": 1956
+   "ms": 1447
   },
   "previsao": {
    "ok": true,
-   "ms": 475
+   "ms": 502
   },
   "mercados": {
    "ok": true,
-   "ms": 363
+   "ms": 424
   },
   "cambios": {
    "ok": true,
-   "ms": 222
+   "ms": 207
   },
   "euribor": {
    "ok": true,
-   "ms": 12606
+   "ms": 6021
   },
   "inflacao": {
    "ok": true,
-   "ms": 1087
+   "ms": 735
   },
   "dormidas": {
    "ok": true,
-   "ms": 128
+   "ms": 135
   },
   "rss:portugal": {
    "ok": true,
-   "ms": 640
+   "ms": 221
   },
   "rss:economia": {
    "ok": true,
-   "ms": 967
+   "ms": 315
   },
   "rss:mundo": {
    "ok": true,
-   "ms": 110
+   "ms": 103
   },
   "rss:hotelaria": {
    "ok": true,
-   "ms": 572
+   "ms": 590
   },
   "emprego": {
    "ok": true,
-   "ms": 3772
+   "ms": 3432
   },
   "ipma": {
    "ok": true,
-   "ms": 563
+   "ms": 800
   },
   "renda": {
    "ok": true,
-   "ms": 814
+   "ms": 687
   },
   "eventos": {
    "ok": true,
-   "ms": 8454
+   "ms": 8976
   }
  },
  "combustiveis": {
@@ -68,9 +68,9 @@
   "postos": 89,
   "fonte": "DGEG",
   "gasoleo": {
-   "media": 1.994,
+   "media": 2.035,
    "min": 1.929,
-   "max": 2.014,
+   "max": 2.13,
    "n": 20,
    "baratos": [
     {
@@ -95,23 +95,23 @@
      "at": "2026-12-28 10:25"
     }
    ],
-   "semana": 0.004
+   "semana": 0.045
   },
   "gasolina": {
-   "media": 1.889,
+   "media": 1.961,
    "min": 1.829,
-   "max": 1.919,
+   "max": 2.094,
    "n": 22,
    "baratos": [
     {
-     "nome": "AUCHAN Setúbal - (EN 10)",
+     "nome": "AUCHAN Setúbal (Alegro)",
      "marca": "AUCHAN",
      "local": "Setúbal",
      "preco": 1.829,
      "at": "2026-12-28 09:50"
     },
     {
-     "nome": "AUCHAN Setúbal (Alegro)",
+     "nome": "AUCHAN Setúbal - (EN 10)",
      "marca": "AUCHAN",
      "local": "Setúbal",
      "preco": 1.829,
@@ -125,7 +125,7 @@
      "at": "2026-12-28 10:25"
     }
    ],
-   "semana": 0.008
+   "semana": 0.08
   }
  },
  "mercados": [
@@ -156,10 +156,10 @@
   {
    "s": "BTC-EUR",
    "n": "Bitcoin",
-   "v": 46285.13,
-   "d": 2.41,
+   "v": 48187.86,
+   "d": 2.26,
    "moeda": "EUR",
-   "at": "2026-12-30T21:50:12.000Z"
+   "at": "2026-12-31T07:29:14.000Z"
   }
  ],
  "cambios": [
@@ -224,6 +224,18 @@
    "url": "https://www.rtp.pt/noticias/rss/pais",
    "itens": [
     {
+     "t": "Quanto vai custar viver em 2027?",
+     "url": "https://www.rtp.pt/noticias/economia/quanto-vai-custar-viver-em-2027_n1788061",
+     "txt": "Salários e pensões sobem, mas também aumentam rendas, portagens e vários serviços essenciais. O novo ano traz mudanças no IRS, nos impostos, nos transportes e na energia, com impacto direto no orçamento das famílias",
+     "at": "2026-12-31T07:04:24.000Z"
+    },
+    {
+     "t": "Portugal lembra \"compromisso com a paz\" de Guterres enquanto secretário-geral da ONU",
+     "url": "https://www.rtp.pt/noticias/pais/portugal-lembra-compromisso-com-a-paz-de-guterres-enquanto-secretario-geral-da-onu_n1788642",
+     "txt": "O Ministério dos Negócios Estrangeiros português sublinhou hoje o \"contributo para a defesa do multilateralismo\" e o \"compromisso com a paz\" do secretário-geral da ONU, António Guterres, na véspera do final do seu mandato.",
+     "at": "2026-12-30T23:04:47.000Z"
+    },
+    {
      "t": "Depressão Eric atravessa Portugal continental no fim de semana com chuva no Minho e Douro Litoral",
      "url": "https://www.rtp.pt/noticias/pais/depressao-eric-atravessa-portugal-continental-no-fim-de-semana-com-chuva-no-minho-e-douro-litoral_n1788657",
      "txt": "O estado do tempo em Portugal continental irá ser afetado no fim de semana pela depressão Eric, que atravessará o território entre sexta-feira e domingo, com períodos de chuva mais intensos no Minho e Douro Litoral, indicou o IPMA.",
@@ -240,18 +252,6 @@
      "url": "https://www.rtp.pt/noticias/pais/sobe-para-18-o-numero-de-mortos-nas-estradas-durante-quadra-festiva_v1788652",
      "txt": "O número de mortos nas estradas durante a Operação Natal e Ano Novo subiu para 18. Nas últimas 48 horas, PSP e GNR registaram mais de 600 acidentes rodoviários.",
      "at": "2026-12-30T20:39:49.000Z"
-    },
-    {
-     "t": "PJ alerta para as vulnerabilidades dos sistemas informáticos em Portugal",
-     "url": "https://www.rtp.pt/noticias/pais/pj-alerta-para-as-vulnerabilidades-dos-sistemas-informaticos-em-portugal_v1788650",
-     "txt": "O diretor da Unidade de Combate ao Cibercrime da Polícia Judiciária está preocupado com os sistemas de computadores antiquados e desatualizados, numa altura que aumenta o número de ciberataques.",
-     "at": "2026-12-30T20:35:50.000Z"
-    },
-    {
-     "t": "Manifestantes lideram onda de solidariedade com casos de despejo",
-     "url": "https://www.rtp.pt/noticias/economia/manifestantes-lideram-onda-de-solidariedade-com-casos-de-despejo_v1788649",
-     "txt": "O caso de Ilarina está a dar voz a mais famílias em risco de despejo no país. Em Lisboa e no Porto realizaram-se vigílias contra essas ordens.",
-     "at": "2026-12-30T20:30:49.000Z"
     }
    ]
   },
@@ -260,34 +260,34 @@
    "url": "https://eco.sapo.pt/feed/",
    "itens": [
     {
-     "t": "Maioria dos membros da Fed defende novas subidas dos juros",
-     "url": "https://eco.sapo.pt/2026/12/30/minutas-da-fed-mostram-que-maioria-dos-membros-apoia-novas-subidas-de-juros-em-2027/",
-     "txt": "\"As pressões sobre os preços mantiveram-se persistentes e vários participantes notaram, ainda, que as pressões recentes sobre os preços se tinham tornado mais generalizadas\", informam as atas.",
-     "at": "2026-12-30T19:41:31.000Z"
+     "t": "O dia em direto nos mercados e na economia – 31 de dezembro",
+     "url": "https://eco.sapo.pt/2026/12/31/o-dia-em-direto-nos-mercados-e-na-economia-31-de-dezembro-3/",
+     "txt": "Ao longo desta quinta-feira, 31 de dezembro, o ECO traz-lhe as principais notícias com impacto nos mercados e nas economias. Acompanhe aqui em direto.",
+     "at": "2026-12-31T07:00:03.000Z"
     },
     {
-     "t": "CEO da Kering pede desculpas aos clientes da Gucci. Basta?",
-     "url": "https://eco.sapo.pt/2026/12/30/ceo-da-kering-chama-malucos-aos-clientes-da-gucci-e-pede-desculpas-sera-suficiente/",
-     "txt": "Luca de Meo foi forçado a pedir desculpas aos clientes da Gucci depois de um video onde dizia que os clientes mais fiéis da marca italiana são \"loucos\" que é preciso \"ordenhar como vacas\".",
-     "at": "2026-12-30T19:19:31.000Z"
+     "t": "Uma década pela lente do ECO",
+     "url": "https://eco.sapo.pt/especiais/uma-decada-pela-lente-do-eco/",
+     "txt": "A história do jornal, que começou há dez anos, confunde-se e acompanha a história recente do país. Uma seleção dos nossos fotojornalistas, em 28 imagens marcantes.",
+     "at": "2026-12-31T06:55:17.000Z"
     },
     {
-     "t": "Seguro promulga aumento do salário mínimo para 970 euros",
-     "url": "https://eco.sapo.pt/2026/12/30/seguro-promulga-aumento-do-salario-minimo-para-970-euros-em-2027/",
-     "txt": "Para acompanhar esta subida, o Orçamento do Estado para 2027, também já promulgado pelo Presidente, prevê que os vencimentos até aos 970 euros do salário mínimo, ficam isentos de IRS.",
-     "at": "2026-12-30T17:52:42.000Z"
+     "t": "Do Polígrafo ao Benfica, a retrospetiva do ano pelo +M",
+     "url": "https://eco.sapo.pt/2026/12/31/do-poligrafo-ao-benfica-a-retrospetiva-do-ano-pelo-m/",
+     "txt": "Destacamos as principais notícias do +M por cada mês de 2026, ano marcado pela entrada oficial da MFE na Impresa, pelas mudanças na Lusa, pelo fim do Conta Lá e pela ação dos media contra a Meta.",
+     "at": "2026-12-31T06:54:34.000Z"
     },
     {
-     "t": "Excedente orçamental cai para 2.836 milhões até novembro",
-     "url": "https://eco.sapo.pt/2026/12/30/excedente-orcamental-cai-para-2-836-milhoes-ate-novembro-receita-fiscal-sobe-8/",
-     "txt": "Saldo das Administrações Públicas desceu, em termos homólogos, na sequência de um crescimento da despesa (10,1%) superior ao da receita (9,8%). A receita fiscal aumentou 8%.",
-     "at": "2026-12-30T17:48:13.000Z"
+     "t": "Quem são os oficiais de justiça em Portugal?",
+     "url": "https://eco.sapo.pt/2026/12/31/quem-sao-os-oficiais-de-justica-em-portugal-classe-tem-53-anos-de-idade-media-e-faltam-2-000-profissionais/",
+     "txt": "Nova regulamentação entra em vigor a 1 de janeiro e define provas de seleção, cursos de formação e critérios de acesso às diferentes categorias da carreira.",
+     "at": "2026-12-31T06:54:04.000Z"
     },
     {
-     "t": "Moscovo admite nova ronda de negociações com Kiev em janeiro",
-     "url": "https://eco.sapo.pt/2026/12/30/moscovo-admite-nova-ronda-de-negociacoes-sobre-a-ucrania-em-janeiro/",
-     "txt": "As anteriores negociações entre Kiev e Moscovo, mediadas por Washington, tiveram lugar em novembro em Abu Dhabi, após meses de pausa nos esforços diplomáticos norte-americanos.",
-     "at": "2026-12-30T17:40:14.000Z"
+     "t": "Do desemprego ao abono, o que muda nas prestações sociais?",
+     "url": "https://eco.sapo.pt/2026/12/31/do-subsidio-de-desemprego-ao-complemento-para-idosos-o-que-muda-nas-prestacoes-sociais-em-janeiro/",
+     "txt": "Por efeito da inflação e do crescimento económico, o Indexante dos Apoios Sociais é atualizado em 2027, com efeitos em várias prestações, do subsídio de desemprego ao abono. CSI também aumenta.",
+     "at": "2026-12-31T06:53:43.000Z"
     }
    ]
   },
@@ -296,34 +296,34 @@
    "url": "https://www.rtp.pt/noticias/rss/mundo",
    "itens": [
     {
-     "t": "Turistas em Havana aguardam voo de regresso a casa após ataque",
-     "url": "https://www.rtp.pt/noticias/mundo/turistas-em-havana-aguardam-voo-de-regresso-a-casa-apos-ataque_v1788654",
-     "txt": "Os ataques norte-americanos deixaram marcas num complexo militar-industrial nos arredores de Havana. Segundo um responsável, a recuperação poderá demorar um mês.",
-     "at": "2026-12-30T20:51:49.000Z"
+     "t": "António Guterres encerra hoje década no comando das Nações Unidas",
+     "url": "https://www.rtp.pt/noticias/mundo/antonio-guterres-encerra-hoje-decada-no-comando-das-nacoes-unidas_n1788710",
+     "txt": "António Guterres encerra hoje uma década à frente das Nações Unidas, depois de cumprir dois mandatos consecutivos de cinco anos e tendo sido o primeiro e único português a assumir a liderança da organização.",
+     "at": "2026-12-31T07:23:27.000Z"
     },
     {
-     "t": "Presidente cubano diz que país não se ’ajoelha’",
-     "url": "https://www.rtp.pt/noticias/mundo/presidente-cubano-diz-que-pais-nao-se-ajoelha_v1788653",
-     "txt": "Donald Trump assegurou que Cuba será livre e revelou que Marco Rubio tem contactos constantes com as autoridades daquele país. O presidente cubano diz que não negoceia sob coação.",
-     "at": "2026-12-30T20:48:49.000Z"
+     "t": "LVMH e herdeiro da Hermès põem fim a litígio de 14 mil milhões de euros",
+     "url": "https://www.rtp.pt/noticias/mundo/lvmh-e-herdeiro-da-hermes-poem-fim-a-litigio-de-14-mil-milhoes-de-euros_n1788709",
+     "txt": "O grupo francês de luxo LVMH e um herdeiro da Hermès que alegava ter sido privado de milhões de ações da empresa, anunciaram ter chegado a um acordo para pôr fim aos processos judiciais que os opunham.",
+     "at": "2026-12-31T07:20:00.000Z"
     },
     {
-     "t": "Manifestantes em Lisboa e no Porto pedem fim da agressão a Cuba",
-     "url": "https://www.rtp.pt/noticias/mundo/manifestantes-em-lisboa-e-no-porto-pedem-fim-da-agressao-a-cuba_n1788634",
-     "txt": "Centenas de pessoas reuniram-se, esta quarta-feira, em Lisboa e no Porto como forma de protesto contra o ataque dos Estados Unidos a Cuba. Paulo Raimundo juntou-se aos manifestantes na capital e voltou a desafiar o Governo.",
-     "at": "2026-12-30T19:10:41.000Z"
+     "t": "Canadá pede a Washington que respeite Carta das Nações Unidas",
+     "url": "https://www.rtp.pt/noticias/mundo/canada-pede-a-washington-que-respeite-carta-das-nacoes-unidas_n1788706",
+     "txt": "A ministra dos Negócios Estrangeiros do Canadá, Anita Anand, apelou esta quarta-feira à prioridade da diplomacia e à suspensão de novas ações militares contra Cuba, dois dias depois do ataque norte-americano contra instalações militares em Havana.",
+     "at": "2026-12-31T07:14:33.000Z"
     },
     {
-     "t": "EUA vão deportar imigrantes cubanos para outros países se Havana recusar recebê-los",
-     "url": "https://www.rtp.pt/noticias/mundo/eua-vao-deportar-imigrantes-cubanos-para-outros-paises-se-havana-recusar-recebe-los_n1788633",
-     "txt": "O governo liderado pelo Presidente norte-americano Donald Trump adiantou hoje que vai continuar com as deportações de imigrantes cubanos e enviá-los para outros países, depois de Havana ter rompido relações com Washington e suspendido os voos de repatriamento.",
-     "at": "2026-12-30T19:07:29.000Z"
+     "t": "CIA diz que drones cubanos não tinham capacidade para atingir EUA",
+     "url": "https://www.rtp.pt/noticias/mundo/cia-diz-que-drones-cubanos-nao-tinham-capacidade-para-atingir-eua_n1788704",
+     "txt": "A Agência Central de Informações (CIA) dos Estados Unidos concluiu que os drones de fabrico cubano não tinham capacidade para atingir o território continental norte-americano, noticiaram hoje órgãos de comunicação social norte-americanos.",
+     "at": "2026-12-31T07:10:03.000Z"
     },
     {
-     "t": "Costa elogia \"liderança e serviço incansável\" de Guterres à frente da ONU",
-     "url": "https://www.rtp.pt/noticias/mundo/costa-elogia-lideranca-e-servico-incansavel-de-guterres-a-frente-da-onu_n1788613",
-     "txt": "O presidente do Conselho Europeu, António Costa, agradeceu hoje ao secretário-geral da ONU, António Guterres, pela sua \"liderança e serviço incansável\" à frente das Nações Unidas, cujo mandato termina oficialmente na quinta-feira.",
-     "at": "2026-12-30T17:41:14.000Z"
+     "t": "Israel regista menor número de novos imigrantes desde 2013",
+     "url": "https://www.rtp.pt/noticias/mundo/israel-regista-menor-numero-de-novos-imigrantes-desde-2013_n1788702",
+     "txt": "Israel deverá registar em 2026 o menor número de novos imigrantes desde 2013, com exceção de 2020, ano da pandemia de covid-19, e encerrar o terceiro ano consecutivo com um saldo migratório negativo, segundo um relatório divulgado hoje.",
+     "at": "2026-12-31T06:55:11.000Z"
     }
    ]
   },
@@ -691,22 +691,6 @@
     "at": "2026-12-30T16:55:59.000Z"
    },
    {
-    "t": "German Customer Care Advisor - Remote in Portugal",
-    "url": "https://www.net-empregos.com/16417864/german-customer-care-advisor-remote-in-portugal/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Recruityard&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Call Center / Help Desk&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; ( Todas as Zonas )&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;30-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;Interested in digital advertising and helping businesses succeed online? Were hiring German-speaking Customer Support Agents to support busi",
-    "cat": "",
-    "loc": "sines",
-    "at": "2026-12-30T16:55:39.000Z"
-   },
-   {
-    "t": "Responsável de Turno - Retalho - Seixal",
-    "url": "https://www.net-empregos.com/16417852/responsavel-de-turno-retalho-seixal/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Recruityard&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Call Center / Help Desk&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; ( Todas as Zonas )&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;30-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;Tens experiência em coordenação de equipas e gostas de trabalhar num ambiente dinâmico, com contacto direto com clientes?&lt;/p&gt;&lt;p&gt;",
-    "cat": "",
-    "loc": "Seixal",
-    "at": "2026-12-30T16:55:39.000Z"
-   },
-   {
     "t": "Diretor De Pós Venda (m/f/x)",
     "url": "https://www.net-empregos.com/16417746/diretor-de-pos-venda-m-f-x/",
     "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Randstad Portugal&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Comercial / Vendas&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;30-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;A Randstad é a empresa mundial líder em talentos. Trabalhamos diariamente para encontrar as melhores oportunidades para os nossos candidatos, ajudando-os a alc",
@@ -717,7 +701,7 @@
    {
     "t": "Mecânico veículos pesados",
     "url": "https://www.net-empregos.com/16417741/mecanico-veiculos-pesados/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;JG & BP TRUCKS LDA&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Conservação / Manutenção / Técnica&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;30-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Oferta de Emprego  Mecânico de Veículos Pesados\n\nEstamos a contratar!\n\nProcuramos um Mecânico de Veículos Pesados para integrar a nossa equipa",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;JG & BP TRUCKS LDA&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Conservação / Manutenção / Técnica&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;31-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Oferta de Emprego  Mecânico de Veículos Pesados\n\nEstamos a contratar!\n\nProcuramos um Mecânico de Veículos Pesados para integrar a nossa equipa",
     "cat": "",
     "loc": "Setubal",
     "at": "2026-12-30T16:05:00.000Z"
@@ -821,10 +805,18 @@
    {
     "t": "Técnico/a Superior de Cultivo  Canábis Medicinal (m/f)",
     "url": "https://www.net-empregos.com/16417482/tecnico-a-superior-de-cultivo-canabis-medicinal-m-f/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Key Leaves, Lda&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Agricultura / Florestas / Pescas&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;30-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;SOBRE A FUNÇÃO\n\nProcuramos um/a Técnico/a Superior de Cultivo, organizado/a, responsável e com atenção ao detalhe, para integrar a nossa equipa de ",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Key Leaves, Lda&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Agricultura / Florestas / Pescas&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;31-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;SOBRE A FUNÇÃO\n\nProcuramos um/a Técnico/a Superior de Cultivo, organizado/a, responsável e com atenção ao detalhe, para integrar a nossa equipa de ",
     "cat": "",
     "loc": "Setubal",
     "at": "2026-12-30T15:00:15.000Z"
+   },
+   {
+    "t": "Operador de Produção (M/F/D) - Setúbal",
+    "url": "https://www.net-empregos.com/16417435/operador-de-producao-m-f-d-setubal/",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Gi Group&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Indústria / Produção&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;30-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;Tem conhecimentos na área da produção? O nosso cliente é uma empresa multinacional no setor da indústria automóvel e, atualmente, encontra-se a admitir um Op",
+    "cat": "",
+    "loc": "Setúbal",
+    "at": "2026-12-30T14:52:28.000Z"
    }
   ]
  },
@@ -943,6 +935,10 @@
    [
     "2026-12-30",
     1.994
+   ],
+   [
+    "2026-12-31",
+    2.035
    ]
   ],
   "gasolina": [
@@ -1037,6 +1033,10 @@
    [
     "2026-12-30",
     1.889
+   ],
+   [
+    "2026-12-31",
+    1.961
    ]
   ]
  }
