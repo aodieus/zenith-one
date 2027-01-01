@@ -1,66 +1,66 @@
 {
  "v": 1,
- "at": "2027-01-01T07:30:13.256Z",
+ "at": "2027-01-01T17:26:16.033Z",
  "fontes": {
   "combustiveis": {
    "ok": true,
-   "ms": 1647
+   "ms": 1229
   },
   "previsao": {
    "ok": true,
-   "ms": 638
+   "ms": 509
   },
   "mercados": {
    "ok": true,
-   "ms": 598
+   "ms": 314
   },
   "cambios": {
    "ok": true,
-   "ms": 252
+   "ms": 204
   },
   "euribor": {
    "ok": true,
-   "ms": 8059
+   "ms": 13621
   },
   "inflacao": {
    "ok": true,
-   "ms": 899
+   "ms": 1187
   },
   "dormidas": {
    "ok": true,
-   "ms": 150
+   "ms": 204
   },
   "rss:portugal": {
    "ok": true,
-   "ms": 584
+   "ms": 360
   },
   "rss:economia": {
    "ok": true,
-   "ms": 997
+   "ms": 419
   },
   "rss:mundo": {
    "ok": true,
-   "ms": 13
+   "ms": 168
   },
   "rss:hotelaria": {
    "ok": true,
-   "ms": 535
+   "ms": 249
   },
   "emprego": {
    "ok": true,
-   "ms": 4192
+   "ms": 4480
   },
   "ipma": {
    "ok": true,
-   "ms": 695
+   "ms": 780
   },
   "renda": {
    "ok": true,
-   "ms": 992
+   "ms": 1054
   },
   "eventos": {
    "ok": true,
-   "ms": 7561
+   "ms": 9261
   }
  },
  "combustiveis": {
@@ -68,9 +68,9 @@
   "postos": 89,
   "fonte": "DGEG",
   "gasoleo": {
-   "media": 2.05,
+   "media": 2.049,
    "min": 1.939,
-   "max": 2.129,
+   "max": 2.125,
    "n": 20,
    "baratos": [
     {
@@ -81,26 +81,26 @@
      "at": "2027-01-01 00:00"
     },
     {
-     "nome": "ALVES BANDEIRA Mitrena (Setúbal)",
-     "marca": "ALVES BANDEIRA",
-     "local": "Mitrena",
-     "preco": 1.979,
-     "at": "2026-12-28 10:30"
-    },
-    {
      "nome": "ALVES BANDEIRA Vale da Rosa",
      "marca": "ALVES BANDEIRA",
      "local": "Setúbal",
-     "preco": 1.979,
-     "at": "2026-12-28 10:30"
+     "preco": 2.02,
+     "at": "2027-01-01 11:00"
+    },
+    {
+     "nome": "ALVES BANDEIRA Mitrena (Setúbal)",
+     "marca": "ALVES BANDEIRA",
+     "local": "Mitrena",
+     "preco": 2.02,
+     "at": "2027-01-01 11:00"
     }
    ],
    "semana": 0.059
   },
   "gasolina": {
-   "media": 1.962,
+   "media": 1.957,
    "min": 1.839,
-   "max": 2.094,
+   "max": 2.069,
    "n": 22,
    "baratos": [
     {
@@ -118,14 +118,14 @@
      "at": "2027-01-01 00:10"
     },
     {
-     "nome": "ALVES BANDEIRA Vale da Rosa",
-     "marca": "ALVES BANDEIRA",
-     "local": "Setúbal",
-     "preco": 1.899,
-     "at": "2026-12-28 10:30"
+     "nome": "BP Monte Belo",
+     "marca": "BP",
+     "local": "Setúbal-Quinta da Caiada",
+     "preco": 1.921,
+     "at": "2027-01-01 00:05"
     }
    ],
-   "semana": 0.081
+   "semana": 0.076
   }
  },
  "mercados": [
@@ -150,16 +150,16 @@
    "n": "Euro Stoxx 50",
    "v": 6300.81,
    "d": -0.17,
-   "moeda": null,
+   "moeda": "EUR",
    "at": "2026-12-31T17:00:00.000Z"
   },
   {
    "s": "BTC-EUR",
    "n": "Bitcoin",
-   "v": 46825.93,
-   "d": 0.11,
+   "v": 46783.2,
+   "d": 0.02,
    "moeda": "EUR",
-   "at": "2027-01-01T07:30:03.000Z"
+   "at": "2027-01-01T17:26:03.000Z"
   }
  ],
  "cambios": [
@@ -224,34 +224,34 @@
    "url": "https://www.rtp.pt/noticias/rss/pais",
    "itens": [
     {
-     "t": "Morreu o médico e neurologista António Damásio",
-     "url": "https://www.rtp.pt/noticias/pais/morreu-o-medico-e-neurologista-antonio-damasio_n1788827",
-     "txt": "Natural de Lisboa, destacou-se pelo estudo do cérebro humano e da relação entre razão e emoção.",
-     "at": "2026-12-31T22:14:40.000Z"
+     "t": "Está em vigor alerta para a agitação marítima",
+     "url": "https://www.rtp.pt/noticias/pais/esta-em-vigor-alerta-para-a-agitacao-maritima_v1788916",
+     "txt": "Tradicional Banho do Ano decoreu em dia de Aviso Amarelo para a agitação marítima. Em Ílhavo, foram reforçadas as medidas de segurança.",
+     "at": "2027-01-01T14:16:56.000Z"
     },
     {
-     "t": "Moedas diz que desconhece caso de idoso em risco de despejo",
-     "url": "https://www.rtp.pt/noticias/pais/moedas-diz-que-desconhece-caso-de-idoso-em-risco-de-despejo_v1788820",
-     "txt": "A Câmara de Lisboa desconhece o caso de Carlos Caldeira. Trata-se do cego de 89 anos em risco de despejo.",
-     "at": "2026-12-31T20:42:48.000Z"
+     "t": "Não há primeiro dia do ano sem o tradicional mergulho",
+     "url": "https://www.rtp.pt/noticias/pais/nao-ha-primeiro-dia-do-ano-sem-o-tradicional-mergulho_v1788915",
+     "txt": "Em Ilhavo, a tradição, que é cumprida desde 1981, fez-se na Praia da Meia Laranja e não na Praia da Barra por causa da agitação marítima. Em Carcavelos também houve banhos no mar, apesar dos alertas das autoridades.",
+     "at": "2027-01-01T14:16:49.000Z"
     },
     {
-     "t": "Sindicato alerta para \"grave situação\" de falta de anestesiologistas nas urgências em São José",
-     "url": "https://www.rtp.pt/noticias/pais/sindicato-alerta-para-grave-situacao-de-falta-de-anestesiologistas-nas-urgencias-em-sao-jose_n1788799",
-     "txt": "O Sindicato Independente dos Médicos (SIM) alertou hoje para a \"grave situação\" nas urgências de Anestesiologia da Unidade Local de Saúde de São José, em Lisboa, com as equipas a funcionar em número inferior aos mínimos de segurança.",
-     "at": "2026-12-31T19:42:27.000Z"
+     "t": "Milhares de pessoas trabalham na passagem de ano",
+     "url": "https://www.rtp.pt/noticias/pais/milhares-de-pessoas-trabalham-na-passagem-de-ano_v1788907",
+     "txt": "Nem todos os portugueses puderam celebrar a chegada do Novo Ano. Muitos passaram a meia-noite a trabalhar para garantir serviços essenciais.",
+     "at": "2027-01-01T13:52:49.000Z"
     },
     {
-     "t": "Ministra da Saúde promete profunda transformação dos serviços de urgência em todo o país",
-     "url": "https://www.rtp.pt/noticias/pais/ministra-da-saude-promete-profunda-transformacao-dos-servicos-de-urgencia-em-todo-o-pais_n1788810",
-     "txt": "A ministra da Saúde garante que o próximo ano será marcado por uma profunda transformação dos serviços de urgência em todo o país.",
-     "at": "2026-12-31T18:57:13.000Z"
+     "t": "Festas de passagem de ano multiplicaram-se por todo o país",
+     "url": "https://www.rtp.pt/noticias/pais/festas-de-passagem-de-ano-multiplicaram-se-por-todo-o-pais_v1788905",
+     "txt": "De norte a sul do país, milhares de pessoas festejaram nas ruas a chegada do Novo Ano. À meia noite, foram revelados os primeiros desejos para 2027.",
+     "at": "2027-01-01T13:44:49.000Z"
     },
     {
-     "t": "BPI foi alvo de uma tentativa de ataque informático",
-     "url": "https://www.rtp.pt/noticias/pais/bpi-foi-alvo-de-uma-tentativa-de-ataque-informatico_n1788805",
-     "txt": "Em comunicado, o banco informa que identificou tentativas de acesso não autorizado ao serviço BPI Net Empresas.",
-     "at": "2026-12-31T18:01:33.000Z"
+     "t": "Milhares de pessoas encheram a Baía do Funchal na passagem de ano",
+     "url": "https://www.rtp.pt/noticias/pais/milhares-de-pessoas-encheram-a-baia-do-funchal-na-passagem-de-ano_v1788904",
+     "txt": "Foram lançadas 21 toneladas de fogo de artifício. O espetáculo durou 8 minutos.",
+     "at": "2027-01-01T13:41:49.000Z"
     }
    ]
   },
@@ -260,34 +260,34 @@
    "url": "https://eco.sapo.pt/feed/",
    "itens": [
     {
-     "t": "Governo justifica subida extra do ISP com desconto em 2027",
-     "url": "https://eco.sapo.pt/2026/12/31/governo-justifica-subida-extra-do-isp-com-desconto-nos-combustiveis-em-2027/",
-     "txt": "O Ministério das Finanças garante que agravou as taxas do dia 31 de dezembro de 2026 de forma excecional para ganhar flexibilidade para acionar o mecanismo de compensação.",
-     "at": "2026-12-31T19:55:57.000Z"
+     "t": "Bruxelas pede \"paz e estabilidade\" no estreito de Taiwan",
+     "url": "https://eco.sapo.pt/2027/01/01/bruxelas-pede-paz-e-estabilidade-no-estreito-de-taiwan-apos-tensoes-com-china/",
+     "txt": "Pequim considera a ilha uma \"parte inalienável\" do seu território e não descarta o uso da força para assumir o controlo.",
+     "at": "2027-01-01T17:05:04.000Z"
     },
     {
-     "t": "BPI deteta acesso não autorizado ao serviço de empresas",
-     "url": "https://eco.sapo.pt/2026/12/31/bpi-deteta-acesso-nao-autorizado-ao-seu-servico-de-empresas/",
-     "txt": "O banco explica que, \"no âmbito dos seus procedimentos de segurança, [...] identificou tentativas de acesso não autorizado ao seu serviço BPI Net Empresas\".",
-     "at": "2026-12-31T18:50:28.000Z"
+     "t": "Excluídos",
+     "url": "https://eco.sapo.pt/opiniao/excluidos/",
+     "txt": "Nuno Matos tem cada vez menos dúvidas que o setor segurador está a ficar mais sólido e mais rentável ao mesmo tempo que a sociedade fica mais desprotegida.",
+     "at": "2027-01-01T16:48:09.000Z"
     },
     {
-     "t": "Trump promulga proibição de carros chineses nos EUA",
-     "url": "https://eco.sapo.pt/2026/12/31/trump-promulga-proibicao-de-carros-chineses-nos-eua-por-pelo-menos-15-anos/",
-     "txt": "A lei vai proibir a importação, fabrico e venda de veículos com ligações à China, Rússia, Irão ou Coreia do Norte, bem como de determinado 'software' e 'hardware' automóvel associado a esses paísesin.",
-     "at": "2026-12-31T18:45:29.000Z"
+     "t": "Trump visa apoiantes de Governo cubano com lei anticomunista",
+     "url": "https://eco.sapo.pt/2027/01/01/trump-visa-apoiantes-de-governo-cubano-com-lei-anticomunista-de-1954/",
+     "txt": "A Lei de Controlo do Comunismo, promulgada pelo Presidente Eisenhower, tem sido raramente aplicada, devido a dúvidas quanto à sua constitucionalidade.",
+     "at": "2027-01-01T16:44:45.000Z"
     },
     {
-     "t": "Pão e bolos ficam mais caros em 2027",
-     "url": "https://eco.sapo.pt/2026/12/31/pao-e-bolos-ficam-mais-caros-em-2027-farinha-energia-e-salarios-pressionam-os-precos/",
-     "txt": "A farinha encareceu 14% em 2026 e a nova tabela salarial do sector da panificação prevê um aumento médio de 7,82%. A associação do sector da panificação confirma os aumentos.",
-     "at": "2026-12-31T17:04:38.000Z"
+     "t": "Defesa e Espaço em 2027 exigem executar, executar e executar",
+     "url": "https://eco.sapo.pt/especiais/defesa-e-espaco-entram-em-2027-com-uma-palavra-de-ordem-executar-executar-e-executar/",
+     "txt": "Com investimentos recorde e o fim do PRR, 2027 exige execução a Portugal e à Europa: acelerar a indústria de Defesa com soberania, comercializar o Espaço e estrear lançamentos nos Açores.",
+     "at": "2027-01-01T15:15:47.000Z"
     },
     {
-     "t": "Bitcoin chega à maioridade depois do pior ano desde 2022",
-     "url": "https://eco.sapo.pt/2026/12/31/bitcoin-chega-a-maioridade-depois-do-pior-ano-desde-2022/",
-     "txt": "O preço do criptoativo mais conhecido caiu 42% em 2026 e está 60% abaixo do máximo histórico. A dias de completar 18 anos, enfrenta juros mais altos, a ameaça quântica e investidores com perdas.",
-     "at": "2026-12-31T17:00:55.000Z"
+     "t": "País bate recorde de consumo de eletricidade em 2026",
+     "url": "https://eco.sapo.pt/2027/01/01/pais-bate-recorde-de-consumo-de-eletricidade-em-2026/",
+     "txt": "O saldo importador manteve-se no em 2026 a um nível \"particularmente elevado, totalizando 13,3 TWh, o valor mais elevado de sempre registado no sistema elétrico e representando 23,9% do consumo.",
+     "at": "2027-01-01T13:58:21.000Z"
     }
    ]
   },
@@ -296,34 +296,34 @@
    "url": "https://www.rtp.pt/noticias/rss/mundo",
    "itens": [
     {
-     "t": "Ataque russo durante trégua de Ano Novo mata uma criança na Ucrânia",
-     "url": "https://www.rtp.pt/noticias/mundo/ataque-russo-durante-tregua-de-ano-novo-mata-uma-crianca-na-ucrania_v1788823",
-     "txt": "O primeiro dia de tréguas de Ano Novo entre Moscovo e Kiev foi marcado por um ataque de drones russos contra Kharkiv.",
-     "at": "2026-12-31T20:47:49.000Z"
+     "t": "Portugal é a partir de hoje membro não-permanente do Conselho de Segurança das Nações Unidas",
+     "url": "https://www.rtp.pt/noticias/mundo/portugal-e-a-partir-de-hoje-membro-nao-permanente-do-conselho-de-seguranca-das-nacoes-unidas_v1788914",
+     "txt": "Portugal vai assumir, por dois anos, o cargo que já ocupou no passado, num organismo onde se discutem os principais conflitos internacionais, e onde terá que tomar posição sobre o ataque dos Estados Unidos a Cuba.",
+     "at": "2027-01-01T14:11:49.000Z"
     },
     {
-     "t": "O adeus à ONU. Guterres deixa cargo de secretário-geral",
-     "url": "https://www.rtp.pt/noticias/mundo/o-adeus-a-onu-guterres-deixa-cargo-de-secretario-geral_v1788822",
-     "txt": "António Guterres deixa esta noite de ser o secretário-geral das Nações Unidas.",
-     "at": "2026-12-31T20:45:49.000Z"
+     "t": "Cuba admite dialogar diretamente com os Estados Unidos",
+     "url": "https://www.rtp.pt/noticias/mundo/cuba-admite-dialogar-diretamente-com-os-estados-unidos_v1788911",
+     "txt": "",
+     "at": "2027-01-01T13:56:49.000Z"
     },
     {
-     "t": "Guterres despede-se da ONU sem \"ilusões sobre o estado do mundo\"",
-     "url": "https://www.rtp.pt/noticias/mundo/guterres-despede-se-da-onu-sem-ilusoes-sobre-o-estado-do-mundo_n1788804",
-     "txt": "António Guterres despediu-se hoje do cargo de secretário-geral das Nações Unidas com uma mensagem na rede social X, na qual diz não ter ilusões sobre o estado do mundo, com cada vez mais conflitos e desigualdades.",
-     "at": "2026-12-31T19:30:56.000Z"
+     "t": "Trump afirma que não havia \"nada de iminente\" planeado contra o Irão",
+     "url": "https://www.rtp.pt/noticias/mundo/trump-afirma-que-nao-havia-nada-de-iminente-planeado-contra-o-irao_v1788910",
+     "txt": "A declaração é feita numa altura em que Estados Unidos e Israel avaliam os próximos passos no conflito e em que Teerão mostra abertura para conversações diplomáticas com potências regionais.",
+     "at": "2027-01-01T13:55:49.000Z"
     },
     {
-     "t": "Está em vigor o cessar-fogo entre a Rússia e a Ucrânia",
-     "url": "https://www.rtp.pt/noticias/mundo/esta-em-vigor-o-cessar-fogo-entre-a-russia-e-a-ucrania_v1788782",
-     "txt": "Kiev e Moscovo suspenderam os ataques no Ano Novo. Nas ruas da capital ucraniana, os desejos são de que 2027 traga a paz.",
-     "at": "2026-12-31T13:44:48.000Z"
+     "t": "Rússia e Ucrânia trocam acusações de violação de cessar-fogo",
+     "url": "https://www.rtp.pt/noticias/mundo/russia-e-ucrania-trocam-acusacoes-de-violacao-de-cessar-fogo_v1788909",
+     "txt": "O cessar-fogo entre a Rússia e a Ucrânia termina esta sexta-feira, com acusações de parte a parte de violação da trégua.",
+     "at": "2027-01-01T13:54:49.000Z"
     },
     {
-     "t": "Moscovo e Kiev efetuam segunda troca de 350 prisioneiros de guerra",
-     "url": "https://www.rtp.pt/noticias/mundo/moscovo-e-kiev-efetuam-segunda-troca-de-350-prisioneiros-de-guerra_n1788768",
-     "txt": "A Rússia e a Ucrânia levaram hoje a cabo a segunda troca de prisioneiros de guerra do ano, com cada um dos lados a receber 350 soldados, informou o Ministério da Defesa russo.",
-     "at": "2026-12-31T13:12:44.000Z"
+     "t": "Papa pede respeito pela vida e pela liberdade religiosa em Moçambique",
+     "url": "https://www.rtp.pt/noticias/mundo/papa-pede-respeito-pela-vida-e-pela-liberdade-religiosa-em-mocambique_n1788900",
+     "txt": "O Papa manifestou hoje dor pelos ataques a comunidades cristãs em Moçambique e pediu que se proteja o direito à vida e à liberdade religiosa, durante a oração do ângelus, na praça de São Pedro.",
+     "at": "2027-01-01T13:20:06.000Z"
     }
    ]
   },
@@ -1114,7 +1114,7 @@
    {
     "tipo": "Agitação Marítima",
     "nivel": "yellow",
-    "de": "2027-01-01T02:05:00",
+    "de": "2027-01-01T11:03:00",
     "ate": "2027-01-01T18:00:00",
     "txt": "Ondas de noroeste com 4 a 5 metros de altura significativa e período de pico entre 14 e 16 segundos. Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira."
    }
@@ -1230,7 +1230,7 @@
    ],
    [
     "2027-01-01",
-    2.05
+    2.049
    ]
   ],
   "gasolina": [
@@ -1332,7 +1332,7 @@
    ],
    [
     "2027-01-01",
-    1.962
+    1.957
    ]
   ]
  }
