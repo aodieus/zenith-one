@@ -1,66 +1,66 @@
 {
  "v": 1,
- "at": "2026-12-31T17:29:58.413Z",
+ "at": "2027-01-01T07:30:13.256Z",
  "fontes": {
   "combustiveis": {
    "ok": true,
-   "ms": 1008
+   "ms": 1647
   },
   "previsao": {
    "ok": true,
-   "ms": 743
+   "ms": 638
   },
   "mercados": {
    "ok": true,
-   "ms": 602
+   "ms": 598
   },
   "cambios": {
    "ok": true,
-   "ms": 316
+   "ms": 252
   },
   "euribor": {
    "ok": true,
-   "ms": 14417
+   "ms": 8059
   },
   "inflacao": {
    "ok": true,
-   "ms": 792
+   "ms": 899
   },
   "dormidas": {
    "ok": true,
-   "ms": 147
+   "ms": 150
   },
   "rss:portugal": {
    "ok": true,
-   "ms": 619
+   "ms": 584
   },
   "rss:economia": {
    "ok": true,
-   "ms": 550
+   "ms": 997
   },
   "rss:mundo": {
    "ok": true,
-   "ms": 22
+   "ms": 13
   },
   "rss:hotelaria": {
    "ok": true,
-   "ms": 465
+   "ms": 535
   },
   "emprego": {
    "ok": true,
-   "ms": 5119
+   "ms": 4192
   },
   "ipma": {
    "ok": true,
-   "ms": 813
+   "ms": 695
   },
   "renda": {
    "ok": true,
-   "ms": 851
+   "ms": 992
   },
   "eventos": {
    "ok": true,
-   "ms": 10028
+   "ms": 7561
   }
  },
  "combustiveis": {
@@ -68,11 +68,18 @@
   "postos": 89,
   "fonte": "DGEG",
   "gasoleo": {
-   "media": 2.082,
-   "min": 1.979,
-   "max": 2.13,
+   "media": 2.05,
+   "min": 1.939,
+   "max": 2.129,
    "n": 20,
    "baratos": [
+    {
+     "nome": "Intermarché Setúbal",
+     "marca": "INTERMARCHÉ",
+     "local": "Setúbal - Alto da Guerra - Poço Mouro",
+     "preco": 1.939,
+     "at": "2027-01-01 00:00"
+    },
     {
      "nome": "ALVES BANDEIRA Mitrena (Setúbal)",
      "marca": "ALVES BANDEIRA",
@@ -86,36 +93,29 @@
      "local": "Setúbal",
      "preco": 1.979,
      "at": "2026-12-28 10:30"
-    },
-    {
-     "nome": "LEONEL ROSÁRIO JORGE, LDA.",
-     "marca": "GALP",
-     "local": "Sítio dos Pontes",
-     "preco": 2.009,
-     "at": "2026-12-29 00:00"
     }
    ],
-   "semana": 0.091
+   "semana": 0.059
   },
   "gasolina": {
-   "media": 2.024,
-   "min": 1.894,
+   "media": 1.962,
+   "min": 1.839,
    "max": 2.094,
    "n": 22,
    "baratos": [
     {
-     "nome": "LEONEL ROSÁRIO JORGE, LDA.",
-     "marca": "GALP",
-     "local": "Sítio dos Pontes",
-     "preco": 1.894,
-     "at": "2026-12-29 00:00"
+     "nome": "Intermarché Setúbal",
+     "marca": "INTERMARCHÉ",
+     "local": "Setúbal - Alto da Guerra - Poço Mouro",
+     "preco": 1.839,
+     "at": "2027-01-01 00:00"
     },
     {
-     "nome": "LEONEL DO ROSÁRIO JORGE, LDA.",
-     "marca": "GALP",
-     "local": "Sítio dos Pontes",
-     "preco": 1.894,
-     "at": "2026-12-29 00:00"
+     "nome": "PRIO Setúbal Centro (Av. Combatentes Grande Guerra) 087",
+     "marca": "PRIO",
+     "local": "São Julião",
+     "preco": 1.879,
+     "at": "2027-01-01 00:10"
     },
     {
      "nome": "ALVES BANDEIRA Vale da Rosa",
@@ -125,7 +125,7 @@
      "at": "2026-12-28 10:30"
     }
    ],
-   "semana": 0.143
+   "semana": 0.081
   }
  },
  "mercados": [
@@ -140,10 +140,10 @@
   {
    "s": "^GSPC",
    "n": "S&P 500",
-   "v": 7237.17,
-   "d": -1.29,
+   "v": 7265.61,
+   "d": -0.9,
    "moeda": "USD",
-   "at": "2026-12-31T17:29:50.000Z"
+   "at": "2026-12-31T21:30:26.000Z"
   },
   {
    "s": "^STOXX50E",
@@ -156,10 +156,10 @@
   {
    "s": "BTC-EUR",
    "n": "Bitcoin",
-   "v": 46642.22,
-   "d": -1.02,
+   "v": 46825.93,
+   "d": 0.11,
    "moeda": "EUR",
-   "at": "2026-12-31T17:29:31.000Z"
+   "at": "2027-01-01T07:30:03.000Z"
   }
  ],
  "cambios": [
@@ -191,21 +191,21 @@
  "euribor": [
   {
    "m": "3",
-   "v": 2.7874762,
-   "d": 0.153,
-   "at": "2026-11"
+   "v": 2.8771818,
+   "d": 0.09,
+   "at": "2026-12"
   },
   {
    "m": "6",
-   "v": 3.032619,
-   "d": 0.058,
-   "at": "2026-11"
+   "v": 3.1383182,
+   "d": 0.106,
+   "at": "2026-12"
   },
   {
    "m": "12",
-   "v": 3.3139048,
-   "d": 0.075,
-   "at": "2026-11"
+   "v": 3.3348182,
+   "d": 0.021,
+   "at": "2026-12"
   }
  ],
  "inflacao": {
@@ -224,34 +224,34 @@
    "url": "https://www.rtp.pt/noticias/rss/pais",
    "itens": [
     {
-     "t": "Projeto promove a convivência entre gerações",
-     "url": "https://www.rtp.pt/noticias/pais/projeto-promove-a-convivencia-entre-geracoes_v1788796",
-     "txt": "Há um projeto que promove a convivência entre gerações, para combater a solidão e facilitar o acesso a alojamento a estudantes e trabalhadores. É uma iniciativa Associação Une.Idades.",
-     "at": "2026-12-31T14:36:48.000Z"
+     "t": "Morreu o médico e neurologista António Damásio",
+     "url": "https://www.rtp.pt/noticias/pais/morreu-o-medico-e-neurologista-antonio-damasio_n1788827",
+     "txt": "Natural de Lisboa, destacou-se pelo estudo do cérebro humano e da relação entre razão e emoção.",
+     "at": "2026-12-31T22:14:40.000Z"
     },
     {
-     "t": "Espumante é a bebida de eleição para a Passagem de Ano",
-     "url": "https://www.rtp.pt/noticias/pais/espumante-e-a-bebida-de-eleicao-para-a-passagem-de-ano_v1788795",
-     "txt": "Fomos até à Região Vitivinícola da Bairrada que concentra o maior número de produtores certificados do país.",
-     "at": "2026-12-31T14:35:49.000Z"
+     "t": "Moedas diz que desconhece caso de idoso em risco de despejo",
+     "url": "https://www.rtp.pt/noticias/pais/moedas-diz-que-desconhece-caso-de-idoso-em-risco-de-despejo_v1788820",
+     "txt": "A Câmara de Lisboa desconhece o caso de Carlos Caldeira. Trata-se do cego de 89 anos em risco de despejo.",
+     "at": "2026-12-31T20:42:48.000Z"
     },
     {
-     "t": "2027. Como manter a esperança?",
-     "url": "https://www.rtp.pt/noticias/pais/2027-como-manter-a-esperanca_v1788783",
-     "txt": "2026 fica marcado pela crise na Habitação e por várias guerras, a nível mundial. Um cenário que pode retirar a esperança que se costuma ter quando chega um novo ano.",
-     "at": "2026-12-31T13:45:48.000Z"
+     "t": "Sindicato alerta para \"grave situação\" de falta de anestesiologistas nas urgências em São José",
+     "url": "https://www.rtp.pt/noticias/pais/sindicato-alerta-para-grave-situacao-de-falta-de-anestesiologistas-nas-urgencias-em-sao-jose_n1788799",
+     "txt": "O Sindicato Independente dos Médicos (SIM) alertou hoje para a \"grave situação\" nas urgências de Anestesiologia da Unidade Local de Saúde de São José, em Lisboa, com as equipas a funcionar em número inferior aos mínimos de segurança.",
+     "at": "2026-12-31T19:42:27.000Z"
     },
     {
-     "t": "Mercados encheram-se de clientes em compras de última hora para passagem de ano",
-     "url": "https://www.rtp.pt/noticias/pais/mercados-encheram-se-de-clientes-em-compras-de-ultima-hora-para-passagem-de-ano_v1788780",
-     "txt": "Muitos portugueses preferem passar o Ano em casa, com família e amigos, mas isso não significa que a noite seja económica. Repetem-se as rabanadas e o bolo rei mas, e, em muitas mesas, o bacalhau dá lugar ao marisco.",
-     "at": "2026-12-31T13:43:48.000Z"
+     "t": "Ministra da Saúde promete profunda transformação dos serviços de urgência em todo o país",
+     "url": "https://www.rtp.pt/noticias/pais/ministra-da-saude-promete-profunda-transformacao-dos-servicos-de-urgencia-em-todo-o-pais_n1788810",
+     "txt": "A ministra da Saúde garante que o próximo ano será marcado por uma profunda transformação dos serviços de urgência em todo o país.",
+     "at": "2026-12-31T18:57:13.000Z"
     },
     {
-     "t": "Venda de fármaco para tensão arterial alta suspensa a partir de início do ano",
-     "url": "https://www.rtp.pt/noticias/pais/venda-de-farmaco-para-tensao-arterial-alta-suspensa-a-partir-de-inicio-do-ano_v1788779",
-     "txt": "Doentes com tensão arterial alta podem não ter acesso, durante o mês de janeiro, ao medicamento que costumam utilizar para tratar a doença. A venda do Edarbi está suspensa, a partir de amanhã.",
-     "at": "2026-12-31T13:41:49.000Z"
+     "t": "BPI foi alvo de uma tentativa de ataque informático",
+     "url": "https://www.rtp.pt/noticias/pais/bpi-foi-alvo-de-uma-tentativa-de-ataque-informatico_n1788805",
+     "txt": "Em comunicado, o banco informa que identificou tentativas de acesso não autorizado ao serviço BPI Net Empresas.",
+     "at": "2026-12-31T18:01:33.000Z"
     }
    ]
   },
@@ -259,6 +259,24 @@
    "src": "ECO",
    "url": "https://eco.sapo.pt/feed/",
    "itens": [
+    {
+     "t": "Governo justifica subida extra do ISP com desconto em 2027",
+     "url": "https://eco.sapo.pt/2026/12/31/governo-justifica-subida-extra-do-isp-com-desconto-nos-combustiveis-em-2027/",
+     "txt": "O Ministério das Finanças garante que agravou as taxas do dia 31 de dezembro de 2026 de forma excecional para ganhar flexibilidade para acionar o mecanismo de compensação.",
+     "at": "2026-12-31T19:55:57.000Z"
+    },
+    {
+     "t": "BPI deteta acesso não autorizado ao serviço de empresas",
+     "url": "https://eco.sapo.pt/2026/12/31/bpi-deteta-acesso-nao-autorizado-ao-seu-servico-de-empresas/",
+     "txt": "O banco explica que, \"no âmbito dos seus procedimentos de segurança, [...] identificou tentativas de acesso não autorizado ao seu serviço BPI Net Empresas\".",
+     "at": "2026-12-31T18:50:28.000Z"
+    },
+    {
+     "t": "Trump promulga proibição de carros chineses nos EUA",
+     "url": "https://eco.sapo.pt/2026/12/31/trump-promulga-proibicao-de-carros-chineses-nos-eua-por-pelo-menos-15-anos/",
+     "txt": "A lei vai proibir a importação, fabrico e venda de veículos com ligações à China, Rússia, Irão ou Coreia do Norte, bem como de determinado 'software' e 'hardware' automóvel associado a esses paísesin.",
+     "at": "2026-12-31T18:45:29.000Z"
+    },
     {
      "t": "Pão e bolos ficam mais caros em 2027",
      "url": "https://eco.sapo.pt/2026/12/31/pao-e-bolos-ficam-mais-caros-em-2027-farinha-energia-e-salarios-pressionam-os-precos/",
@@ -270,24 +288,6 @@
      "url": "https://eco.sapo.pt/2026/12/31/bitcoin-chega-a-maioridade-depois-do-pior-ano-desde-2022/",
      "txt": "O preço do criptoativo mais conhecido caiu 42% em 2026 e está 60% abaixo do máximo histórico. A dias de completar 18 anos, enfrenta juros mais altos, a ameaça quântica e investidores com perdas.",
      "at": "2026-12-31T17:00:55.000Z"
-    },
-    {
-     "t": "Portugal disponibiliza 2 milhões para investigação em Defesa",
-     "url": "https://eco.sapo.pt/2026/12/31/portugal-abre-concurso-de-2-milhoes-de-euros-para-projetos-de-investigacao-e-inovacao-na-defesa/",
-     "txt": "A iniciativa da FCT e do Instituto da Defesa Nacional financia projetos exploratórios em áreas como robótica, sistemas autónomos, tecnologias aeroespaciais e segurança, com apoios até 75 mil euros por",
-     "at": "2026-12-31T16:26:59.000Z"
-    },
-    {
-     "t": "CMVM confirma dispensa de OPA aos herdeiros de Balsemão",
-     "url": "https://eco.sapo.pt/2026/12/31/cmvm-confirma-dispensa-de-opa-dos-herdeiros-de-balsemao-sobre-a-impresa/",
-     "txt": "Em causa está a posição do antigo primeiro-ministro e fundador do grupo na Balseger, a holding familiar, que os cinco irmãos acordaram repartir em partes iguais após a morte do pai.",
-     "at": "2026-12-31T16:04:00.000Z"
-    },
-    {
-     "t": "Ciberataques aceleram ETF de cibersegurança",
-     "url": "https://eco.sapo.pt/2026/12/31/ciberataques-aceleram-etf-que-investem-em-empresas-de-ciberseguranca/",
-     "txt": "Ações das empresas que oferecem ferramentas de cibersegurança dispararam em 2026, impulsionadas pelos crescentes ciberataques que ameaçam empresas e organizações.",
-     "at": "2026-12-31T15:54:05.000Z"
     }
    ]
   },
@@ -295,6 +295,24 @@
    "src": "RTP Notícias / Geral / Mundo",
    "url": "https://www.rtp.pt/noticias/rss/mundo",
    "itens": [
+    {
+     "t": "Ataque russo durante trégua de Ano Novo mata uma criança na Ucrânia",
+     "url": "https://www.rtp.pt/noticias/mundo/ataque-russo-durante-tregua-de-ano-novo-mata-uma-crianca-na-ucrania_v1788823",
+     "txt": "O primeiro dia de tréguas de Ano Novo entre Moscovo e Kiev foi marcado por um ataque de drones russos contra Kharkiv.",
+     "at": "2026-12-31T20:47:49.000Z"
+    },
+    {
+     "t": "O adeus à ONU. Guterres deixa cargo de secretário-geral",
+     "url": "https://www.rtp.pt/noticias/mundo/o-adeus-a-onu-guterres-deixa-cargo-de-secretario-geral_v1788822",
+     "txt": "António Guterres deixa esta noite de ser o secretário-geral das Nações Unidas.",
+     "at": "2026-12-31T20:45:49.000Z"
+    },
+    {
+     "t": "Guterres despede-se da ONU sem \"ilusões sobre o estado do mundo\"",
+     "url": "https://www.rtp.pt/noticias/mundo/guterres-despede-se-da-onu-sem-ilusoes-sobre-o-estado-do-mundo_n1788804",
+     "txt": "António Guterres despediu-se hoje do cargo de secretário-geral das Nações Unidas com uma mensagem na rede social X, na qual diz não ter ilusões sobre o estado do mundo, com cada vez mais conflitos e desigualdades.",
+     "at": "2026-12-31T19:30:56.000Z"
+    },
     {
      "t": "Está em vigor o cessar-fogo entre a Rússia e a Ucrânia",
      "url": "https://www.rtp.pt/noticias/mundo/esta-em-vigor-o-cessar-fogo-entre-a-russia-e-a-ucrania_v1788782",
@@ -306,24 +324,6 @@
      "url": "https://www.rtp.pt/noticias/mundo/moscovo-e-kiev-efetuam-segunda-troca-de-350-prisioneiros-de-guerra_n1788768",
      "txt": "A Rússia e a Ucrânia levaram hoje a cabo a segunda troca de prisioneiros de guerra do ano, com cada um dos lados a receber 350 soldados, informou o Ministério da Defesa russo.",
      "at": "2026-12-31T13:12:44.000Z"
-    },
-    {
-     "t": "Montenegro manifesta \"profundo reconhecimento\" pelo legado de Guterres nas Nações Unidas",
-     "url": "https://www.rtp.pt/noticias/mundo/montenegro-manifesta-profundo-reconhecimento-pelo-legado-de-guterres-nas-nacoes-unidas_n1788758",
-     "txt": "O primeiro-ministro, Luís Montenegro, manifestou hoje \"profundo reconhecimento\" pelo serviço e legado de António Guterres nas Nações Unidas, elogiando a sua \"voz intransigente na defesa dos mais vulneráveis, da paz e do direito internacional\".",
-     "at": "2026-12-31T13:11:08.000Z"
-    },
-    {
-     "t": "Revista do Ano",
-     "url": "https://www.rtp.pt/noticias/mundo/revista-do-ano_i1788743",
-     "txt": "",
-     "at": "2026-12-31T12:28:29.000Z"
-    },
-    {
-     "t": "Xi Jinping diz que em 2026 China se afirmou com parceiro essencial",
-     "url": "https://www.rtp.pt/noticias/mundo/xi-jinping-diz-que-em-2026-china-se-afirmou-com-parceiro-essencial_n1788761",
-     "txt": "O presidente chinês afirma que em 2026 a China se afirmou como um parceiro essencial na ordem global.",
-     "at": "2026-12-31T12:17:42.000Z"
     }
    ]
   },
@@ -461,7 +461,7 @@
    {
     "t": "RESPONSAVEL DE TURNO",
     "url": "https://www.net-empregos.com/16420873/responsavel-de-turno/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;MC Sonae&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Lojas / Comércio / Balcão&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;31-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;&lt;em&gt;Agradecemos o teu interesse nesta oportunidade! A tua candidatura sÃ serÃ considerada completa apÃs a realizaÃÃo de um assessment digital. No ",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;MC Sonae&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Lojas / Comércio / Balcão&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;31-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;p&gt;&lt;em&gt;Agradecemos o teu interesse nesta oportunidade! A tua candidatura só será considerada completa após a realização de um assessment digital. No ",
     "cat": "",
     "loc": "Setubal",
     "at": "2026-12-31T12:06:09.000Z"
@@ -501,7 +501,7 @@
    {
     "t": "Ajudante de Ação Direta - Aroeira",
     "url": "https://www.net-empregos.com/16420654/ajudante-de-acao-direta-aroeira/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Panorama Sénior, Lda.&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Serviços Sociais&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;31-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Residência Sénior, na zona da Aroeira, encontra-se a recrutar um(a) ajudante de ação direta para integrar numa equipa dinâmica e bem disposta, com o seguinte",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;Panorama Sénior, Lda.&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Serviços Sociais&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;1-1-2027&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;Residência Sénior, na zona da Aroeira, encontra-se a recrutar um(a) ajudante de ação direta para integrar numa equipa dinâmica e bem disposta, com o seguinte p",
     "cat": "",
     "loc": "Setubal",
     "at": "2026-12-31T11:13:21.000Z"
@@ -605,7 +605,7 @@
    {
     "t": "Empregado(a) de mesa Setubal Full Time - HORÁRIO REPARTIDO",
     "url": "https://www.net-empregos.com/16420552/empregado-a-de-mesa-setubal-full-time-horario-repartido/",
-    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;EVARISTO & MACHADO LDA&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Restauração / Bares / Pastelarias&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;31-12-2026&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;b&gt;Anúncio de Emprego: Procura-se Colaborador para Projeto de Restauração em Setúbal&lt;/b&gt;\n\nProcuramos uma pessoa ativa e polival",
+    "txt": "&lt;b&gt;Empresa: &lt;/b&gt;EVARISTO & MACHADO LDA&lt;br&gt;&lt;b&gt;Categoria: &lt;/b&gt;Restauração / Bares / Pastelarias&lt;br&gt;&lt;b&gt;Zona: &lt;/b&gt; Setubal&lt;br&gt;&lt;b&gt;Data: &lt;/b&gt;1-1-2027&lt;br&gt;&lt;br&gt;&lt;b&gt;Descrição: &lt;/b&gt;&lt;b&gt;Anúncio de Emprego: Procura-se Colaborador para Projeto de Restauração em Setúbal&lt;/b&gt;\n\nProcuramos uma pessoa ativa e polivalen",
     "cat": "",
     "loc": "Setubal",
     "at": "2026-12-31T10:44:35.000Z"
@@ -1114,7 +1114,7 @@
    {
     "tipo": "Agitação Marítima",
     "nivel": "yellow",
-    "de": "2026-12-31T12:28:00",
+    "de": "2027-01-01T02:05:00",
     "ate": "2027-01-01T18:00:00",
     "txt": "Ondas de noroeste com 4 a 5 metros de altura significativa e período de pico entre 14 e 16 segundos. Impactos: Probabilidade de ocorrência de correntes de retorno; perigo de arrastamento para o mar em atividades desportivas e/ou de lazer junto da orla costeira; perigo para navegação costeira."
    }
@@ -1227,6 +1227,10 @@
    [
     "2026-12-31",
     2.082
+   ],
+   [
+    "2027-01-01",
+    2.05
    ]
   ],
   "gasolina": [
@@ -1325,6 +1329,10 @@
    [
     "2026-12-31",
     2.024
+   ],
+   [
+    "2027-01-01",
+    1.962
    ]
   ]
  }
